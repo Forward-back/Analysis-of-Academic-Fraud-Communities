@@ -1,0 +1,101 @@
+"audit_cluster_id","scenario","top_publisher","papers","edge_occurrences","repeat_edges","multi_year_repeat_edges","null_repeat_mean","enrichment_ratio","excess","p_one_sided","p_fdr"
+"audit_cluster_01","all_papers","Wiley",27,1945,256,221,298.24,0.858369098712446,-42.24,1,1
+"audit_cluster_01","exclude_top_publisher","Wiley",15,996,165,133,188.13,0.877053101578696,-23.13,1,1
+"audit_cluster_01","exclude_2023","Wiley",24,1750,237,198,278.59,0.850712516601457,-41.59,1,1
+"audit_cluster_01","exclude_top_publisher_and_2023","Wiley",13,846,154,122,166.15,0.926873307252483,-12.15,0.98019801980198,1
+"audit_cluster_02","all_papers","Elsevier",6,752,184,163,169.46,1.0858019591644,14.54,0.0297029702970297,0.247524752475248
+"audit_cluster_02","exclude_top_publisher","Elsevier",4,695,156,153,160.84,0.969907983088784,-4.84,0.762376237623762,1
+"audit_cluster_02","exclude_2023","Elsevier",6,752,184,163,169.32,1.08669974013702,14.68,0.0495049504950495,0.346534653465347
+"audit_cluster_02","exclude_top_publisher_and_2023","Elsevier",4,695,156,153,160.75,0.97045101088647,-4.75,0.772277227722772,1
+"audit_cluster_03","all_papers","Springer - Biomed Central (BMC)",10,424,77,59,88.18,0.873213880698571,-11.18,0.99009900990099,1
+"audit_cluster_03","exclude_top_publisher","Springer - Biomed Central (BMC)",6,214,30,27,43.05,0.696864111498258,-13.05,1,1
+"audit_cluster_03","exclude_2023","Springer - Biomed Central (BMC)",7,335,64,46,73.54,0.870274680446016,-9.54000000000001,0.99009900990099,1
+"audit_cluster_03","exclude_top_publisher_and_2023","Springer - Biomed Central (BMC)",5,208,30,27,42.54,0.705218617771509,-12.54,1,1
+"audit_cluster_04","all_papers","Springer - Biomed Central (BMC)",5,238,63,51,58.38,1.07913669064748,4.62,0.128712871287129,0.495049504950495
+"audit_cluster_04","exclude_top_publisher","Springer - Biomed Central (BMC)",2,83,6,6,17.56,0.341685649202734,-11.56,1,1
+"audit_cluster_04","exclude_2023","Springer - Biomed Central (BMC)",5,238,63,51,59.73,1.05474635861376,3.27,0.178217821782178,0.671852899575672
+"audit_cluster_04","exclude_top_publisher_and_2023","Springer - Biomed Central (BMC)",2,83,6,6,17.48,0.34324942791762,-11.48,1,1
+"audit_cluster_05","all_papers","Elsevier",9,368,54,51,68.76,0.785340314136126,-14.76,1,1
+"audit_cluster_05","exclude_top_publisher","Elsevier",4,146,22,10,30.68,0.717079530638853,-8.68,1,1
+"audit_cluster_05","exclude_2023","Elsevier",7,295,43,43,57.74,0.744717700034638,-14.74,0.99009900990099,1
+"audit_cluster_05","exclude_top_publisher_and_2023","Elsevier",2,73,15,0,17.8,0.842696629213483,-2.8,0.940594059405941,1
+"audit_cluster_06","all_papers","Springer - Biomed Central (BMC)",9,398,102,47,84.55,1.20638675340035,17.45,0.0099009900990099,0.123762376237624
+"audit_cluster_06","exclude_top_publisher","Springer - Biomed Central (BMC)",6,272,69,36,59.6,1.15771812080537,9.4,0.0198019801980198,0.415841584158416
+"audit_cluster_06","exclude_2023","Springer - Biomed Central (BMC)",8,362,96,41,78.9,1.21673003802281,17.1,0.0099009900990099,0.123762376237624
+"audit_cluster_06","exclude_top_publisher_and_2023","Springer - Biomed Central (BMC)",6,272,69,36,59.15,1.1665257819104,9.85,0.0198019801980198,0.415841584158416
+"audit_cluster_07","all_papers","Royal Society of Chemistry (RSC)",15,158,36,30,30.14,1.19442601194426,5.86,0.0693069306930693,0.346534653465347
+"audit_cluster_07","exclude_top_publisher","Royal Society of Chemistry (RSC)",5,32,3,0,3.01,0.996677740863787,-0.00999999999999979,0.584158415841584,1
+"audit_cluster_07","exclude_2023","Royal Society of Chemistry (RSC)",15,158,36,30,30.85,1.16693679092382,5.15,0.0693069306930693,0.346534653465347
+"audit_cluster_07","exclude_top_publisher_and_2023","Royal Society of Chemistry (RSC)",5,32,3,0,2.81,1.06761565836299,0.19,0.623762376237624,1
+"audit_cluster_08","all_papers","Wiley",5,159,31,28,37.36,0.829764453961456,-6.36,0.99009900990099,1
+"audit_cluster_08","exclude_top_publisher","Wiley",2,106,6,0,24.46,0.245298446443173,-18.46,1,1
+"audit_cluster_08","exclude_2023","Wiley",5,159,31,28,37.23,0.83266183185603,-6.23,0.99009900990099,1
+"audit_cluster_08","exclude_top_publisher_and_2023","Wiley",2,106,6,0,24.89,0.241060666934512,-18.89,1,1
+"audit_cluster_09","all_papers","Elsevier",7,265,44,27,53.93,0.815872427220471,-9.93,0.99009900990099,1
+"audit_cluster_09","exclude_top_publisher",,0,0,0,0,,,,,
+"audit_cluster_09","exclude_2023","Elsevier",6,229,41,24,48.72,0.841543513957307,-7.72,1,1
+"audit_cluster_09","exclude_top_publisher_and_2023",,0,0,0,0,,,,,
+"audit_cluster_10","all_papers","Elsevier",11,279,33,24,38.43,0.858704137392662,-5.43,0.920792079207921,1
+"audit_cluster_10","exclude_top_publisher","Elsevier",5,130,18,17,24.94,0.721732157177225,-6.94,1,1
+"audit_cluster_10","exclude_2023","Elsevier",11,279,33,24,38.68,0.853154084798345,-5.68,0.891089108910891,1
+"audit_cluster_10","exclude_top_publisher_and_2023","Elsevier",5,130,18,17,25.39,0.708940527766837,-7.39,1,1
+"audit_cluster_11","all_papers","Elsevier",10,290,32,21,47.11,0.679261303332626,-15.11,1,1
+"audit_cluster_11","exclude_top_publisher",,0,0,0,0,,,,,
+"audit_cluster_11","exclude_2023","Elsevier",10,290,32,21,46.55,0.687432867883996,-14.55,1,1
+"audit_cluster_11","exclude_top_publisher_and_2023",,0,0,0,0,,,,,
+"audit_cluster_12","all_papers","Elsevier - Cell Press",8,222,23,21,35.58,0.646430578976953,-12.58,1,1
+"audit_cluster_12","exclude_top_publisher","Elsevier - Cell Press",6,165,14,14,25.56,0.54773082942097,-11.56,1,1
+"audit_cluster_12","exclude_2023","Elsevier - Cell Press",7,167,8,5,21.67,0.369173973234887,-13.67,1,1
+"audit_cluster_12","exclude_top_publisher_and_2023","Elsevier - Cell Press",5,110,3,3,12.28,0.244299674267101,-9.28,1,1
+"audit_cluster_13","all_papers","Spandidos",7,101,25,19,21.06,1.18708452041785,3.94,0.0693069306930693,0.346534653465347
+"audit_cluster_13","exclude_top_publisher","Spandidos",2,30,0,0,4.47,0,-4.47,1,1
+"audit_cluster_13","exclude_2023","Spandidos",7,101,25,19,20.76,1.20423892100193,4.24,0.0594059405940594,0.346534653465347
+"audit_cluster_13","exclude_top_publisher_and_2023","Spandidos",2,30,0,0,4.45,0,-4.45,1,1
+"audit_cluster_14","all_papers","Springer",6,101,20,18,20.33,0.983767830791933,-0.329999999999998,0.623762376237624,1
+"audit_cluster_14","exclude_top_publisher","Springer",4,76,16,16,16.53,0.967937084089534,-0.530000000000001,0.683168316831683,1
+"audit_cluster_14","exclude_2023","Springer",6,101,20,18,20.57,0.972289742343218,-0.57,0.643564356435644,1
+"audit_cluster_14","exclude_top_publisher_and_2023","Springer",4,76,16,16,16.43,0.973828362751065,-0.43,0.702970297029703,1
+"audit_cluster_15","all_papers","Elsevier",33,728,55,17,48.86,1.12566516577978,6.14,0.138613861386139,0.495049504950495
+"audit_cluster_15","exclude_top_publisher","Elsevier",16,397,14,12,28.75,0.48695652173913,-14.75,1,1
+"audit_cluster_15","exclude_2023","Elsevier",28,573,48,7,42.14,1.1390602752729,5.86,0.188118811881188,0.671852899575672
+"audit_cluster_15","exclude_top_publisher_and_2023","Elsevier",11,242,7,2,18.8,0.372340425531915,-11.8,1,1
+"audit_cluster_16","all_papers","Cellular Physiol Biochem Press",10,168,20,16,23.33,0.85726532361766,-3.33,0.930693069306931,1
+"audit_cluster_16","exclude_top_publisher","Cellular Physiol Biochem Press",8,125,8,1,16.23,0.492914356130622,-8.23,1,1
+"audit_cluster_16","exclude_2023","Cellular Physiol Biochem Press",8,125,8,1,15.52,0.515463917525773,-7.52,1,1
+"audit_cluster_16","exclude_top_publisher_and_2023","Cellular Physiol Biochem Press",8,125,8,1,15.9,0.50314465408805,-7.9,0.99009900990099,1
+"audit_cluster_17","all_papers","IOS Press (bought by Sage November 2023)",58,672,122,15,93.59,1.30355807244364,28.41,0.0099009900990099,0.123762376237624
+"audit_cluster_17","exclude_top_publisher","IOS Press (bought by Sage November 2023)",21,427,72,12,66.45,1.08352144469526,5.55,0.128712871287129,0.883663366336634
+"audit_cluster_17","exclude_2023","IOS Press (bought by Sage November 2023)",58,672,122,15,94.56,1.29018612521151,27.44,0.0099009900990099,0.123762376237624
+"audit_cluster_17","exclude_top_publisher_and_2023","IOS Press (bought by Sage November 2023)",21,427,72,12,67.59,1.06524633821571,4.41,0.277227722772277,1
+"audit_cluster_18","all_papers","Elsevier",8,355,50,14,64.07,0.780396441392227,-14.07,1,1
+"audit_cluster_18","exclude_top_publisher","Elsevier",1,55,0,0,12.64,0,-12.64,1,1
+"audit_cluster_18","exclude_2023","Elsevier",8,355,50,14,64.06,0.780518264127381,-14.06,1,1
+"audit_cluster_18","exclude_top_publisher_and_2023","Elsevier",1,55,0,0,12.79,0,-12.79,1,1
+"audit_cluster_19","all_papers","Spandidos",5,113,19,14,24.36,0.779967159277504,-5.36,0.99009900990099,1
+"audit_cluster_19","exclude_top_publisher",,0,0,0,0,,,,,
+"audit_cluster_19","exclude_2023","Spandidos",5,113,19,14,24.67,0.7701661937576,-5.67,1,1
+"audit_cluster_19","exclude_top_publisher_and_2023",,0,0,0,0,,,,,
+"audit_cluster_20","all_papers","PLoS",7,131,14,13,21.83,0.641319285387082,-7.83,0.99009900990099,1
+"audit_cluster_20","exclude_top_publisher","PLoS",5,95,11,10,16.77,0.655933214072749,-5.77,0.98019801980198,1
+"audit_cluster_20","exclude_2023","PLoS",7,131,14,13,22.02,0.635785649409628,-8.02,1,1
+"audit_cluster_20","exclude_top_publisher_and_2023","PLoS",5,95,11,10,16.5,0.666666666666667,-5.5,1,1
+"audit_cluster_21","all_papers","PLoS",5,240,12,12,30.77,0.389990250243744,-18.77,1,1
+"audit_cluster_21","exclude_top_publisher","PLoS",2,114,0,0,18.96,0,-18.96,1,1
+"audit_cluster_21","exclude_2023","PLoS",5,240,12,12,31.56,0.380228136882129,-19.56,1,1
+"audit_cluster_21","exclude_top_publisher_and_2023","PLoS",2,114,0,0,19.36,0,-19.36,1,1
+"audit_cluster_22","all_papers","Elsevier",11,104,14,9,21.75,0.64367816091954,-7.75,1,1
+"audit_cluster_22","exclude_top_publisher","Elsevier",6,18,6,5,3.78,1.58730158730159,2.22,0.0594059405940594,0.623762376237624
+"audit_cluster_22","exclude_2023","Elsevier",11,104,14,9,21.7,0.645161290322581,-7.7,1,1
+"audit_cluster_22","exclude_top_publisher_and_2023","Elsevier",6,18,6,5,3.56,1.68539325842697,2.44,0.0594059405940594,0.623762376237624
+"audit_cluster_23","all_papers","Springer",7,67,16,8,15.24,1.0498687664042,0.76,0.495049504950495,1
+"audit_cluster_23","exclude_top_publisher",,0,0,0,0,,,,,
+"audit_cluster_23","exclude_2023","Springer",7,67,16,8,15,1.06666666666667,1,0.346534653465347,1
+"audit_cluster_23","exclude_top_publisher_and_2023",,0,0,0,0,,,,,
+"audit_cluster_24","all_papers","Elsevier",15,94,12,8,14.51,0.827015851137147,-2.51,0.910891089108911,1
+"audit_cluster_24","exclude_top_publisher","Elsevier",4,16,5,3,3.6,1.38888888888889,1.4,0.168316831683168,0.883663366336634
+"audit_cluster_24","exclude_2023","Elsevier",15,94,12,8,14.84,0.808625336927224,-2.84,0.97029702970297,1
+"audit_cluster_24","exclude_top_publisher_and_2023","Elsevier",4,16,5,3,3.59,1.39275766016713,1.41,0.128712871287129,0.900990099009901
+"audit_cluster_25","all_papers","Elsevier",14,129,11,8,16.12,0.682382133995037,-5.12,0.98019801980198,1
+"audit_cluster_25","exclude_top_publisher","Elsevier",1,3,0,0,0.43,0,-0.43,1,1
+"audit_cluster_25","exclude_2023","Elsevier",8,70,4,2,8.3,0.481927710843373,-4.3,0.99009900990099,1
+"audit_cluster_25","exclude_top_publisher_and_2023","Elsevier",1,3,0,0,0.39,0,-0.39,1,1

@@ -1,0 +1,4 @@
+"analysis_family","edge_occurrences","authors","observed_repeat_edges","null_repeat_mean","null_repeat_q025","null_repeat_q975","excess","observed_null_ratio","p_one_sided","p_fdr"
+"family_publication_process",46984,24311,1357,19.525,10.975,27.025,1337.475,69.5006402048656,0.00497512437810945,0.00497512437810945
+"family_image_integrity",33067,8417,1786,58.25,43.975,73,1727.75,30.6609442060086,0.00497512437810945,0.00497512437810945
+"family_plagiarism_authorship",20814,6980,728,25.33,16,36.025,702.67,28.740623766285,0.00497512437810945,0.00497512437810945

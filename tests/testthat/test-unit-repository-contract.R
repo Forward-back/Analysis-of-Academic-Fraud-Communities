@@ -311,7 +311,11 @@ test_that("active Markdown links resolve", {
       }
       target <- utils::URLdecode(target)
       resolved <- file.path(dirname(file), target)
-      if (!file.exists(resolved)) {
+      exists <- tryCatch(
+        file.exists(resolved),
+        error = function(error) FALSE
+      )
+      if (!exists) {
         broken <- c(
           broken,
           paste0(sub(paste0(project_root, "/?"), "", file), ": ", target)

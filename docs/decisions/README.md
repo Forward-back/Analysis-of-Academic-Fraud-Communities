@@ -14,5 +14,6 @@ ADR 记录难以回退、需要解释原因且存在真实取舍的设计选择�
 | [0008](0008-control-matching-and-fallback.md) | 非撤稿对照匹配与退化规则 | 已接受 |
 | [0009](0009-text-hash-normalization.md) | 文本内容哈希统一按 LF 计算 | 已接受 |
 | [0010](0010-audit-cluster-selection.md) | 重复合作组件作为待核查审计簇 | 已接受 |
+| [0011](0011-inference-hierarchy-and-sensitivity-status.md) | 推断层级与优化敏感性口径 | 已接受 |
 
 新增 ADR 时使用连续编号。小型实现选择记录在代码说明或进度日志，不滥用 ADR。

@@ -4,6 +4,9 @@
 > 完成日期：2026-11-21
 > 样本：25 个审计簇；250 篇唯一论文
 
+2026-11-22 范围收窄：H5 主结论只保留项目编号在簇内复用的结构；资助覆盖差
+改为区间报告，不作为方向性主结果。
+
 ## 样本冻结
 
 每个审计簇最多抽取 20 篇论文，按撤稿年份和出版社分层随机抽样。抽样在查询资助
@@ -112,9 +115,10 @@ Crossref 查询 831 个唯一 DOI，HTTP 200 为 831，HTTP 404 为 0，网络�
 - 匹配对照：`64.2%–72.4%`。
 - 未入选候选论文：`25.3%–44.9%`。
 
-同源后，审计簇样本的资助覆盖比匹配对照低 `3.2` 个百分点，比未入选候选论文高
-`30.7` 个百分点。此前“审计样本 OpenAlex 覆盖略低于对照”的方向保持，但不能把
-审计簇写成资助记录更完整或更异常。
+同源后，审计簇样本的资助覆盖比匹配对照低 `3.22` 个百分点，95% 区间
+`-10.48` 到 `3.82` 个百分点，方向不确定。相对未入选候选组高 `30.72`
+个百分点，区间 `18.62` 到 `41.45` 个百分点。不能把审计簇写成资助记录更完整
+或更异常。
 
 来源一致性显示记录并非等价：
 
@@ -156,13 +160,12 @@ Crossref 查询 831 个唯一 DOI，HTTP 200 为 831，HTTP 404 为 0，网络�
 
 H5 状态：
 
-> 对“待核查社群在簇内重复资助机构和项目编号”提供探索性支持；官方记录核验为部分
-> 完成，不能把重复项目号解释为不端、动机或风险分数。
+> 高频项目编号在审计簇内复用；跨簇复用为零。官方记录核验为部分完成。
+> 重复项目号不解释为不端、动机或风险分数。
 
-支持点：
+核心支持点：
 
-- 合并资助覆盖 65.2%。
-- 国家自然科学基金跨 17 个审计簇重复出现。
+- 前四个最高复用项目均只出现在单一审计簇。
 - 多个项目编号在同一审计簇内重复 5–10 次。
 - 10 个高频项目编号的一一对应官方结题记录已完成。
 - 官方核验项目关联 26 个唯一 DOI 论文、3 个审计簇。
@@ -174,6 +177,7 @@ H5 状态：
 - 官方查询没有提供月级项目起止日期。
 - 26 个官方核验论文只来自 3 个审计簇，不能外推到 25 个簇。
 - 资助重复不能解释为造假动机或风险分数。
+- 资助覆盖差相对匹配对照方向不确定，不进入正文方向性结论。
 
 ## 官方核验队列
 
@@ -196,7 +200,8 @@ H5 状态：
 - 无资助记录不等于无资助。
 - 同一项目编号可合法支持多篇论文，重复本身不是异常。
 - 7 个 NSFC 编号未出现在公开结题库，8 个其他编号没有可定位的公开单项记录。
-- 资助覆盖在同源后仍低于匹配对照，不能把审计簇写成资助更集中或更完整。
+- 资助覆盖差相对匹配对照的区间跨 0，不能把审计簇写成资助更集中或更完整。
+- 覆盖差的区间跨 0，不能写“审计簇覆盖更低”。
 - 资助组合不进入社群筛选排序。
 
 ## 输出
@@ -224,6 +229,9 @@ H5 状态：
 - `data/outputs/audits/tables/funding_project_paper_evidence.csv`
 - `data/outputs/audits/tables/funding_award_doi_reuse_verified.csv`
 - `data/outputs/audits/tables/funding_h5_final_evidence.csv`
+- `data/outputs/audits/tables/funding_coverage_difference_intervals.csv`
+- `data/outputs/audits/tables/funding_diversity_supplement.csv`
+- `data/outputs/audits/tables/funding_h5_scope_final.csv`
 - `data/outputs/audits/figures/p4_funding_coverage_source_symmetric.svg`
 - `data/outputs/audits/figures/p4_funding_source_agreement.svg`
 - `data/outputs/audits/figures/p4_funding_official_verification_status.svg`

@@ -24,6 +24,9 @@ P1 的机构层级与对照匹配阶段、M6 首轮平衡审计、作者网络�
 14_funding_audit.R     第二阶段资助审计
 15_exports.R           报告与 Shiny 输出
 16_run_all.R           全流程入口
+18_paper_optimization.R 论文层优化敏感性
+19_network_optimization.R 网络主信号与审计簇分解
+20_funding_scope_audit.R 资助范围收窄
 90_baseline_eda.R      已完成的基础 EDA
 ```
 
@@ -33,6 +36,10 @@ P1 的机构层级与对照匹配阶段、M6 首轮平衡审计、作者网络�
 `12b_select_audit_clusters.R` 已固定 25 个重复合作审计簇；
 `13a_crossref_denominators.R` 已完成前 20 期刊年度分母；
 `13_event_2023.R` 已完成本地构成；外部证据仍待接入。
+
+`18_paper_optimization.R`、`19_network_optimization.R` 和
+`20_funding_scope_audit.R` 是 2026-11-22 新增的后处理敏感性入口，
+不覆盖冻结主样本或主匹配规则。
 
 ## P0 运行入口
 

@@ -1,0 +1,7 @@
+"model_type","analysis_set","analysis_family","outcome","status","rows","cases","controls","match_groups","converged","singular","warnings"
+"matched_conditional","country_field_recovery","family_publication_process","international_recovered","ok",33995,11298,22697,12665,TRUE,FALSE,"weights ignored: not possible for the exact method"
+"adjusted_mixed","country_field_recovery","family_publication_process","international_recovered","ok",33995,11298,22697,12665,TRUE,FALSE,""
+"matched_conditional","country_field_recovery","family_image_integrity","international_recovered","ok",8850,2911,5939,3290,TRUE,FALSE,"weights ignored: not possible for the exact method"
+"adjusted_mixed","country_field_recovery","family_image_integrity","international_recovered","ok",8850,2911,5939,3290,TRUE,FALSE,""
+"matched_conditional","country_field_recovery","family_plagiarism_authorship","international_recovered","ok",7860,2559,5301,2905,TRUE,FALSE,"weights ignored: not possible for the exact method"
+"adjusted_mixed","country_field_recovery","family_plagiarism_authorship","international_recovered","ok",7860,2559,5301,2905,TRUE,FALSE,""

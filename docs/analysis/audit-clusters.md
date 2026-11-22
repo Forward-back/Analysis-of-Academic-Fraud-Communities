@@ -72,6 +72,16 @@ Leiden 在完整网络和重复合作网络上均高度碎片化，因此不作�
 审计簇不是出版流程族单一驱动结构。年度保护降低了 2023 批量事件主导，但没有消除
 2023 影响。
 
+批次与出版社分解：
+
+- 全部论文口径：25 个簇均有重复边，8 个簇的重复边高于同簇作者度随机配置。
+- 剔除头部出版社：17 个簇仍有重复边，4 个仍有富集。
+- 剔除 2023：25 个簇仍有重复边，8 个仍有富集。
+- 同时剔除头部出版社和 2023：17 个簇仍有重复边，5 个仍有富集。
+
+因此多数审计簇的富集不能脱离出版社集中或 2023 构成解释。最终保留的 25 个簇仍是
+审计线索清单，不是 25 个独立确认的异常社群。
+
 ### 合作地理与出版生态
 
 - 国内跨省率超过 50% 的簇：8。
@@ -127,6 +137,8 @@ Leiden 在完整网络和重复合作网络上均高度碎片化，因此不作�
 - `data/outputs/audits/tables/p2_audit_cluster_top_venues.csv`
 - `data/outputs/audits/tables/p2_audit_cluster_top_batches.csv`
 - `data/outputs/audits/tables/p2_audit_cluster_paper_membership.csv`
+- `data/outputs/audits/tables/audit_cluster_batch_decomposition.csv`
+- `data/outputs/audits/tables/audit_cluster_scenario_summary.csv`
 
 画像不包含资助动机、个人排行榜或机构定性。审计簇只有 308 篇论文，适合线索审计，
 不适合估计总体比例；网络完整率与原因族覆盖偏差仍适用。

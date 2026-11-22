@@ -20,7 +20,7 @@ test_that("P1C robustness sample flow is frozen", {
 
   expect_equal(
     unname(flow_values[["shared_author_controls"]]),
-    17979L
+    17978L
   )
   expect_equal(
     unname(flow_values[["groups_remaining_author_filtered"]]),

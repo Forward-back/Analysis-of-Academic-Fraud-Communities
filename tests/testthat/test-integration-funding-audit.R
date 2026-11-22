@@ -303,7 +303,7 @@ test_that("P4B award-level DOI evidence supports H5 boundaries", {
   expect_equal(hypothesis$cross_cluster_award_reuse, 0L)
   expect_match(
     hypothesis$status,
-    "partial_official_verification"
+    "restricted_to_project_award_reuse_structure"
   )
 })
 

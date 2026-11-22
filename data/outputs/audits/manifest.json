@@ -1,7 +1,7 @@
 {
   "contract_version": "1.0",
   "artifact": "audits",
-  "generated_at": "2026-11-21",
+  "generated_at": "2026-11-22",
   "source_path_type": "project-relative",
   "files": [
     {
@@ -265,8 +265,16 @@
       "sha256": "6613ccf7a54439dee4fef84ecb85b7ce8a4c1df7331cd9fd3431e0eaadbb9662"
     },
     {
+      "path": "data/outputs/audits/tables/audit_cluster_batch_decomposition.csv",
+      "sha256": "a339a4972cec92203817b57c1197f39ee8f7614f7a6e4823be95b999be8ebf8b"
+    },
+    {
       "path": "data/outputs/audits/tables/audit_cluster_candidates.csv",
       "sha256": "b28e5753f92034970b3d64bb07d6078f6c080a536c3ffbe1f41caa2962cd8c83"
+    },
+    {
+      "path": "data/outputs/audits/tables/audit_cluster_scenario_summary.csv",
+      "sha256": "613082e89ba7aeddd4dd7a06096bfe6a3db8e1e49642faf0515b8fda90ccec65"
     },
     {
       "path": "data/outputs/audits/tables/audit_clusters_final_25.csv",
@@ -417,6 +425,10 @@
       "sha256": "beb5daf081fe234f08732b005e040a95b77f53289eb856854a42a0fecd8727de"
     },
     {
+      "path": "data/outputs/audits/tables/funding_coverage_difference_intervals.csv",
+      "sha256": "3d1f92fc5e3e9c36faf8cf048639aa197da6f5292e890cd0b4feedc69744663b"
+    },
+    {
       "path": "data/outputs/audits/tables/funding_crossref_award_papers.csv",
       "sha256": "d88eef749a8ec583907de72ac36f625abd09ff2cf4ebc57c3a5584e2260609a3"
     },
@@ -445,6 +457,10 @@
       "sha256": "bf838e204a1665e7b412e9cac672b76f4867ea4616c3fe5bff64f611447b85c1"
     },
     {
+      "path": "data/outputs/audits/tables/funding_diversity_supplement.csv",
+      "sha256": "db09cd87295c404591f523ed3dbb2f5155ab109fb0bfce83d6afbec7e2ca4a2b"
+    },
+    {
       "path": "data/outputs/audits/tables/funding_funder_metadata.csv",
       "sha256": "e7b00dee459534bcd520f97d9b34382009463a9cfdfe0c8b501f3c66bc09084b"
     },
@@ -462,7 +478,11 @@
     },
     {
       "path": "data/outputs/audits/tables/funding_h5_final_evidence.csv",
-      "sha256": "6e8ab028b2238e34e8d8033ed6b28e7b06200e9d0c064013ea3bb5b9a8d156c1"
+      "sha256": "7b486d72f12f65eadb62412a3cbdb61746c83e7d11f7e2613d776dd778ee3736"
+    },
+    {
+      "path": "data/outputs/audits/tables/funding_h5_scope_final.csv",
+      "sha256": "1304f2a2eb4f45f81541743b487aaab0e8f9082d1cca9ef16fbbee949f53a69d"
     },
     {
       "path": "data/outputs/audits/tables/funding_hypothesis_evidence.csv",
@@ -525,6 +545,62 @@
       "sha256": "759c345f5a86c4de8bac19c72264e578badc1991e6514016d923fc74b77e53b8"
     },
     {
+      "path": "data/outputs/audits/tables/hindawi_2023_exclusion_effects.csv",
+      "sha256": "bc9d1be780289d98716a6ccbd29920443c5e85c0c0bf7e65dc5d5fba8add2401"
+    },
+    {
+      "path": "data/outputs/audits/tables/hindawi_2023_exclusion_model_fit.csv",
+      "sha256": "927380315c9cc302a55a5865ad572b656d795d834fb5ce0525087e4ffba2f796"
+    },
+    {
+      "path": "data/outputs/audits/tables/hindawi_2023_interactions.csv",
+      "sha256": "fbbaec5442183fd9c9597b6f7e28549dd2b10da1d0e29063a577d6bd81dad2a6"
+    },
+    {
+      "path": "data/outputs/audits/tables/institution_country_recovery_effects.csv",
+      "sha256": "7c7c5a120c9bee298b52cb7a5824778c9154ecbed0c2e7c4b7da884e2b53f423"
+    },
+    {
+      "path": "data/outputs/audits/tables/institution_country_recovery_flow.csv",
+      "sha256": "59822a743d5a408798939db5f890dff64fb9079948675c2b0ac109b48cc1d10b"
+    },
+    {
+      "path": "data/outputs/audits/tables/institution_country_recovery_model_fit.csv",
+      "sha256": "348613fc914a24cf73d91b4cf65440cb7fa9003f91f1c614692b6387f3143272"
+    },
+    {
+      "path": "data/outputs/audits/tables/institution_tier_recovery_effects.csv",
+      "sha256": "c555354a3b1a308f4e1a9f8a390f80c4035f0d8e2912d1d00cb7a19d9e607965"
+    },
+    {
+      "path": "data/outputs/audits/tables/institution_tier_recovery_flow.csv",
+      "sha256": "1b6c2a81f8ce1d62a570a68e9b12651b33ec028c885484f36841f0f0a7f3a81d"
+    },
+    {
+      "path": "data/outputs/audits/tables/international_partner_country_detail.csv",
+      "sha256": "50d915d457cd5e9ee689d3315eda3d3bc13e64e75a163764bbf2efe85a788d67"
+    },
+    {
+      "path": "data/outputs/audits/tables/international_partner_country_summary.csv",
+      "sha256": "09e9f597c6fba4d23dda4d2d2df29f7be360b43b13b4d07437f194ceb8a0ad4d"
+    },
+    {
+      "path": "data/outputs/audits/tables/joint_family_collinearity.csv",
+      "sha256": "38d130dad059d311686a47bf0846bc5377fa3931c0e8e5ea66ff57d9dadda4a5"
+    },
+    {
+      "path": "data/outputs/audits/tables/joint_family_control_reuse_audit.csv",
+      "sha256": "9f64f5f691737e230e69aae0b8c8065e0e47b5f960eaf28a42b8933230a7fd59"
+    },
+    {
+      "path": "data/outputs/audits/tables/joint_family_effects.csv",
+      "sha256": "dce3500e1782b0cfd5f51331da1e0bcf76f70033274394058d95e1a6c9c0bd69"
+    },
+    {
+      "path": "data/outputs/audits/tables/joint_family_model_fit.csv",
+      "sha256": "0984125fb23e5887037e04062c8175ce047f5e734cccd86f39612c0877db6461"
+    },
+    {
       "path": "data/outputs/audits/tables/leiden_community_profiles.csv",
       "sha256": "a0089f9f7135b6fec3d907c61976e94570a8b3821279a578ab72e4f90b0fbab2"
     },
@@ -553,6 +629,10 @@
       "sha256": "967d6124776555e8bd870d55cb71f4b9a144dffcbe8068bfe40bbb23f770d13e"
     },
     {
+      "path": "data/outputs/audits/tables/match_layer_sensitivity_effects.csv",
+      "sha256": "967c11d5d230885728b8f17bc63c8e1e1632278254328dfe4c89fee1dfe75fb4"
+    },
+    {
       "path": "data/outputs/audits/tables/match_link_consistency_audit.csv",
       "sha256": "8a5ca70a1a29e6d185ff6a6ac1479acc7ffade4eca29da0b1d18aa7fc7267ffd"
     },
@@ -569,6 +649,10 @@
       "sha256": "920e84d40229cf046ee6de3b6efeae9b4d116e0e56426f3b93d9bb96d25d3ab0"
     },
     {
+      "path": "data/outputs/audits/tables/match_selection_weighted_effects.csv",
+      "sha256": "9dd7c0dcee268ec5b257b5c1437a4f3091fff3650d3e1f9dfc1712b3ac7bf46d"
+    },
+    {
       "path": "data/outputs/audits/tables/network_baseline_summary.csv",
       "sha256": "53e46aef3883e7e4aee000387c691e4839bc69c2e894c387dd7c3df49400fd3e"
     },
@@ -579,6 +663,22 @@
     {
       "path": "data/outputs/audits/tables/network_degree_null_summary.csv",
       "sha256": "bbdede97cec3ed00b868c40c29e853c5822d12d3256275baf05937cccd9e541b"
+    },
+    {
+      "path": "data/outputs/audits/tables/network_edge_bootstrap_iterations.csv",
+      "sha256": "3c3a9f7a2a65a86cebf029fc12faf96d1d00226d49e172198657e8cbafa139c5"
+    },
+    {
+      "path": "data/outputs/audits/tables/network_edge_bootstrap_summary.csv",
+      "sha256": "1a3bda5ecd72574ab78d1f1a9a96577becfe607860f565568b66d58dfbfeeb66"
+    },
+    {
+      "path": "data/outputs/audits/tables/network_family_degree_null_iterations.csv",
+      "sha256": "c53644892441e8b0092235eed3bf6d02d3e2c01354b89218b3104f709ae93256"
+    },
+    {
+      "path": "data/outputs/audits/tables/network_family_degree_null_summary.csv",
+      "sha256": "bfdffa9c93eab6a88eeac347cd38e2b44b6410bc967a2dbc67506c4055500df0"
     },
     {
       "path": "data/outputs/audits/tables/network_family_summary.csv",
@@ -595,6 +695,10 @@
     {
       "path": "data/outputs/audits/tables/network_null_summary.csv",
       "sha256": "50644f3d5cc2768cf1407ef1b311a574bf67735a740386291ae4b551b9eb9ddd"
+    },
+    {
+      "path": "data/outputs/audits/tables/network_primary_signal.csv",
+      "sha256": "c4ffeeb693f90fc064c0da4e725beb3f6c96028ae82ee8914a211f4b90d6a067"
     },
     {
       "path": "data/outputs/audits/tables/network_repeat_edge_distribution.csv",
@@ -631,6 +735,10 @@
     {
       "path": "data/outputs/audits/tables/openalex_pressure_test_500.json",
       "sha256": "1a95e54d45970e72f4bd446f3ef7e4db6e066abb5bf9dd3c1b5db5f3f47e1a54"
+    },
+    {
+      "path": "data/outputs/audits/tables/original_year_slice_effects.csv",
+      "sha256": "3d89d61b9177de84c03244406fa429e11a27054943a574fa902dfb1a90bb0935"
     },
     {
       "path": "data/outputs/audits/tables/p0_china_candidate_article_type_audit.csv",
@@ -966,7 +1074,7 @@
     },
     {
       "path": "data/outputs/audits/tables/p1c_robustness_flow.csv",
-      "sha256": "8a475324a2cfe0006c7b96894296a479e2577e34a88dc4401f246f6c8b9a9505"
+      "sha256": "e8449526ce5059c5e05cc7ef622e882877d90fc494981916d6dd52827d77f735"
     },
     {
       "path": "data/outputs/audits/tables/p1c_sensitivity_effects.csv",
@@ -1049,6 +1157,14 @@
       "sha256": "1f8548c4d2d3764f7e5c9bd2ef99e2d78075db5e4bb8906227e88a9e99140962"
     },
     {
+      "path": "data/outputs/audits/tables/paper_model_consistency.csv",
+      "sha256": "a794ad7e134554086d94e24c68a0ba5ab85a68071d8bebb1468b308a49cf6661"
+    },
+    {
+      "path": "data/outputs/audits/tables/primary_effects_optimized.csv",
+      "sha256": "3f5fc64adf6fa6ded0b6d11652cd1d10118646b2ebdca28505bf31138aabebf8"
+    },
+    {
       "path": "data/outputs/audits/tables/repeat_component_profiles.csv",
       "sha256": "f5915000a3ae1d7cf1ee6bd598bb0424edd04fb3d520f725af51693277aa271a"
     },
@@ -1093,12 +1209,40 @@
       "sha256": "0bda3907f48376a07057af21e103a01032217a8a5ffae01d625ab3bc1a5b3f18"
     },
     {
+      "path": "data/outputs/audits/tables/shared_author_control_balance.csv",
+      "sha256": "e7cdfbe14c4bf38b5d8c2645532dc876aef6bd6c6ff62eedc14061fd98278efd"
+    },
+    {
+      "path": "data/outputs/audits/tables/shared_author_dose_effects.csv",
+      "sha256": "8e501c7c39ad8acaecdf1336436c972666ff61a2a6aaa4fc4961c80fac2667af"
+    },
+    {
+      "path": "data/outputs/audits/tables/shared_author_dose_flow.csv",
+      "sha256": "4d9a16dc40038c6c542020597c3464f32d3f9826ee067a95dc4360d4b9aa3066"
+    },
+    {
+      "path": "data/outputs/audits/tables/shared_author_dose_model_fit.csv",
+      "sha256": "56b672acfd87efbef7729bc27468765536e90d6f31f3575e2651d28c0524edb8"
+    },
+    {
+      "path": "data/outputs/audits/tables/shared_author_leave_one_out.csv",
+      "sha256": "aad54771f1284c6c98beba4f0ece37de7b2d2cef2a915ea1c47ca2ecc7b9802c"
+    },
+    {
       "path": "data/outputs/audits/tables/style_test_b_group_coverage_data.csv",
       "sha256": "af67e0e60ae34e9a1699d6c24079ba5c2ef19921ea522086d20be8a39f3436e5"
     },
     {
       "path": "data/outputs/audits/tables/style_test_c_event_monthly_data.csv",
       "sha256": "65ee0364f3cd451e9ba47d54c7fe8c73ec655e25e3aa14eb0b18a1fa046500be"
+    },
+    {
+      "path": "data/outputs/audits/tables/zero_control_match_layer_audit.csv",
+      "sha256": "f40f661c016c17b44731099298c24fe4c3a2066d4565068efbf59570a761f05d"
+    },
+    {
+      "path": "data/outputs/audits/tables/zero_control_mechanism_by_family.csv",
+      "sha256": "8be8f347d61ac5545f4cf6caf23a841d2663269843201d66a653af79d598916c"
     }
   ]
 }

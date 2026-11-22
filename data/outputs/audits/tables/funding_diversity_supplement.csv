@@ -1,0 +1,8 @@
+"metric","value"
+"sample_papers",250
+"papers_with_funder_record",163
+"unique_funder_keys",207
+"mean_unique_funders_per_funded_paper",3.34969325153374
+"papers_with_repeated_funder",143
+"papers_with_repeated_funder_share",0.877300613496933
+"repeat_funder_paper_share_of_sample",0.572

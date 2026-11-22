@@ -23,6 +23,9 @@
 | `run_audit_clusters.R` | 固定 25 个重复合作审计簇 |
 | `run_network_conditioned_profiles.R` | 原因族网络标准化超额与审计簇画像 |
 | `run_degree_preserving_null.R` | 作者度保持零模型敏感性 |
+| `run_paper_optimization.R` | 共享作者剂量、匹配层、联合族和机构恢复敏感性 |
+| `run_network_optimization.R` | 网络主信号、族条件度保持与审计簇批次分解 |
+| `run_funding_scope_audit.R` | 资助覆盖区间、辅助指标与 H5 范围收窄 |
 | `run_crossref_denominators.R` | 2023 高频期刊 Crossref 年度分母 |
 | `run_event_2023.R` | 2023 本地事件构成拆解 |
 | `run_event_2023_external_evidence.R` | 外部治理来源、声明、时间线和反事实边界 |

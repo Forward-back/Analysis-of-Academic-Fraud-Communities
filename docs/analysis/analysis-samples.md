@@ -39,6 +39,16 @@
 因此，论文层比较不能只报告有对照案例，也不能把零对照作为普通缺失忽略。
 后续结果至少同时报告全样本匹配完整性、有对照案例结果和零对照选择差异。
 
+机制复核进一步把零对照拆成三层：
+
+- 无匹配层：314 篇，主要缺失期刊来源。
+- 有匹配层但未获对照：2,462 篇。
+- 已获得对照：22,198 篇。
+
+最薄匹配层的期望对照数、实际对照数和对照短缺见
+`data/outputs/audits/tables/zero_control_match_layer_audit.csv`。条件 logistic
+在匹配层内估计，不能把结果自动外推为全部 24,974 篇案例。
+
 ## 对照机构字段缺口
 
 对照机构字段有两种缺口：
@@ -104,6 +114,9 @@
 - `data/outputs/audits/tables/network_selection_by_family.csv`
 - `data/outputs/audits/tables/network_selection_by_year.csv`
 - `data/outputs/audits/tables/network_selection_by_publisher.csv`
+- `data/outputs/audits/tables/zero_control_mechanism_by_family.csv`
+- `data/outputs/audits/tables/zero_control_match_layer_audit.csv`
+- `data/outputs/audits/tables/match_layer_sensitivity_effects.csv`
 
 逐论文冻结标记和对照链接审计保存在
 `data/processed/p1/analysis_samples.rds`，该派生文件按仓库契约不提交。
