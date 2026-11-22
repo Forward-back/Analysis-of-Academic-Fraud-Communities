@@ -260,6 +260,8 @@ powershell -ExecutionPolicy Bypass -File scripts/run_in_ascii_stage.ps1 `
 
 完整项目测试结果：`1,259` 项通过，`0` 失败。
 
+实现提交：`045dc597ae5bed15d32485a7f7032761d4be307f`。
+
 ## 仍需保留的限制
 
 - 联合原因族模型仍依赖冻结多标签映射，不是互斥原因分类。
