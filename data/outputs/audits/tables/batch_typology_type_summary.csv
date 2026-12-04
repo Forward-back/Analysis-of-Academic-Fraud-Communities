@@ -1,0 +1,4 @@
+"batch_type","batch_type_zh","batches","papers","paper_share","notification_records","median_batch_papers","max_batch_papers","publishers","journals","first_year","last_year"
+"mega","大规模批次",206,14742,0.590293905661888,14742,18,523,26,232,2012,2025
+"small","小规模批次",1688,5332,0.213502042123809,5336,2,9,63,815,2012,2025
+"singleton","单篇通知",4900,4900,0.196204052214303,4901,1,1,204,1732,2012,2025

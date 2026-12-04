@@ -1,0 +1,50 @@
+{
+  "contract_version": "1.0",
+  "generated_on": "2026-12-04",
+  "figures": [
+    {
+      "figure_id": "01_开放获取状态",
+      "palette": "Morandi 低饱和（蓝/橙/绿/粉）",
+      "question": "批次类型与对照在 OA 状态上是否存在残余差异？",
+      "denominator": "OA 状态可判定的论文",
+      "source_tables": "data/outputs/audits/tables/placebo_oa_by_group.csv",
+      "missing_rule": "OA 不可判定不进入分母；门禁见覆盖表。",
+      "script": "R/34_placebo_outcomes.R",
+      "table_fallback": "data/outputs/audits/tables/安慰剂结局_开放获取_data.csv",
+      "data_sha256": "40cfe1f5b780bf7aa582161c16eaabff12817fcfe802c3d280c751114656c092",
+      "alt_text": "点区间图：四组论文的 OA 占比。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/安慰剂/01_开放获取状态.svg",
+          "sha256": "2188ddb3a2952650fdc18ef4afbc8d06b378dbc950980c8b77af78a102a20d33"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/安慰剂/01_开放获取状态.png",
+          "sha256": "f607e5c1be459460bb3705dbf1fa716e472c4faba459d68458a8fa8a9dbaabe4"
+        }
+      }
+    },
+    {
+      "figure_id": "02_引用量分布",
+      "palette": "Morandi 低饱和（蓝/橙/绿/粉）",
+      "question": "批次类型与对照的引用量是否有明显残余差异？",
+      "denominator": "引用量可判定的论文",
+      "source_tables": "data/outputs/audits/tables/placebo_citations_by_group.csv",
+      "missing_rule": "引用缺失不进入箱线；快照日期不同。",
+      "script": "R/34_placebo_outcomes.R",
+      "table_fallback": "data/outputs/audits/tables/安慰剂结局_引用分布_data.csv",
+      "data_sha256": "583074b81a8231f304e9b1a86ab4ce56e4d61b94019319cfa7d991be294344fa",
+      "alt_text": "按组展示引用量分布的对数刻度箱线图。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/安慰剂/02_引用量分布.svg",
+          "sha256": "349337984dd703df5dec39265ae52ed8b31853cb43cd94ec22b94cd0a6a812a6"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/安慰剂/02_引用量分布.png",
+          "sha256": "4a7a98bb538eceb440b59b676ae5569aec2c4d4b6576e0608323410e453fa477"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+"test","statistic","df","p_value","note"
+"chisq_family_publication_process",7115.01267719654,2,0,"批次类型与该原因族标记的独立性；描述性检验，未校正。"
+"chisq_family_image_integrity",3703.42292855625,2,0,"批次类型与该原因族标记的独立性；描述性检验，未校正。"
+"chisq_family_plagiarism_authorship",3622.33511736434,2,0,"批次类型与该原因族标记的独立性；描述性检验，未校正。"
+"kruskal_lag_days",984.31262937368,2,1.81647028449483e-214,"撤稿时滞（非负有效值）的批次类型差异；描述性检验。"
+"kruskal_team_size",3820.30149770809,2,0,"团队人数的批次类型差异；描述性检验。"

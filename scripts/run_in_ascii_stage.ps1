@@ -10,6 +10,20 @@ param(
 
 $ErrorActionPreference = "Stop"
 
+# Copy-Item with a wildcard path silently skips some non-ASCII file names in
+# Windows PowerShell 5.1. Robocopy preserves them for Chinese figure files.
+function Copy-DirectoryContents {
+  param(
+    [Parameter(Mandatory = $true)][string]$Source,
+    [Parameter(Mandatory = $true)][string]$Destination
+  )
+  New-Item -ItemType Directory -Path $Destination -Force | Out-Null
+  robocopy $Source $Destination /E /NFL /NDL /NJH /NJS /NP /R:1 /W:1 | Out-Null
+  if ($LASTEXITCODE -ge 8) {
+    throw "robocopy failed with exit code $LASTEXITCODE ($Source -> $Destination)"
+  }
+}
+
 $projectRoot = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot "..")).Path
 $stageName = "retraction-resource-network-stage-" + (Get-Date -Format "yyyyMMddHHmmss") + "-" + [guid]::NewGuid().ToString("N").Substring(0, 8)
 $stageRoot = Join-Path $env:TEMP $stageName
@@ -17,16 +31,14 @@ $stageRoot = Join-Path $env:TEMP $stageName
 New-Item -ItemType Directory -Path $stageRoot -Force | Out-Null
 
 foreach ($relative in @("R", "scripts", "config", "tests", "app", "reports")) {
-  $source = Join-Path $projectRoot $relative
-  $destination = Join-Path $stageRoot $relative
-  New-Item -ItemType Directory -Path $destination -Force | Out-Null
-  Copy-Item -Path (Join-Path $source "*") -Destination $destination -Recurse -Force
+  Copy-DirectoryContents `
+    -Source (Join-Path $projectRoot $relative) `
+    -Destination (Join-Path $stageRoot $relative)
 }
 
 $docsSource = Join-Path $projectRoot "docs"
 $docsDestination = Join-Path $stageRoot "docs"
-New-Item -ItemType Directory -Path $docsDestination -Force | Out-Null
-Copy-Item -Path (Join-Path $docsSource "*") -Destination $docsDestination -Recurse -Force
+Copy-DirectoryContents -Source $docsSource -Destination $docsDestination
 
 foreach ($file in @("README.md", "CONTEXT.md", "CONTRIBUTING.md", ".gitattributes")) {
   Copy-Item -LiteralPath (Join-Path $projectRoot $file) -Destination (Join-Path $stageRoot $file) -Force
@@ -38,18 +50,17 @@ if (Test-Path -LiteralPath $githubSource) {
 }
 
 foreach ($relative in @("data\raw", "data\external", "data\reference")) {
-  $source = Join-Path $projectRoot $relative
-  $destination = Join-Path $stageRoot $relative
-  New-Item -ItemType Directory -Path $destination -Force | Out-Null
-  Copy-Item -Path (Join-Path $source "*") -Destination $destination -Recurse -Force
+  Copy-DirectoryContents `
+    -Source (Join-Path $projectRoot $relative) `
+    -Destination (Join-Path $stageRoot $relative)
 }
 
 if ($IncludeCache) {
   $cacheSource = Join-Path $projectRoot "data\cache"
   if (Test-Path -LiteralPath $cacheSource) {
-    $cacheDestination = Join-Path $stageRoot "data\cache"
-    New-Item -ItemType Directory -Path $cacheDestination -Force | Out-Null
-    Copy-Item -Path (Join-Path $cacheSource "*") -Destination $cacheDestination -Recurse -Force
+    Copy-DirectoryContents `
+      -Source $cacheSource `
+      -Destination (Join-Path $stageRoot "data\cache")
   }
 }
 
@@ -59,9 +70,9 @@ if (-not $IncludeCache) {
     if (-not (Test-Path -LiteralPath $source)) {
       continue
     }
-    $destination = Join-Path $stageRoot (Join-Path "data\cache" $relative)
-    New-Item -ItemType Directory -Path $destination -Force | Out-Null
-    Copy-Item -Path (Join-Path $source "*") -Destination $destination -Recurse -Force
+    Copy-DirectoryContents `
+      -Source $source `
+      -Destination (Join-Path $stageRoot (Join-Path "data\cache" $relative))
   }
 }
 
@@ -71,9 +82,9 @@ if ($IncludeOutputs) {
     if (-not (Test-Path -LiteralPath $source)) {
       continue
     }
-    $destination = Join-Path $stageRoot $relative
-    New-Item -ItemType Directory -Path $destination -Force | Out-Null
-    Copy-Item -Path (Join-Path $source "*") -Destination $destination -Recurse -Force
+    Copy-DirectoryContents `
+      -Source $source `
+      -Destination (Join-Path $stageRoot $relative)
   }
 }
 
@@ -102,9 +113,9 @@ foreach ($relative in @(
     continue
   }
 
-  $destination = Join-Path $projectRoot $relative
-  New-Item -ItemType Directory -Path $destination -Force | Out-Null
-  Copy-Item -Path (Join-Path $source "*") -Destination $destination -Recurse -Force
+  Copy-DirectoryContents `
+    -Source $source `
+    -Destination (Join-Path $projectRoot $relative)
 }
 
 if (-not $KeepStage) {

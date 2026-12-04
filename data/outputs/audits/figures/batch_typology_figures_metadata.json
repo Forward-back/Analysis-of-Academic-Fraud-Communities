@@ -1,0 +1,116 @@
+{
+  "contract_version": "1.0",
+  "generated_on": "2026-12-04",
+  "figures": [
+    {
+      "figure_id": "01_批次规模分布",
+      "palette": "Morandi 低饱和（蓝/橙/绿）",
+      "question": "同社同日撤稿通知的批次有多大、如何分布？",
+      "denominator": "6,794 个批次、24,974 篇论文",
+      "source_tables": ["data/outputs/audits/tables/batch_typology_batches.csv", "data/outputs/audits/tables/batch_typology_type_summary.csv"],
+      "missing_rule": "0 篇缺撤稿通知日期，未进入批次分类。",
+      "script": "R/29_batch_typology.R",
+      "table_fallback": "data/outputs/audits/tables/批次规模分布_data.csv",
+      "data_sha256": "4f6484f9500e6b38e2fde1cd7b5195c2278833cdae435bdbf06286cbfbace0cb",
+      "alt_text": "批次规模分布柱状图：单篇、小规模与大规模批次的批次数按论文数分箱。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次类型学/01_批次规模分布.svg",
+          "sha256": "bdcd0831300824238e83d49085d11159b5259a4c3a78e52700960677b283b67e"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次类型学/01_批次规模分布.png",
+          "sha256": "aee258ba721100b835c208ee9f7c65854ab1a8638fb777cf1d21d544a1bc80b8"
+        }
+      }
+    },
+    {
+      "figure_id": "02_批次类型时间构成",
+      "palette": "Morandi 低饱和（蓝/橙/绿）",
+      "question": "大规模批次在撤稿通知时间上如何变化？",
+      "denominator": "2010–2025 年撤稿通知的论文",
+      "source_tables": "data/outputs/audits/tables/batch_typology_year_composition.csv",
+      "missing_rule": "仅展示 2010–2025 年；其余年份保留在数据表。",
+      "script": "R/29_batch_typology.R",
+      "table_fallback": "data/outputs/audits/tables/批次类型时间构成_data.csv",
+      "data_sha256": "2ce22887ba5afa1c4012936527ca6ea62eb756e44ec5bda2b9084cf1c22fa75a",
+      "alt_text": "按年堆叠占比图：大规模批次、小规模批次与单篇通知的年度构成。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次类型学/02_批次类型时间构成.svg",
+          "sha256": "5c25e296340082eaf813f4d650fe18c409c2fca9c553132ff26f45a1bae5d1e1"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次类型学/02_批次类型时间构成.png",
+          "sha256": "557b6dbcc35b7d0a6ec8d55c33995435c842ea81559425e423d4b632a082d3cc"
+        }
+      }
+    },
+    {
+      "figure_id": "03_批次类型原因族构成",
+      "palette": "Morandi 低饱和（蓝/橙/绿）",
+      "question": "不同批次类型的原因族构成是否不同？",
+      "denominator": "三类批次类型的论文数",
+      "source_tables": "data/outputs/audits/tables/batch_typology_family_composition.csv",
+      "missing_rule": "原因族为多标签；占比分母为该类型论文数，不作互斥份额解释。",
+      "script": "R/29_batch_typology.R",
+      "table_fallback": "data/outputs/audits/tables/批次类型原因族构成_data.csv",
+      "data_sha256": "2f6afbce6d17eca12b1105d61288818cd7bd8b306739b206bbd9c12c07822eeb",
+      "alt_text": "分组条形图：三类批次中出版流程、图像完整性与剽窃/署名的占比及区间。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次类型学/03_批次类型原因族构成.svg",
+          "sha256": "0bacd1a47825bf864dcfc3df5db714889cd45b3a80f891a743068709b8094bc7"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次类型学/03_批次类型原因族构成.png",
+          "sha256": "b6a71df901d29d4519d74f6d2d5e46aba0b46af10b43528d944afaf9e8d428e5"
+        }
+      }
+    },
+    {
+      "figure_id": "04_批次类型撤稿时滞",
+      "palette": "Morandi 低饱和（蓝/橙/绿）",
+      "question": "大规模批次是否对应更长或更短的撤稿时滞？",
+      "denominator": "非负有效时滞的论文",
+      "source_tables": "data/outputs/audits/tables/batch_typology_lag_summary.csv",
+      "missing_rule": "负值与缺失时滞不进入箱线；长尾截断于 16 年。",
+      "script": "R/29_batch_typology.R",
+      "table_fallback": "data/outputs/audits/tables/批次类型撤稿时滞_data.csv",
+      "data_sha256": "23ce436994f0defbeaf71f8be0e9dbbdfcc5c716b21d18401990d2deb07b1284",
+      "alt_text": "箱线图：三类批次的撤稿时滞分布与中位数。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次类型学/04_批次类型撤稿时滞.svg",
+          "sha256": "fc6b354afe8c4569f43f094460fc8cc185ec8565e7c739d1712ddd511fdaa7e5"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次类型学/04_批次类型撤稿时滞.png",
+          "sha256": "b9a400fbb0e135a9a5dbfae5ff0bce3f6a7376e47230311b1ada670f2aa01067"
+        }
+      }
+    },
+    {
+      "figure_id": "05_批次类型团队规模",
+      "palette": "Morandi 低饱和（粉/蓝/绿/橙）",
+      "question": "不同批次类型的论文团队规模构成如何？",
+      "denominator": "作者人数非缺失的论文",
+      "source_tables": "data/outputs/audits/tables/batch_typology_team_distribution.csv",
+      "missing_rule": "0 篇缺作者人数，未计入占比。",
+      "script": "R/29_batch_typology.R",
+      "table_fallback": "data/outputs/audits/tables/批次类型团队规模_data.csv",
+      "data_sha256": "ee55ea2f190fcf2d65328573877b60525dc239e1b7741890f8508b8ec35cd97e",
+      "alt_text": "百分比堆叠条形图：三类批次论文的团队规模区间构成。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次类型学/05_批次类型团队规模.svg",
+          "sha256": "1f0f03c54dfd0793df192bf67975b1685984f37dc289beb7140ab6348dfb09f8"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次类型学/05_批次类型团队规模.png",
+          "sha256": "59301b360820c758e8d655a359c68a4755745761646478094f135385d11c12f0"
+        }
+      }
+    }
+  ]
+}

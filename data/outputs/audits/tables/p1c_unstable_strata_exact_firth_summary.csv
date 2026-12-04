@@ -1,0 +1,11 @@
+"metric","value"
+"unstable_strata_targets",6
+"exact_ok",0
+"exact_error",0
+"exact_unstable",6
+"approximate_ok",0
+"approximate_unstable",6
+"firth_logistic_available",1
+"firth_logistic_ok",3
+"firth_logistic_error",3
+"firth_logistic_unstable",0

@@ -1,0 +1,7 @@
+"metric","value"
+"labels_total","103"
+"labels_kept","55"
+"min_label_papers","100"
+"best_k","10"
+"best_mean_silhouette","0.156936856710113"
+"gate_status","exploratory_supported"

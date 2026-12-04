@@ -1,0 +1,61 @@
+"batch_type","batch_type_zh","reason_label","label_zh","papers","hits","share"
+"mega","大规模批次","Investigation by Journal/Publisher","期刊/出版社调查",14742,13550,0.919142585809252
+"mega","大规模批次","Unreliable Results and/or Conclusions","结果/结论不可靠",14742,10815,0.733618233618234
+"mega","大规模批次","Investigation by Third Party","第三方调查",14742,10563,0.716524216524216
+"mega","大规模批次","Concerns/Issues about Data","数据疑虑",14742,7681,0.521028354361688
+"mega","大规模批次","Concerns/Issues about Referencing/Attributions","引用/归属疑虑",14742,8651,0.58682675349342
+"mega","大规模批次","Paper Mill","论文工厂",14742,7895,0.535544702211369
+"mega","大规模批次","Concerns/Issues about Peer Review","同行评议疑虑",14742,8031,0.544770044770045
+"mega","大规模批次","Computer-Aided Content or Computer-Generated Content","计算机生成内容",14742,6742,0.457332790666124
+"mega","大规模批次","Concerns/Issues about Results and/or Conclusions","结果/结论疑虑",14742,6055,0.410731244064577
+"mega","大规模批次","Compromised Peer Review","同行评议受损",14742,5403,0.366503866503867
+"mega","大规模批次","Author Unresponsive","作者未回应",14742,283,0.0191968525301859
+"mega","大规模批次","Rogue Editor","违规编辑",14742,808,0.0548093881427215
+"mega","大规模批次","Upgrade/Update of Prior Notice(s)","通知升级或更新",14742,1488,0.100936100936101
+"mega","大规模批次","Error by Journal/Publisher","期刊或出版社失误",14742,1044,0.0708180708180708
+"mega","大规模批次","Duplication of/in Image","图像重复",14742,220,0.0149233482566816
+"mega","大规模批次","Concerns/Issues about Image","图像疑虑",14742,798,0.0541310541310541
+"mega","大规模批次","Original Data and/or Images not Provided and/or not Available","原始数据或图像不可得",14742,243,0.0164835164835165
+"mega","大规模批次","Unreliable Data","数据不可靠",14742,671,0.0455162121828789
+"mega","大规模批次","Euphemisms for Duplication","重复的委婉表述",14742,234,0.0158730158730159
+"mega","大规模批次","Duplication of/in Article","文章重复",14742,1144,0.0776014109347443
+"small","小规模批次","Investigation by Journal/Publisher","期刊/出版社调查",5332,2689,0.504313578394599
+"small","小规模批次","Unreliable Results and/or Conclusions","结果/结论不可靠",5332,1966,0.368717179294824
+"small","小规模批次","Investigation by Third Party","第三方调查",5332,1374,0.257689422355589
+"small","小规模批次","Concerns/Issues about Data","数据疑虑",5332,1278,0.239684921230308
+"small","小规模批次","Concerns/Issues about Referencing/Attributions","引用/归属疑虑",5332,673,0.126219054763691
+"small","小规模批次","Paper Mill","论文工厂",5332,1094,0.205176294073518
+"small","小规模批次","Concerns/Issues about Peer Review","同行评议疑虑",5332,591,0.110840210052513
+"small","小规模批次","Computer-Aided Content or Computer-Generated Content","计算机生成内容",5332,155,0.0290697674418605
+"small","小规模批次","Concerns/Issues about Results and/or Conclusions","结果/结论疑虑",5332,391,0.073330832708177
+"small","小规模批次","Compromised Peer Review","同行评议受损",5332,1034,0.193923480870218
+"small","小规模批次","Author Unresponsive","作者未回应",5332,1210,0.226931732933233
+"small","小规模批次","Rogue Editor","违规编辑",5332,1026,0.192423105776444
+"small","小规模批次","Upgrade/Update of Prior Notice(s)","通知升级或更新",5332,104,0.0195048762190548
+"small","小规模批次","Error by Journal/Publisher","期刊或出版社失误",5332,572,0.107276819204801
+"small","小规模批次","Duplication of/in Image","图像重复",5332,702,0.13165791447862
+"small","小规模批次","Concerns/Issues about Image","图像疑虑",5332,356,0.0667666916729182
+"small","小规模批次","Original Data and/or Images not Provided and/or not Available","原始数据或图像不可得",5332,613,0.11496624156039
+"small","小规模批次","Unreliable Data","数据不可靠",5332,329,0.0617029257314329
+"small","小规模批次","Euphemisms for Duplication","重复的委婉表述",5332,494,0.0926481620405101
+"small","小规模批次","Duplication of/in Article","文章重复",5332,38,0.00712678169542386
+"singleton","单篇通知","Investigation by Journal/Publisher","期刊/出版社调查",4900,1334,0.272244897959184
+"singleton","单篇通知","Unreliable Results and/or Conclusions","结果/结论不可靠",4900,1230,0.251020408163265
+"singleton","单篇通知","Investigation by Third Party","第三方调查",4900,743,0.151632653061224
+"singleton","单篇通知","Concerns/Issues about Data","数据疑虑",4900,949,0.193673469387755
+"singleton","单篇通知","Concerns/Issues about Referencing/Attributions","引用/归属疑虑",4900,262,0.053469387755102
+"singleton","单篇通知","Paper Mill","论文工厂",4900,430,0.0877551020408163
+"singleton","单篇通知","Concerns/Issues about Peer Review","同行评议疑虑",4900,127,0.0259183673469388
+"singleton","单篇通知","Computer-Aided Content or Computer-Generated Content","计算机生成内容",4900,36,0.0073469387755102
+"singleton","单篇通知","Concerns/Issues about Results and/or Conclusions","结果/结论疑虑",4900,274,0.0559183673469388
+"singleton","单篇通知","Compromised Peer Review","同行评议受损",4900,254,0.0518367346938775
+"singleton","单篇通知","Author Unresponsive","作者未回应",4900,1181,0.241020408163265
+"singleton","单篇通知","Rogue Editor","违规编辑",4900,425,0.086734693877551
+"singleton","单篇通知","Upgrade/Update of Prior Notice(s)","通知升级或更新",4900,146,0.0297959183673469
+"singleton","单篇通知","Error by Journal/Publisher","期刊或出版社失误",4900,110,0.0224489795918367
+"singleton","单篇通知","Duplication of/in Image","图像重复",4900,646,0.131836734693878
+"singleton","单篇通知","Concerns/Issues about Image","图像疑虑",4900,221,0.0451020408163265
+"singleton","单篇通知","Original Data and/or Images not Provided and/or not Available","原始数据或图像不可得",4900,490,0.1
+"singleton","单篇通知","Unreliable Data","数据不可靠",4900,288,0.0587755102040816
+"singleton","单篇通知","Euphemisms for Duplication","重复的委婉表述",4900,486,0.0991836734693878
+"singleton","单篇通知","Duplication of/in Article","文章重复",4900,30,0.00612244897959184

@@ -1,9 +1,7 @@
 # R 分析管道
 
-脚本从项目根目录运行，按编号执行。当前已完成 P0 的全部管道、
-P1 的机构层级与对照匹配阶段、M6 首轮平衡审计、作者网络基线和
-2023 本地事件拆解。
-其余编号文件在对应阶段创建。
+脚本从项目根目录运行，按编号执行。当前覆盖 P0 管道、P1 机构与对照、论文层模型、
+网络分析、2023 事件、资助审计、P0 收口与 P5 交付构建。
 
 ```text
 00_setup.R             环境、路径与依赖
@@ -14,20 +12,46 @@ P1 的机构层级与对照匹配阶段、M6 首轮平衡审计、作者网络�
 05_fetch_openalex.R    OpenAlex 抓取与缓存
 06_build_authorships.R 作者、机构、国家长表
 06a-06f                P1 机构抓取、层级、地区和论文富化
-07a-07g                P1 对照分层、候选池、匹配和对照解析
+07a-07h                P1 对照分层、候选池、匹配、对照解析与机构抓取
 08_match_balance_audit.R 对照缺口、匹配平衡和团队规模审计
+08a_freeze_analysis_samples.R 分析样本冻结与选择审计
 09_build_networks.R    作者网络与重复合作基线
-10_descriptive.R       描述性统计
-11_paper_models.R      论文层模型
-12_network_analysis.R  零模型与社群检验
-13_event_2023.R        2023 事件专项
-14_funding_audit.R     第二阶段资助审计
-15_exports.R           报告与 Shiny 输出
-16_run_all.R           全流程入口
+12_network_analysis.R  团队构成置换零模型
+12a_leiden_communities.R Leiden 社群多分辨率敏感性
+12b_select_audit_clusters.R 固定 25 个审计簇
+12c_degree_preserving_null.R 作者度保持零模型
+13_event_2023.R        2023 本地事件拆解
+13a_crossref_denominators.R 高频期刊 Crossref 年度分母
+13a_build_paper_descriptives.R 论文层案例对照面板
+13b_paper_models.R     论文层调整模型
+13c_paper_model_robustness.R 论文层稳健性
+14a_network_conditioned_profiles.R 网络原因族比较与审计簇画像
+15a_event_2023_external_evidence.R 2023 外部治理证据
+16a_funding_sample_and_coverage.R 资助样本冻结与 OpenAlex 覆盖
+16b_fetch_openalex_funders.R 资助机构名称解析
+16c_crossref_funding_supplement.R Crossref 资助与项目编号补充
+16d_source_symmetric_funding_comparison.R 同源资助比较
+16e_funding_official_project_verification.R 官方项目核验
+16f_funding_visualizations.R 资助覆盖与核验图
+17a_visualization_style_tests.R 历史证据生成器：风格测试图（无启动器）
+17b_palette_review_tests.R 历史证据生成器：色板审查图（无启动器）
 18_paper_optimization.R 论文层优化敏感性
-19_network_optimization.R 网络主信号与审计簇分解
-20_funding_scope_audit.R 资助范围收窄
-90_baseline_eda.R      已完成的基础 EDA
+19_network_optimization.R 网络主信号与审计簇批次分解
+20_funding_scope_audit.R 资助覆盖区间与 H5 范围收窄
+21_firth_sensitivity.R 不稳定层 exact/Firth 复核
+22_network_family_stratified_null.R 网络族内分层零模型
+23_funder_identity_reconciliation.R 资助机构身份统一
+24_match_entry_overlap_weights.R 匹配进入倾向诊断
+25_freeze_primary_effects.R P5 主结果表冻结
+26_build_app_data.R    四页 Shiny 应用数据构建
+28_control_network.R   对照组合作网络与 H3 特异性判定
+29_batch_typology.R    撤稿通知批次类型学与中文 SVG 图
+30_specification_curve.R 主效应规范曲线（仅冻结输出）
+31_funding_full_panel.R 全样本资助覆盖（批次类型）
+32_reason_label_combinations.R 原因标签共现与批次剖面
+33_author_position.R   作者位序与机构位势（含覆盖门禁）
+34_placebo_outcomes.R  安慰剂结局：OA 与引用量
+90_baseline_eda.R      基础 EDA
 ```
 
 当前 `09_build_networks.R` 已生成网络边和描述性结构；
@@ -35,7 +59,12 @@ P1 的机构层级与对照匹配阶段、M6 首轮平衡审计、作者网络�
 `12c_degree_preserving_null.R` 已完成作者度保持敏感性；
 `12b_select_audit_clusters.R` 已固定 25 个重复合作审计簇；
 `13a_crossref_denominators.R` 已完成前 20 期刊年度分母；
-`13_event_2023.R` 已完成本地构成；外部证据仍待接入。
+`13_event_2023.R` 已完成本地构成，外部治理证据见
+`15a_event_2023_external_evidence.R`。
+
+`17a_visualization_style_tests.R` 和 `17b_palette_review_tests.R` 是历史证据生成器，
+输出已被 `data/outputs/audits/figures/*_metadata.json` 冻结并由可视化测试校验；
+没有启动器，只在需要重建色板审查证据时手动运行。
 
 `18_paper_optimization.R`、`19_network_optimization.R` 和
 `20_funding_scope_audit.R` 是 2026-11-22 新增的后处理敏感性入口，
@@ -91,7 +120,7 @@ powershell -ExecutionPolicy Bypass -File scripts/run_in_ascii_stage.ps1 `
 
 共享函数放在 `lib/`。脚本不得在输出中写入 API key、邮箱或未脱敏缓存路径。
 
-输出遵循 [仓库文件与制品契约](../docs/decisions/0002-repository-file-contract.md)：
+输出遵循 [仓库文件与制品契约](../docs/08_决策记录/0002_仓库文件与制品契约.md)：
 
 - `data/external/` 只读第三方来源。
 - `data/reference/` 只读人工冻结映射。

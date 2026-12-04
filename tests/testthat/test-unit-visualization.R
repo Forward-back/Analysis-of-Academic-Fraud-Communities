@@ -157,7 +157,7 @@ test_that("palette review outputs and hashes are complete", {
       sha256_canonical_file(table_path),
       as.character(figure$data_sha256)
     )
-    expect_equal(length(figure$outputs), 4L)
+    expect_equal(length(figure$outputs), 2L)
     for (output in figure$outputs) {
       path <- file.path(project_root, as.character(output$path))
       expect_true(file.exists(path))

@@ -87,6 +87,24 @@ audit_theme <- function(palette_name = c("B", "C"), base_size = 8.5) {
     )
 }
 
+audit_figure_layout <- c(
+  p4_funding_coverage_source_symmetric = "资助审计/01_同源资助覆盖对比",
+  p4_funding_source_agreement = "资助审计/02_资助来源一致性",
+  p4_funding_official_verification_status = "资助审计/03_官方核验状态",
+  review_00_palette_swatches = "配色审查/01_色板总览",
+  review_01_tableau10_group_coverage = "配色审查/02_Tableau10组间覆盖",
+  review_02_viridis_funding_heatmap = "配色审查/03_Viridis资助热图",
+  review_03_rdbu_source_difference = "配色审查/04_RdBu来源差异",
+  review_04_bloomberg_monthly_index = "配色审查/05_Bloomberg月度指数",
+  review_05_signed_pair_source_difference = "配色审查/06_冷暖双色对来源差异",
+  review_06_tab10_soft_cluster_scatter = "配色审查/07_Tab10柔和色板簇散点",
+  review_07_gray_accent_batches = "配色审查/08_灰加强调批次图",
+  review_08_morandi_group_coverage = "配色审查/09_Morandi组间覆盖",
+  review_09_okabe_ito_group_coverage = "配色审查/10_OkabeIto组间覆盖",
+  style_test_b_group_coverage = "风格测试/01_B色板组间覆盖",
+  style_test_c_event_monthly = "风格测试/02_C色板事件月度"
+)
+
 save_audit_figure <- function(
     plot,
     output_dir,
@@ -100,23 +118,32 @@ save_audit_figure <- function(
     mobile_height_px = 1200L) {
   palette_name <- match.arg(palette_name)
   palette <- audit_palettes[[palette_name]]
-  ensure_dir(output_dir)
+
+  relative_target <- if (figure_id %in% names(audit_figure_layout)) {
+    audit_figure_layout[[figure_id]]
+  } else {
+    figure_id
+  }
+  figure_dir <- file.path(output_dir, dirname(relative_target))
+  base_id <- basename(relative_target)
+  ensure_dir(figure_dir)
+  temp_dir <- ensure_dir(file.path(tempdir(), "audit_figures"))
 
   paths <- c(
-    svg = file.path(output_dir, paste0(figure_id, ".svg")),
-    pdf = file.path(output_dir, paste0(figure_id, ".pdf")),
-    desktop_png = file.path(
-      output_dir,
-      paste0(figure_id, "_desktop.png")
-    ),
-    mobile_png = file.path(
-      output_dir,
-      paste0(figure_id, "_mobile.png")
+    svg = file.path(figure_dir, paste0(base_id, ".svg")),
+    desktop_png = file.path(figure_dir, paste0(base_id, ".png"))
+  )
+  temp_paths <- file.path(
+    temp_dir,
+    paste0(
+      "audit_figure_",
+      sprintf("%02d", abs(sum(utf8ToInt(base_id)) %% 97L)),
+      c(".svg", ".png")
     )
   )
 
   ggplot2::ggsave(
-    filename = paths[["svg"]],
+    filename = temp_paths[[1L]],
     plot = plot,
     device = grDevices::svg,
     width = report_width_mm,
@@ -124,17 +151,8 @@ save_audit_figure <- function(
     units = "mm",
     bg = palette[["paper"]]
   )
-  ggplot2::ggsave(
-    filename = paths[["pdf"]],
-    plot = plot,
-    device = grDevices::cairo_pdf,
-    width = report_width_mm,
-    height = report_height_mm,
-    units = "mm",
-    bg = palette[["paper"]]
-  )
   ragg::agg_png(
-    filename = paths[["desktop_png"]],
+    filename = temp_paths[[2L]],
     width = as.integer(desktop_width_px),
     height = as.integer(desktop_height_px),
     units = "px",
@@ -144,17 +162,14 @@ save_audit_figure <- function(
   )
   print(plot)
   grDevices::dev.off()
-  ragg::agg_png(
-    filename = paths[["mobile_png"]],
-    width = as.integer(mobile_width_px),
-    height = as.integer(mobile_height_px),
-    units = "px",
-    res = 144,
-    background = palette[["paper"]],
-    scaling = 1
-  )
-  print(plot)
-  grDevices::dev.off()
+  for (index in seq_along(paths)) {
+    if (!file.copy(temp_paths[[index]], paths[[index]],
+      overwrite = TRUE
+    )) {
+      stop("Failed to copy rendered figure: ", paths[[index]])
+    }
+  }
+  unlink(temp_paths)
 
   paths
 }

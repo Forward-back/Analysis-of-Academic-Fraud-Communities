@@ -10,4 +10,4 @@
 - `matched_sets.rds`
 - `networks/`
 
-字段定义见 `docs/data/dictionary.md`。
+字段定义见 `docs/02_数据/02_数据字典.md`。

@@ -1,0 +1,28 @@
+{
+  "contract_version": "1.0",
+  "generated_on": "2026-12-04",
+  "figures": [
+    {
+      "figure_id": "01_作者位序机构位势",
+      "palette": "Morandi 低饱和（蓝/橙/绿）",
+      "question": "批次类型在第一、最后与通讯作者的机构层级上是否不同？",
+      "denominator": "机构状态可判定的论文",
+      "source_tables": ["data/outputs/audits/tables/author_position_by_batch_type.csv", "data/outputs/audits/tables/author_position_coverage.csv"],
+      "missing_rule": "机构状态不可判定的论文不进入分母；覆盖率决定是否作描述性结论。",
+      "script": "R/33_author_position.R",
+      "table_fallback": "data/outputs/audits/tables/作者位序机构位势_data.csv",
+      "data_sha256": "bc3fc0fe9114f560a88c0e6c49c0b6172e9930d96e3eecd657b930f995d349c7",
+      "alt_text": "分组点区间图：三类批次在三种作者位序上的国字头机构占比。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/作者位序/01_作者位序机构位势.svg",
+          "sha256": "49db7b08a982c25f5b60e39e58f2697d889d8d0d7c37f5bb0b193668209031fd"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/作者位序/01_作者位序机构位势.png",
+          "sha256": "34d2fe9dbd0878172ef7a36c65b06d3671f07962721af71b35c8b17091eea284"
+        }
+      }
+    }
+  ]
+}
