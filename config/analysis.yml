@@ -77,7 +77,7 @@ quality_gates:
   exploratory_reason_family_min_doi: 1000
 
 communities:
-  primary_signal: "cross_paper_repeat_coauthorship_excess"
+  primary_signal: "cross_year_repeat_coauthorship_excess"
   min_papers: 5
   min_year_span: 2
   fixed_count: 25

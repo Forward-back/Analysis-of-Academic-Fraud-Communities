@@ -1,0 +1,2 @@
+"scenario","permutations","papers","nodes","pair_occurrences","repeat_observed","repeat_null_mean","repeat_observed_null_ratio","repeat_excess_per_1000_pair_occurrences","repeat_p_one_sided","multi_year_observed","multi_year_null_mean","multi_year_observed_null_ratio","multi_year_excess_per_1000_pair_occurrences","multi_year_p_one_sided"
+"one_control_per_case",200,22184,99284,339056,4813,7492.915,0.642340130643414,-7.9040482988061,1,3084,51.68,59.6749226006192,8.94341937615025,0.00497512437810945

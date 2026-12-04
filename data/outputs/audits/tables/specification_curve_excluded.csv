@@ -1,0 +1,4 @@
+"analysis_family","outcome_raw","model_group","specification","source","estimate","ci_low","ci_high","outcome","analysis_family_zh","outcome_zh"
+"family_image_integrity","cross_tier","条件 logistic","匹配层：出版社 fallback","匹配层敏感性",1.44104605547074e-09,0,Inf,"cross_tier","图像完整性","跨层级合作"
+"family_image_integrity","international","条件 logistic","匹配层：出版社 fallback","匹配层敏感性",1,0,Inf,"international","图像完整性","国际合作"
+"family_image_integrity","positive_distance","条件 logistic","匹配层：出版社 fallback","匹配层敏感性",1.45545845221242e-09,0,Inf,"positive_distance","图像完整性","正距离概率"

@@ -1,0 +1,10 @@
+"metric","value"
+"case_author_pairs",96066
+"control_author_links_with_authors",43906
+"groups_with_shared_author",13260
+"controls_sharing_any_retraction_author",17978
+"groups_with_within_match_shared_author",189
+"controls_sharing_within_match_author",207
+"groups_dose_0",8938
+"groups_dose_1",5463
+"groups_dose_2plus",7797

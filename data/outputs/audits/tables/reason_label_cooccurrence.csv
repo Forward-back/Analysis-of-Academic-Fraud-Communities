@@ -1,0 +1,1291 @@
+"label_a","label_b","jaccard"
+"Concerns/Issues about Peer Review","Concerns/Issues about Referencing/Attributions",0.74253944117088
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Results and/or Conclusions",0.701944652206432
+"Duplication of/in Article","Upgrade/Update of Prior Notice(s)",0.663846587704456
+"Investigation by Journal/Publisher","Unreliable Results and/or Conclusions",0.652920242830228
+"Concerns/Issues about Data","Concerns/Issues about Peer Review",0.636866116862608
+"Concerns/Issues about Referencing/Attributions","Unreliable Results and/or Conclusions",0.62816532118954
+"Investigation by Journal/Publisher","Investigation by Third Party",0.624409364261168
+"Concerns/Issues about Peer Review","Concerns/Issues about Results and/or Conclusions",0.623360268653584
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Referencing/Attributions",0.619033617563462
+"Investigation by Third Party","Unreliable Results and/or Conclusions",0.61802861299709
+"Investigation by Third Party","Paper Mill",0.610831693272104
+"Concerns/Issues about Data","Concerns/Issues about Referencing/Attributions",0.607222359633935
+"Concerns/Issues about Data","Concerns/Issues about Results and/or Conclusions",0.595165003837299
+"Concerns/Issues about Referencing/Attributions","Concerns/Issues about Results and/or Conclusions",0.589123867069486
+"Concerns/Issues about Data","Investigation by Third Party",0.566109685918325
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Peer Review",0.548533622988052
+"Concerns/Issues about Referencing/Attributions","Investigation by Third Party",0.547754761573752
+"Concerns/Issues about Peer Review","Unreliable Results and/or Conclusions",0.541692068007858
+"Concerns/Issues about Data","Unreliable Results and/or Conclusions",0.522145857197404
+"Concerns/Issues about Referencing/Attributions","Investigation by Journal/Publisher",0.516754160616553
+"Error in Data","Misconduct - Official Investigation(s) and/or Finding(s)",0.496894409937888
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Data",0.494321206743567
+"Concerns/Issues about Peer Review","Investigation by Third Party",0.491750783153498
+"Concerns/Issues about Peer Review","Investigation by Journal/Publisher",0.485021156558533
+"Computer-Aided Content or Computer-Generated Content","Investigation by Third Party",0.484708554125662
+"Paper Mill","Unreliable Results and/or Conclusions",0.472381072079432
+"Computer-Aided Content or Computer-Generated Content","Paper Mill",0.456748329621381
+"Concerns/Issues about Data","Investigation by Journal/Publisher",0.441437188565434
+"Investigation by Journal/Publisher","Paper Mill",0.436814649206856
+"Concerns/Issues about Results and/or Conclusions","Unreliable Results and/or Conclusions",0.434373486473397
+"Computer-Aided Content or Computer-Generated Content","Unreliable Results and/or Conclusions",0.4313832695462
+"Concerns/Issues about Results and/or Conclusions","Investigation by Third Party",0.420101017495059
+"Concerns/Issues about Results and/or Conclusions","Paper Mill",0.396590515749394
+"Concerns/Issues about Referencing/Attributions","Paper Mill",0.388138192973486
+"Computer-Aided Content or Computer-Generated Content","Investigation by Journal/Publisher",0.387577147386898
+"Concerns/Issues about Data","Paper Mill",0.370514820592824
+"Concerns/Issues about Results and/or Conclusions","Investigation by Journal/Publisher",0.353672127493592
+"Compromised Peer Review","Investigation by Journal/Publisher",0.336712208021155
+"Concerns/Issues about Peer Review","Paper Mill",0.325550853640741
+"Concerns/Issues about Article","Euphemisms for Duplication",0.324753974261923
+"Concerns/Issues about Authorship/Affiliation","Euphemisms for Duplication",0.321808510638298
+"Concerns/Issues about Image","Error by Journal/Publisher",0.295862933556206
+"Lack of Approval from Third Party","Misconduct - Official Investigation(s) and/or Finding(s)",0.289808917197452
+"Ethical Violations by Author","Falsification/Fabrication of Data",0.269162210338681
+"Euphemisms for Duplication","False/Forged Authorship",0.24512099921936
+"Error by Journal/Publisher","Plagiarism of Data",0.241830065359477
+"Error in Data","Lack of Approval from Third Party",0.236467236467236
+"Compromised Peer Review","Paper Mill",0.226307376113268
+"Ethical Violations by Author","Lack of Approval from Author",0.222413793103448
+"Compromised Peer Review","Error by Journal/Publisher",0.216681121711477
+"Duplication of Data","Unreliable Data",0.215075376884422
+"Concerns/Issues about Image","Plagiarism of Data",0.211683417085427
+"Compromised Peer Review","Unreliable Results and/or Conclusions",0.211564347164511
+"Objections by Third Party","Upgrade/Update of Prior Notice(s)",0.209470752089136
+"Ethical Violations by Author","Plagiarism of Image",0.208053691275168
+"Duplication of/in Image","Original Data and/or Images not Provided and/or not Available",0.189873417721519
+"Compromised Peer Review","Investigation by Third Party",0.187239519490071
+"Plagiarism of/in Article","Results Not Reproducible",0.181718061674009
+"Author Unresponsive","Duplication of/in Image",0.175394846217789
+"Error by Journal/Publisher","Rogue Editor",0.172748675691583
+"Misconduct - Official Investigation(s) and/or Finding(s)","Removed",0.170833333333333
+"Author Unresponsive","Original Data and/or Images not Provided and/or not Available",0.169965075669383
+"Falsification/Fabrication of Data","Lack of Approval from Author",0.167987321711569
+"Concerns/Issues about Results and/or Conclusions","Duplication of/in Article",0.165613519470977
+"Concerns/Issues about Peer Review","Upgrade/Update of Prior Notice(s)",0.162252022608888
+"Error in Data","Removed",0.161048689138577
+"Concerns/Issues about Authorship/Affiliation","Plagiarism of Data",0.160839160839161
+"Concerns/Issues about Human Subject Welfare","Euphemisms for Plagiarism",0.158640226628895
+"Computer-Aided Content or Computer-Generated Content","Duplication of/in Article",0.158441189020054
+"Concerns/Issues about Results and/or Conclusions","Upgrade/Update of Prior Notice(s)",0.157045143638851
+"Informed/Patient Consent - None/Withdrawn","Plagiarism of/in Article",0.155361050328228
+"Concerns/Issues about Image","Rogue Editor",0.15255312400888
+"Concerns/Issues about Human Subject Welfare","Concerns/Issues about Third Party Involvement",0.152372262773723
+"Concerns/Issues about Data","Upgrade/Update of Prior Notice(s)",0.151700949367089
+"Concerns/Issues about Referencing/Attributions","Upgrade/Update of Prior Notice(s)",0.149294631076829
+"Concerns/Issues about Third Party Involvement","Euphemisms for Plagiarism",0.148347425057648
+"Computer-Aided Content or Computer-Generated Content","Upgrade/Update of Prior Notice(s)",0.146351136964569
+"Lack of Approval from Third Party","Removed",0.142168674698795
+"Author Unresponsive","Informed/Patient Consent - None/Withdrawn",0.140433553251649
+"Objections by Author(s)","Plagiarism of/in Article",0.139512195121951
+"Duplication of/in Image","Rogue Editor",0.139327180708544
+"Lack of Approval from Author","Plagiarism of Image",0.136363636363636
+"Euphemisms for Duplication","Rogue Editor",0.13570961412688
+"Falsification/Fabrication of Data","Plagiarism of Image",0.133089133089133
+"Error in Results and/or Conclusions","Investigation by Company/Institution",0.130653266331658
+"Author Unresponsive","Plagiarism of/in Article",0.130047912388775
+"Compromised Peer Review","Duplication of Data",0.128083080917352
+"Duplication of/in Image","Informed/Patient Consent - None/Withdrawn",0.127792672028597
+"Concerns/Issues about Peer Review","Duplication of/in Article",0.127575277337559
+"Plagiarism of Data","Rogue Editor",0.122505985634477
+"Duplication of/in Image","Plagiarism of/in Article",0.12212570260603
+"Error by Journal/Publisher","Manipulation of Images",0.121878121878122
+"Compromised Peer Review","Concerns/Issues about Image",0.121679877624809
+"Concerns/Issues about Article","False/Forged Authorship",0.121026894865526
+"Concerns/Issues about Referencing/Attributions","Duplication of/in Article",0.116533967531796
+"Concerns/Issues about Data","Duplication of/in Article",0.116241718530416
+"Euphemisms for Duplication","Plagiarism of Data",0.114754098360656
+"Investigation by Third Party","Upgrade/Update of Prior Notice(s)",0.114133374546017
+"Informed/Patient Consent - None/Withdrawn","Results Not Reproducible",0.113672496025437
+"Error in Methods","Removed",0.10989010989011
+"Original Data and/or Images not Provided and/or not Available","Rogue Editor",0.107867240319607
+"Author Unresponsive","Rogue Editor",0.106798294817142
+"Compromised Peer Review","Rogue Editor",0.10644084559278
+"Unreliable Results and/or Conclusions","Upgrade/Update of Prior Notice(s)",0.10565852288683
+"Concerns/Issues about Article","Duplication of/in Image",0.104461942257218
+"Compromised Peer Review","Concerns/Issues about Referencing/Attributions",0.100913087588772
+"Lack of IRB/IACUC Approval and/or Compliance","Unreliable Data",0.0970961887477314
+"Duplication of/in Article","Paper Mill",0.096884028064383
+"Compromised Peer Review","Computer-Aided Content or Computer-Generated Content",0.0961461099042562
+"Informed/Patient Consent - None/Withdrawn","Original Data and/or Images not Provided and/or not Available",0.094106463878327
+"Paper Mill","Upgrade/Update of Prior Notice(s)",0.0938235294117647
+"Investigation by Journal/Publisher","Rogue Editor",0.0933950821479766
+"Manipulation of Images","Rogue Editor",0.0932336742722266
+"Error in Image","Misconduct - Official Investigation(s) and/or Finding(s)",0.0901960784313725
+"Computer-Aided Content or Computer-Generated Content","Duplication of Data",0.0897418570077037
+"Duplication of/in Article","Investigation by Third Party",0.0888854052359304
+"Investigation by Journal/Publisher","Upgrade/Update of Prior Notice(s)",0.0880049580258043
+"Error in Image","Lack of Approval from Third Party",0.0870827285921626
+"Concerns/Issues about Human Subject Welfare","Plagiarism of Data",0.0856553147574819
+"Error by Journal/Publisher","Investigation by Journal/Publisher",0.0856162457107498
+"Lack of IRB/IACUC Approval and/or Compliance","Manipulation of Images",0.0855263157894737
+"Author Unresponsive","Paper Mill",0.0850605652759085
+"Conflict of Interest","Plagiarism of Image",0.0843785632839225
+"Author Unresponsive","Error in Image",0.083969465648855
+"Author Unresponsive","Results Not Reproducible",0.0833622785689476
+"Euphemisms for Duplication","Notice - Limited or No Information",0.0812693498452012
+"Duplication of Data","Paper Mill",0.0802867383512545
+"Duplication of/in Article","Unreliable Results and/or Conclusions",0.080028378857751
+"Duplication of/in Image","Euphemisms for Duplication",0.0799689440993789
+"False/Forged Authorship","Rogue Editor",0.0788720882713527
+"False/Forged Authorship","Results Not Reproducible",0.0783289817232376
+"Concerns/Issues about Authorship/Affiliation","Concerns/Issues about Third Party Involvement",0.0777310924369748
+"Investigation by Third Party","Rogue Editor",0.0776166774868355
+"Author Unresponsive","Investigation by Third Party",0.0773224810552905
+"Concerns/Issues about Third Party Involvement","Euphemisms for Duplication",0.0743756786102063
+"Compromised Peer Review","Unreliable Data",0.0737451217871081
+"Date of Article and/or Notice Unknown","Error in Analyses",0.0730337078651685
+"Error in Data","Error in Image",0.0714285714285714
+"Error by Journal/Publisher","Lack of IRB/IACUC Approval and/or Compliance",0.0708661417322835
+"Concerns/Issues about Referencing/Attributions","Duplication of Data",0.0707434052757794
+"Concerns/Issues about Third Party Involvement","Plagiarism of Data",0.0706168831168831
+"Concerns/Issues about Article","Rogue Editor",0.0672012218403971
+"Plagiarism of/in Article","Rogue Editor",0.0664942741041744
+"Duplication of/in Article","Investigation by Journal/Publisher",0.0664206642066421
+"Conflict of Interest","Informed/Patient Consent - None/Withdrawn",0.0638801261829653
+"Author Unresponsive","Conflict of Interest",0.0619806094182825
+"Author Unresponsive","Concerns/Issues about Data",0.0617721518987342
+"Date of Article and/or Notice Unknown","Lack of Approval from Third Party",0.0616570327552987
+"Concerns/Issues about Data","Duplication of/in Image",0.0616096207215541
+"Concerns/Issues about Image","Investigation by Journal/Publisher",0.0612747843620477
+"Manipulation of Images","Plagiarism of Data",0.0612648221343874
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Image",0.0603701340140396
+"Error in Image","Removed",0.0593220338983051
+"Concerns/Issues about Data","Original Data and/or Images not Provided and/or not Available",0.0586022011099614
+"Author Unresponsive","Concerns/Issues about Image",0.058562091503268
+"Concerns/Issues about Data","Rogue Editor",0.0584602000869943
+"Duplication of Data","Unreliable Results and/or Conclusions",0.0582191780821918
+"Computer-Aided Content or Computer-Generated Content","Error by Journal/Publisher",0.0580400782013685
+"Concerns/Issues about Authorship/Affiliation","Error by Journal/Publisher",0.0579771476936098
+"Error in Text","Unreliable Data",0.0577445652173913
+"Error by Journal/Publisher","Unreliable Results and/or Conclusions",0.0577362548729668
+"False/Forged Authorship","Plagiarism of/in Article",0.0576519916142558
+"Duplication of Data","Investigation by Journal/Publisher",0.0568457930722721
+"Conflict of Interest","Duplication of/in Image",0.0560043080236941
+"Lack of IRB/IACUC Approval and/or Compliance","Plagiarism of/in Article",0.0558558558558559
+"Euphemisms for Duplication","Plagiarism of/in Article",0.0555873925501433
+"Author Unresponsive","Unreliable Results and/or Conclusions",0.0555450117036756
+"Rogue Editor","Unreliable Results and/or Conclusions",0.0553969901401142
+"Error in Text","Lack of IRB/IACUC Approval and/or Compliance",0.055052790346908
+"Investigation by Journal/Publisher","Lack of IRB/IACUC Approval and/or Compliance",0.0547002763209835
+"Duplication of/in Image","Investigation by Third Party",0.0544701006512729
+"Lack of Approval from Author","Plagiarism of Text",0.0535966149506347
+"Duplication of Data","Investigation by Third Party",0.0532336790726052
+"Results Not Reproducible","Rogue Editor",0.0529595015576324
+"Concerns/Issues about Authorship/Affiliation","Manipulation of Images",0.0528885272579333
+"Conflict of Interest","Plagiarism of/in Article",0.0525773195876289
+"Concerns/Issues about Referencing/Attributions","Error by Journal/Publisher",0.0520833333333333
+"Concerns/Issues about Image","Duplication of/in Image",0.0510714285714286
+"Error in Image","Original Data and/or Images not Provided and/or not Available",0.050906963136337
+"Compromised Peer Review","Plagiarism of Data",0.0504567203131796
+"Informed/Patient Consent - None/Withdrawn","Rogue Editor",0.0499673416067929
+"Investigation by Journal/Publisher","Unreliable Data",0.0499331997327989
+"Paper Mill","Rogue Editor",0.0497078651685393
+"Error by Journal/Publisher","Euphemisms for Duplication",0.048876204067071
+"Concerns/Issues about Authorship/Affiliation","Concerns/Issues about Image",0.0482926829268293
+"Concerns/Issues about Image","Euphemisms for Duplication",0.0477539457709429
+"Original Data and/or Images not Provided and/or not Available","Plagiarism of/in Article",0.0472148541114058
+"Duplication of/in Image","Paper Mill",0.0467797256097561
+"Duplication of/in Image","Investigation by Journal/Publisher",0.0465853791896769
+"Euphemisms for Duplication","Manipulation of Images",0.0464695232347616
+"Compromised Peer Review","Lack of IRB/IACUC Approval and/or Compliance",0.0464276157345464
+"Euphemisms for Duplication","Investigation by Journal/Publisher",0.0454064882310389
+"Concerns/Issues about Third Party Involvement","Unreliable Data",0.0453156822810591
+"Rogue Editor","Unreliable Data",0.0450795521508544
+"Author Unresponsive","Investigation by Journal/Publisher",0.0450603902136884
+"Concerns/Issues about Authorship/Affiliation","Rogue Editor",0.0444214876033058
+"Concerns/Issues about Peer Review","Error by Journal/Publisher",0.0443668993020937
+"Original Data and/or Images not Provided and/or not Available","Paper Mill",0.0439294026377036
+"Lack of IRB/IACUC Approval and/or Compliance","Unreliable Results and/or Conclusions",0.0437749896594513
+"Concerns/Issues about Image","Original Data and/or Images not Provided and/or not Available",0.0437284234752589
+"Copyright Claims","Error in Image",0.0435393258426966
+"Concerns/Issues about Peer Review","Lack of IRB/IACUC Approval and/or Compliance",0.043078872347165
+"Concerns/Issues about Third Party Involvement","Manipulation of Images",0.0421735604217356
+"Duplication of/in Image","Lack of IRB/IACUC Approval and/or Compliance",0.0421011973735033
+"Concerns/Issues about Image","Unreliable Data",0.0414548298787642
+"Date of Article and/or Notice Unknown","Unreliable Data",0.0412440838404327
+"Compromised Peer Review","Manipulation of Images",0.0411492925209356
+"Duplication of/in Image","Error in Image",0.0407426508509541
+"Author Unresponsive","Copyright Claims",0.0406874780778674
+"Euphemisms for Duplication","Investigation by Third Party",0.0406711107782189
+"Concerns/Issues about Third Party Involvement","Error in Text",0.0402414486921529
+"Euphemisms for Duplication","Results Not Reproducible",0.0401253918495298
+"Concerns/Issues about Peer Review","Objections by Third Party",0.0400996828273675
+"Error in Image","Informed/Patient Consent - None/Withdrawn",0.0399408284023669
+"Unreliable Data","Unreliable Results and/or Conclusions",0.0398287228981173
+"Concerns/Issues about Referencing/Attributions","Objections by Third Party",0.0397467828974678
+"Informed/Patient Consent - None/Withdrawn","Lack of IRB/IACUC Approval and/or Compliance",0.0393622321873443
+"Concerns/Issues about Third Party Involvement","Notice - Limited or No Information",0.0383351588170865
+"Plagiarism of Image","Removed",0.0382436260623229
+"Concerns/Issues about Image","Duplication of Data",0.0376967688483844
+"Conflict of Interest","Original Data and/or Images not Provided and/or not Available",0.0375894988066826
+"Author Unresponsive","Lack of IRB/IACUC Approval and/or Compliance",0.0370774263904035
+"Concerns/Issues about Data","Objections by Third Party",0.0370036101083032
+"Investigation by Third Party","Original Data and/or Images not Provided and/or not Available",0.03696584356055
+"Concerns/Issues about Image","Investigation by Third Party",0.0368867576540022
+"Author Unresponsive","Concerns/Issues about Article",0.0368217054263566
+"Duplication of/in Image","Unreliable Results and/or Conclusions",0.036595914565174
+"Concerns/Issues about Article","Plagiarism of/in Article",0.0365093499554764
+"Concerns/Issues about Peer Review","Manipulation of Images",0.0364530918036453
+"Error in Methods","Lack of Approval from Third Party",0.0364077669902913
+"Concerns/Issues about Third Party Involvement","Error by Journal/Publisher",0.0357588357588358
+"Concerns/Issues about Article","Informed/Patient Consent - None/Withdrawn",0.0353920888272033
+"Concerns/Issues about Referencing/Attributions","Rogue Editor",0.0351306475574587
+"Date of Article and/or Notice Unknown","Error in Data",0.0347593582887701
+"Euphemisms for Duplication","Informed/Patient Consent - None/Withdrawn",0.0343183984747378
+"Informed/Patient Consent - None/Withdrawn","Plagiarism of Image",0.0341530054644809
+"Paper Mill","Unreliable Data",0.0340931041143519
+"Duplication of/in Image","Results Not Reproducible",0.0338983050847458
+"Concerns/Issues about Data","Informed/Patient Consent - None/Withdrawn",0.0337805690360643
+"Original Data and/or Images not Provided and/or not Available","Unreliable Results and/or Conclusions",0.0337237479806139
+"Concerns/Issues about Referencing/Attributions","Lack of IRB/IACUC Approval and/or Compliance",0.0334651364644614
+"Concerns/Issues about Image","Informed/Patient Consent - None/Withdrawn",0.0332446808510638
+"False/Forged Authorship","Notice - Limited or No Information",0.032967032967033
+"Duplication of Data","Rogue Editor",0.0329167936604694
+"Date of Article and/or Notice Unknown","Error in Methods",0.0326086956521739
+"Conflict of Interest","Error in Image",0.0318237454100367
+"Concerns/Issues about Article","Notice - Limited or No Information",0.0315638450502152
+"Concerns/Issues about Article","Error in Image",0.0313807531380753
+"Author Unresponsive","Lack of Approval from Third Party",0.0312174817898023
+"Informed/Patient Consent - None/Withdrawn","Lack of Approval from Author",0.0311769290724864
+"Concerns/Issues about Third Party Involvement","Lack of IRB/IACUC Approval and/or Compliance",0.0310119695321001
+"Copyright Claims","Misconduct - Official Investigation(s) and/or Finding(s)",0.0310077519379845
+"Conflict of Interest","Ethical Violations by Author",0.0308555399719495
+"Author Unresponsive","Euphemisms for Duplication",0.0307529162248144
+"Concerns/Issues about Referencing/Attributions","Unreliable Data",0.0307109004739336
+"Concerns/Issues about Data","Euphemisms for Duplication",0.0306737095727921
+"Lack of Approval from Author","Misconduct by Author",0.0303687635574837
+"Error in Text","Misconduct - Official Investigation(s) and/or Finding(s)",0.0302197802197802
+"Concerns/Issues about Human Subject Welfare","Error by Journal/Publisher",0.0301065308012969
+"Concerns/Issues about Image","Error in Image",0.0299097065462754
+"Computer-Aided Content or Computer-Generated Content","Unreliable Data",0.0298133533759238
+"Duplication of/in Image","False/Forged Authorship",0.029039070749736
+"Error in Image","Results Not Reproducible",0.028735632183908
+"Date of Article and/or Notice Unknown","Misconduct - Official Investigation(s) and/or Finding(s)",0.028735632183908
+"False/Forged Authorship","Informed/Patient Consent - None/Withdrawn",0.0284615384615385
+"Conflict of Interest","Lack of Approval from Author",0.0284167794316644
+"Euphemisms for Duplication","Original Data and/or Images not Provided and/or not Available",0.0281124497991968
+"Compromised Peer Review","Concerns/Issues about Peer Review",0.0280996137967772
+"Investigation by Journal/Publisher","Original Data and/or Images not Provided and/or not Available",0.0280947723073579
+"Objections by Third Party","Unreliable Results and/or Conclusions",0.0280427046263345
+"Investigation by Journal/Publisher","Manipulation of Images",0.0278361642901778
+"Investigation by Third Party","Plagiarism of Data",0.0278036657347002
+"Misconduct by Author","Plagiarism of Image",0.0277777777777778
+"Copyright Claims","Lack of Approval from Third Party",0.0277777777777778
+"Ethical Violations by Author","Misconduct by Author",0.0273972602739726
+"Concerns/Issues about Third Party Involvement","Rogue Editor",0.0271739130434783
+"Manipulation of Images","Plagiarism of/in Article",0.0268336314847943
+"Concerns/Issues about Article","Original Data and/or Images not Provided and/or not Available",0.0267321331151118
+"Conflict of Interest","Misconduct by Author",0.0266393442622951
+"Concerns/Issues about Authorship/Affiliation","Unreliable Data",0.0263812842210055
+"Copyright Claims","Error in Data",0.026378896882494
+"Plagiarism of Image","Plagiarism of Text",0.0262582056892779
+"Investigation by Third Party","Objections by Third Party",0.026216935357646
+"False/Forged Authorship","Manipulation of Images",0.0261958997722096
+"Investigation by Third Party","Unreliable Data",0.0257766027759418
+"Copyright Claims","Original Data and/or Images not Provided and/or not Available",0.025657071339174
+"Lack of Approval from Third Party","Original Data and/or Images not Provided and/or not Available",0.0255610972568579
+"Error by Journal/Publisher","Investigation by Third Party",0.0255570584466434
+"Investigation by Company/Institution","Lack of Approval from Third Party",0.025062656641604
+"Concerns/Issues about Data","False/Forged Authorship",0.0250049810719267
+"Manipulation of Images","Unreliable Results and/or Conclusions",0.0246809110782032
+"Falsification/Fabrication of Data","Plagiarism of Text",0.0245901639344262
+"Error in Analyses","Unreliable Data",0.0245664739884393
+"Concerns/Issues about Image","Lack of Approval from Third Party",0.0244798041615667
+"Concerns/Issues about Peer Review","Rogue Editor",0.0244765006979991
+"Duplication of/in Image","Unreliable Data",0.024390243902439
+"Ethical Violations by Author","Plagiarism of Text",0.024113475177305
+"Copyright Claims","Removed",0.0240700218818381
+"Investigation by Journal/Publisher","Objections by Third Party",0.0240573281010067
+"Lack of IRB/IACUC Approval and/or Compliance","Original Data and/or Images not Provided and/or not Available",0.0239867659222498
+"Investigation by Journal/Publisher","Plagiarism of Data",0.0237772506494973
+"Concerns/Issues about Results and/or Conclusions","Lack of IRB/IACUC Approval and/or Compliance",0.0233346369443358
+"Investigation by Journal/Publisher","Plagiarism of/in Article",0.0231603800101186
+"Error in Methods","Notice - Limited or No Information",0.0230263157894737
+"Original Data and/or Images not Provided and/or not Available","Removed",0.0228648285137861
+"Objections by Author(s)","Results Not Reproducible",0.0228452751817238
+"Informed/Patient Consent - None/Withdrawn","Unreliable Results and/or Conclusions",0.0228251213011686
+"Manipulation of Images","Misconduct by Author",0.0228013029315961
+"Conflict of Interest","Falsification/Fabrication of Data",0.0227882037533512
+"Concerns/Issues about Third Party Involvement","Objections by Author(s)",0.0227272727272727
+"Informed/Patient Consent - None/Withdrawn","Investigation by Journal/Publisher",0.0222896551724138
+"Informed/Patient Consent - None/Withdrawn","Lack of Approval from Third Party",0.0219869706840391
+"Concerns/Issues about Third Party Involvement","Original Data and/or Images not Provided and/or not Available",0.0217812197483059
+"Concerns/Issues about Third Party Involvement","Falsification/Fabrication of Data",0.0216021602160216
+"Date of Article and/or Notice Unknown","Removed",0.0215311004784689
+"Concerns/Issues about Data","Plagiarism of/in Article",0.0215241419429901
+"Falsification/Fabrication of Data","Misconduct by Author",0.0213675213675214
+"Error in Analyses","Investigation by Company/Institution",0.0212765957446809
+"Compromised Peer Review","Concerns/Issues about Authorship/Affiliation",0.0209245076586433
+"Investigation by Third Party","Results Not Reproducible",0.0209240821406347
+"Concerns/Issues about Referencing/Attributions","Manipulation of Images",0.0209112031518335
+"Copyright Claims","Duplication of/in Image",0.0208447613823368
+"Concerns/Issues about Data","Results Not Reproducible",0.02080457503451
+"False/Forged Authorship","Investigation by Company/Institution",0.0207900207900208
+"Concerns/Issues about Image","Lack of IRB/IACUC Approval and/or Compliance",0.0207823960880196
+"Conflict of Interest","Results Not Reproducible",0.0207064555420219
+"Informed/Patient Consent - None/Withdrawn","Plagiarism of Text",0.0206264323911383
+"Original Data and/or Images not Provided and/or not Available","Results Not Reproducible",0.0205128205128205
+"Concerns/Issues about Image","Unreliable Results and/or Conclusions",0.0203594402811858
+"Informed/Patient Consent - None/Withdrawn","Investigation by Third Party",0.0203531876683628
+"Original Data and/or Images not Provided and/or not Available","Plagiarism of Text",0.0200945626477541
+"Error by Journal/Publisher","Error in Text",0.0199386503067485
+"Concerns/Issues about Third Party Involvement","Lack of Approval from Author",0.0198198198198198
+"Plagiarism of Image","Plagiarism of/in Article",0.0197764402407567
+"Concerns/Issues about Article","Investigation by Journal/Publisher",0.0195934913574686
+"Lack of IRB/IACUC Approval and/or Compliance","Rogue Editor",0.0195547533092659
+"Concerns/Issues about Authorship/Affiliation","False/Forged Authorship",0.0194174757281553
+"Conflict of Interest","Lack of IRB/IACUC Approval and/or Compliance",0.0194109772423025
+"Informed/Patient Consent - None/Withdrawn","Manipulation of Images",0.0193370165745856
+"False/Forged Authorship","Investigation by Third Party",0.019275792102388
+"Error in Analyses","Error in Data",0.0192307692307692
+"Lack of Approval from Third Party","Results Not Reproducible",0.0191780821917808
+"Compromised Peer Review","Concerns/Issues about Third Party Involvement",0.0191361399671952
+"Informed/Patient Consent - None/Withdrawn","Objections by Author(s)",0.0190735694822888
+"Concerns/Issues about Results and/or Conclusions","Unreliable Data",0.0188295165394402
+"Misconduct by Author","Plagiarism of Text",0.0187891440501044
+"Compromised Peer Review","Euphemisms for Duplication",0.0185543100115964
+"Author Unresponsive","Plagiarism of Text",0.0183394464821607
+"Concerns/Issues about Article","Investigation by Third Party",0.0183387270765912
+"Duplication of/in Image","Objections by Third Party",0.0183206106870229
+"Plagiarism of Image","Results Not Reproducible",0.0182741116751269
+"Manipulation of Images","Objections by Author(s)",0.0182516810758886
+"Duplication of/in Article","Error in Methods",0.0182370820668693
+"Investigation by Third Party","Plagiarism of/in Article",0.0182096403978577
+"Concerns/Issues about Authorship/Affiliation","Date of Article and/or Notice Unknown",0.0178571428571429
+"Euphemisms for Duplication","Lack of IRB/IACUC Approval and/or Compliance",0.0178028658271819
+"Copyright Claims","Rogue Editor",0.0175438596491228
+"Duplication of/in Image","Lack of Approval from Third Party",0.0174386920980926
+"Objections by Third Party","Rogue Editor",0.017384731670446
+"Computer-Aided Content or Computer-Generated Content","Plagiarism of Data",0.0172554347826087
+"Concerns/Issues about Human Subject Welfare","Unreliable Data",0.0170842824601367
+"Euphemisms for Duplication","Unreliable Data",0.0170731707317073
+"Compromised Peer Review","Error in Text",0.0169491525423729
+"Manipulation of Images","Unreliable Data",0.0168728908886389
+"Manipulation of Images","Results Not Reproducible",0.0168598524762908
+"Date of Article and/or Notice Unknown","Investigation by Company/Institution",0.0168539325842697
+"Compromised Peer Review","Concerns/Issues about Results and/or Conclusions",0.0168322086587308
+"Error in Analyses","Removed",0.0166666666666667
+"Error in Analyses","Error in Results and/or Conclusions",0.016597510373444
+"Concerns/Issues about Article","Conflict of Interest",0.0164113785557987
+"False/Forged Authorship","Investigation by Journal/Publisher",0.0163025019812068
+"Lack of IRB/IACUC Approval and/or Compliance","Upgrade/Update of Prior Notice(s)",0.0163004961020553
+"Concerns/Issues about Authorship/Affiliation","Investigation by Journal/Publisher",0.016229090506259
+"Concerns/Issues about Authorship/Affiliation","Copyright Claims",0.0161904761904762
+"Conflict of Interest","Lack of Approval from Third Party",0.0161527165932452
+"Concerns/Issues about Third Party Involvement","Plagiarism of Image",0.0161290322580645
+"Concerns/Issues about Data","Concerns/Issues about Image",0.0161203170028818
+"Investigation by Journal/Publisher","Results Not Reproducible",0.0160717306716292
+"Error in Data","Notice - Limited or No Information",0.0159744408945687
+"Duplication of/in Image","Plagiarism of Image",0.0157668418537984
+"Author Unresponsive","Unreliable Data",0.0156370161497052
+"Concerns/Issues about Image","Manipulation of Images",0.0155412647374062
+"Copyright Claims","Falsification/Fabrication of Data",0.0153139356814701
+"Duplication of/in Image","Plagiarism of Data",0.015311004784689
+"Error in Methods","Upgrade/Update of Prior Notice(s)",0.015233949945593
+"Copyright Claims","Investigation by Company/Institution",0.0151133501259446
+"Duplication of/in Image","Plagiarism of Text",0.0151120375195414
+"Concerns/Issues about Data","Lack of IRB/IACUC Approval and/or Compliance",0.0150818466065845
+"Error in Data","Original Data and/or Images not Provided and/or not Available",0.0150788211103496
+"Concerns/Issues about Image","Results Not Reproducible",0.015058561070831
+"Duplication of Data","Duplication of/in Image",0.0150489089541008
+"Concerns/Issues about Results and/or Conclusions","Error by Journal/Publisher",0.014900264359529
+"Concerns/Issues about Image","Plagiarism of Image",0.0146981627296588
+"Concerns/Issues about Article","Copyright Claims",0.01468788249694
+"Computer-Aided Content or Computer-Generated Content","Rogue Editor",0.0146815321779446
+"Misconduct - Official Investigation(s) and/or Finding(s)","Original Data and/or Images not Provided and/or not Available",0.0146750524109015
+"Concerns/Issues about Third Party Involvement","Ethical Violations by Author",0.0146654445462878
+"Error in Image","Euphemisms for Duplication",0.0146341463414634
+"Original Data and/or Images not Provided and/or not Available","Upgrade/Update of Prior Notice(s)",0.0144736842105263
+"Conflict of Interest","Plagiarism of Text",0.0144356955380577
+"Error in Results and/or Conclusions","False/Forged Authorship",0.0143149284253579
+"Error in Image","Rogue Editor",0.0142268813178585
+"Error in Analyses","Lack of Approval from Third Party",0.0141843971631206
+"Error in Methods","Results Not Reproducible",0.0141592920353982
+"Date of Article and/or Notice Unknown","Objections by Author(s)",0.0140845070422535
+"Concerns/Issues about Results and/or Conclusions","Duplication of/in Image",0.0140707206656063
+"Concerns/Issues about Human Subject Welfare","Lack of Approval from Third Party",0.0139949109414758
+"Lack of IRB/IACUC Approval and/or Compliance","Objections by Author(s)",0.0139647844565877
+"Error in Methods","False/Forged Authorship",0.0139442231075697
+"Misconduct by Author","Notice - Limited or No Information",0.0139372822299652
+"Paper Mill","Results Not Reproducible",0.0137718396711202
+"Concerns/Issues about Image","Concerns/Issues about Third Party Involvement",0.0137375651350071
+"Copyright Claims","Results Not Reproducible",0.0137362637362637
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Authorship/Affiliation",0.0136788109956596
+"Concerns/Issues about Image","Plagiarism of/in Article",0.013663967611336
+"Lack of IRB/IACUC Approval and/or Compliance","Objections by Third Party",0.0136186770428016
+"Plagiarism of/in Article","Unreliable Results and/or Conclusions",0.0135705878280136
+"Duplication of/in Article","Objections by Third Party",0.0135551447935921
+"Lack of IRB/IACUC Approval and/or Compliance","Results Not Reproducible",0.0135135135135135
+"Concerns/Issues about Article","Paper Mill",0.0133346905537459
+"Conflict of Interest","Copyright Claims",0.0132939438700148
+"Date of Article and/or Notice Unknown","Duplication of Data",0.0131964809384164
+"Duplication of Data","Informed/Patient Consent - None/Withdrawn",0.0131131617289947
+"Objections by Author(s)","Rogue Editor",0.0130293159609121
+"Date of Article and/or Notice Unknown","Falsification/Fabrication of Data",0.0130293159609121
+"Concerns/Issues about Human Subject Welfare","Error in Methods",0.0129449838187702
+"Concerns/Issues about Results and/or Conclusions","Original Data and/or Images not Provided and/or not Available",0.0129348235589602
+"Objections by Author(s)","Plagiarism of Image",0.0129151291512915
+"Concerns/Issues about Article","Concerns/Issues about Data",0.0128988458927359
+"Error in Analyses","Misconduct - Official Investigation(s) and/or Finding(s)",0.0128755364806867
+"Lack of Approval from Third Party","Unreliable Data",0.0127632418634333
+"Concerns/Issues about Image","Copyright Claims",0.0127504553734062
+"Concerns/Issues about Human Subject Welfare","Duplication of/in Image",0.0127450980392157
+"Concerns/Issues about Peer Review","Plagiarism of Data",0.0127367733507511
+"Duplication of Data","Original Data and/or Images not Provided and/or not Available",0.012678936605317
+"Computer-Aided Content or Computer-Generated Content","Euphemisms for Duplication",0.0125528212776535
+"Author Unresponsive","Duplication of Data",0.0125099813681129
+"Investigation by Company/Institution","Objections by Author(s)",0.0124610591900312
+"Euphemisms for Duplication","Paper Mill",0.0123774159763877
+"Concerns/Issues about Peer Review","Error in Text",0.012348450830714
+"Error in Image","Error in Methods",0.0122591943957968
+"Error in Results and/or Conclusions","Lack of Approval from Third Party",0.0122249388753056
+"Error in Image","Plagiarism of/in Article",0.0122065727699531
+"Concerns/Issues about Article","Lack of IRB/IACUC Approval and/or Compliance",0.0121506682867558
+"Error in Methods","Objections by Author(s)",0.0121212121212121
+"Duplication of/in Image","Manipulation of Images",0.0121182743577315
+"Informed/Patient Consent - None/Withdrawn","Upgrade/Update of Prior Notice(s)",0.0120210368144252
+"Concerns/Issues about Image","Conflict of Interest",0.0120206067544362
+"Duplication of/in Image","Upgrade/Update of Prior Notice(s)",0.0119375573921028
+"Lack of Approval from Third Party","Plagiarism of Text",0.0119225037257824
+"False/Forged Authorship","Lack of Approval from Third Party",0.0119047619047619
+"Author Unresponsive","Plagiarism of Image",0.0118973074514715
+"False/Forged Authorship","Plagiarism of Image",0.0118534482758621
+"Informed/Patient Consent - None/Withdrawn","Unreliable Data",0.0117222723174031
+"Concerns/Issues about Third Party Involvement","Duplication of/in Image",0.0117085862966175
+"Author Unresponsive","Misconduct - Official Investigation(s) and/or Finding(s)",0.0116448326055313
+"Concerns/Issues about Referencing/Attributions","Error in Text",0.0115992609320468
+"Concerns/Issues about Image","Paper Mill",0.0115265673320214
+"Error in Image","Lack of IRB/IACUC Approval and/or Compliance",0.0115236875800256
+"Investigation by Third Party","Lack of IRB/IACUC Approval and/or Compliance",0.011499304182231
+"Concerns/Issues about Results and/or Conclusions","Rogue Editor",0.0114903683676918
+"Date of Article and/or Notice Unknown","Original Data and/or Images not Provided and/or not Available",0.0113924050632911
+"Copyright Claims","Informed/Patient Consent - None/Withdrawn",0.011336032388664
+"Concerns/Issues about Data","Copyright Claims",0.0113016754238128
+"Concerns/Issues about Human Subject Welfare","Error in Analyses",0.0112721417069243
+"Error in Image","Investigation by Third Party",0.0112446087492298
+"Author Unresponsive","Upgrade/Update of Prior Notice(s)",0.0112308044923218
+"Date of Article and/or Notice Unknown","Plagiarism of Text",0.0112
+"Concerns/Issues about Authorship/Affiliation","Investigation by Third Party",0.0111987974445697
+"Concerns/Issues about Third Party Involvement","Investigation by Journal/Publisher",0.0111380679311866
+"Original Data and/or Images not Provided and/or not Available","Unreliable Data",0.0111324376199616
+"Objections by Author(s)","Unreliable Data",0.0110619469026549
+"Concerns/Issues about Article","Plagiarism of Text",0.011037527593819
+"Concerns/Issues about Third Party Involvement","Date of Article and/or Notice Unknown",0.010934393638171
+"Concerns/Issues about Article","Duplication of Data",0.0109223300970874
+"Date of Article and/or Notice Unknown","Informed/Patient Consent - None/Withdrawn",0.0108786610878661
+"Concerns/Issues about Article","Concerns/Issues about Third Party Involvement",0.0108780108780109
+"Rogue Editor","Upgrade/Update of Prior Notice(s)",0.0108750632271118
+"Concerns/Issues about Article","Concerns/Issues about Authorship/Affiliation",0.0108024691358025
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Third Party Involvement",0.0107668067226891
+"Conflict of Interest","Euphemisms for Duplication",0.0106918238993711
+"Copyright Claims","Plagiarism of Image",0.0106888361045131
+"Lack of Approval from Third Party","Rogue Editor",0.0106677202686685
+"Error in Text","Investigation by Company/Institution",0.0106666666666667
+"Author Unresponsive","Removed",0.0106420716566158
+"Concerns/Issues about Authorship/Affiliation","Lack of IRB/IACUC Approval and/or Compliance",0.0106157112526539
+"Duplication of Data","Lack of Approval from Third Party",0.0106082036775106
+"Falsification/Fabrication of Data","Lack of Approval from Third Party",0.0105740181268882
+"Error in Analyses","Objections by Author(s)",0.0105580693815988
+"False/Forged Authorship","Original Data and/or Images not Provided and/or not Available",0.0105324751316559
+"Concerns/Issues about Human Subject Welfare","Lack of Approval from Author",0.0105140186915888
+"Lack of Approval from Third Party","Notice - Limited or No Information",0.010482180293501
+"Concerns/Issues about Data","Unreliable Data",0.0104693140794224
+"Author Unresponsive","Error in Data",0.010431654676259
+"Error in Image","Unreliable Results and/or Conclusions",0.0104108440469536
+"Concerns/Issues about Peer Review","Unreliable Data",0.0103684316488826
+"Error in Text","Investigation by Journal/Publisher",0.0103629877116485
+"Investigation by Company/Institution","Notice - Limited or No Information",0.0103448275862069
+"Concerns/Issues about Article","Results Not Reproducible",0.0102986611740474
+"Lack of Approval from Author","Manipulation of Images",0.010250569476082
+"Euphemisms for Duplication","Unreliable Results and/or Conclusions",0.0101512738853503
+"Plagiarism of Image","Unreliable Results and/or Conclusions",0.0101227206545102
+"Concerns/Issues about Human Subject Welfare","Investigation by Third Party",0.0101180438448567
+"Ethical Violations by Author","Informed/Patient Consent - None/Withdrawn",0.0101167315175097
+"Original Data and/or Images not Provided and/or not Available","Plagiarism of Image",0.010079575596817
+"Lack of Approval from Author","Unreliable Results and/or Conclusions",0.0100456621004566
+"Concerns/Issues about Data","Plagiarism of Image",0.0100366724570546
+"Concerns/Issues about Authorship/Affiliation","Objections by Author(s)",0.00999231360491929
+"Copyright Claims","Paper Mill",0.00998336106489185
+"Concerns/Issues about Human Subject Welfare","Investigation by Company/Institution",0.00996677740863787
+"Informed/Patient Consent - None/Withdrawn","Paper Mill",0.00992893993964762
+"Concerns/Issues about Article","Unreliable Results and/or Conclusions",0.00992779783393502
+"Author Unresponsive","Objections by Author(s)",0.0097392397109645
+"Misconduct by Author","Original Data and/or Images not Provided and/or not Available",0.00972222222222222
+"Error in Data","Rogue Editor",0.00970054829185998
+"Author Unresponsive","Date of Article and/or Notice Unknown",0.00966183574879227
+"Objections by Author(s)","Original Data and/or Images not Provided and/or not Available",0.00963597430406852
+"Duplication of/in Image","Objections by Author(s)",0.00957854406130268
+"Copyright Claims","Ethical Violations by Author",0.0095389507154213
+"Concerns/Issues about Authorship/Affiliation","Original Data and/or Images not Provided and/or not Available",0.00952380952380952
+"Error in Image","Paper Mill",0.00951309328968904
+"Duplication of/in Image","Error by Journal/Publisher",0.00950045969966289
+"Date of Article and/or Notice Unknown","Lack of IRB/IACUC Approval and/or Compliance",0.00949598246895544
+"Plagiarism of/in Article","Unreliable Data",0.00948366701791359
+"Lack of Approval from Third Party","Plagiarism of Image",0.0094228504122497
+"Manipulation of Images","Plagiarism of Image",0.00936329588014981
+"Concerns/Issues about Image","Error in Data",0.00935828877005348
+"Computer-Aided Content or Computer-Generated Content","Euphemisms for Plagiarism",0.00935318139902516
+"Euphemisms for Duplication","Lack of Approval from Third Party",0.00933955970647098
+"Conflict of Interest","Unreliable Results and/or Conclusions",0.00931959918716278
+"Plagiarism of Image","Rogue Editor",0.0093156574704407
+"Concerns/Issues about Image","Date of Article and/or Notice Unknown",0.00930521091811414
+"Copyright Claims","Date of Article and/or Notice Unknown",0.00925925925925926
+"Results Not Reproducible","Unreliable Results and/or Conclusions",0.00921530298799218
+"Euphemisms for Duplication","Objections by Author(s)",0.00920598388952819
+"Copyright Claims","Lack of Approval from Author",0.00917431192660551
+"Concerns/Issues about Image","Removed",0.00911458333333333
+"Copyright Claims","False/Forged Authorship",0.00898203592814371
+"Concerns/Issues about Article","Concerns/Issues about Image",0.00897571277719113
+"Lack of IRB/IACUC Approval and/or Compliance","Misconduct by Author",0.00896495517522412
+"Concerns/Issues about Third Party Involvement","Plagiarism of Text",0.00881057268722467
+"Error in Analyses","Lack of IRB/IACUC Approval and/or Compliance",0.00880704563650921
+"Concerns/Issues about Results and/or Conclusions","Manipulation of Images",0.00877804096419117
+"Concerns/Issues about Authorship/Affiliation","Concerns/Issues about Human Subject Welfare",0.00872323552735924
+"Lack of Approval from Third Party","Plagiarism of/in Article",0.00870511425462459
+"Date of Article and/or Notice Unknown","Results Not Reproducible",0.00868306801736614
+"Date of Article and/or Notice Unknown","Error in Image",0.00862068965517241
+"Concerns/Issues about Image","Plagiarism of Text",0.00862068965517241
+"Concerns/Issues about Data","Lack of Approval from Third Party",0.00849718407272009
+"Error in Methods","Investigation by Company/Institution",0.00847457627118644
+"Concerns/Issues about Data","Error in Image",0.0084704507837601
+"Lack of Approval from Third Party","Upgrade/Update of Prior Notice(s)",0.00841584158415842
+"Lack of Approval from Third Party","Objections by Author(s)",0.00841346153846154
+"Error in Text","Unreliable Results and/or Conclusions",0.00840336134453781
+"Concerns/Issues about Human Subject Welfare","Ethical Violations by Author",0.00840336134453781
+"Error in Results and/or Conclusions","Lack of Approval from Author",0.00836820083682008
+"Error in Methods","Error in Results and/or Conclusions",0.00829875518672199
+"Falsification/Fabrication of Data","Unreliable Results and/or Conclusions",0.00820246775098149
+"Duplication of/in Article","Lack of IRB/IACUC Approval and/or Compliance",0.00817907877744296
+"Concerns/Issues about Third Party Involvement","Investigation by Third Party",0.00817336532693461
+"Duplication of Data","Euphemisms for Duplication",0.00817204301075269
+"Lack of Approval from Author","Lack of IRB/IACUC Approval and/or Compliance",0.00808080808080808
+"Concerns/Issues about Third Party Involvement","Investigation by Company/Institution",0.00806451612903226
+"Concerns/Issues about Data","Conflict of Interest",0.0080242685194246
+"Informed/Patient Consent - None/Withdrawn","Removed",0.00802139037433155
+"Error in Image","Plagiarism of Image",0.008
+"Concerns/Issues about Results and/or Conclusions","Duplication of Data",0.00796096558808423
+"Concerns/Issues about Third Party Involvement","Error in Analyses",0.00788288288288288
+"Error in Analyses","Error in Methods",0.0078125
+"Concerns/Issues about Peer Review","Concerns/Issues about Third Party Involvement",0.00773223175511069
+"Plagiarism of Text","Unreliable Results and/or Conclusions",0.00770254183880681
+"Error in Image","Investigation by Journal/Publisher",0.00765962205076596
+"Copyright Claims","Plagiarism of/in Article",0.00765864332603939
+"Concerns/Issues about Article","Manipulation of Images",0.00763358778625954
+"Date of Article and/or Notice Unknown","Rogue Editor",0.00762439807383628
+"Concerns/Issues about Referencing/Attributions","Duplication of/in Image",0.00758807588075881
+"Euphemisms for Duplication","Plagiarism of Text",0.00758533501896334
+"Concerns/Issues about Image","Lack of Approval from Author",0.0075187969924812
+"Copyright Claims","Plagiarism of Text",0.00748502994011976
+"Euphemisms for Duplication","Plagiarism of Image",0.00739056281978397
+"Concerns/Issues about Article","Plagiarism of Image",0.00736648250460405
+"Concerns/Issues about Image","Objections by Author(s)",0.00736454497632825
+"Error in Analyses","Plagiarism of Data",0.00736377025036819
+"Duplication of/in Article","Lack of Approval from Third Party",0.00733333333333333
+"Error in Analyses","Plagiarism of Image",0.00732064421669107
+"Concerns/Issues about Article","Lack of Approval from Third Party",0.00723763570566948
+"Error in Results and/or Conclusions","Unreliable Data",0.00717875089734386
+"Concerns/Issues about Image","Upgrade/Update of Prior Notice(s)",0.00711743772241993
+"Duplication of/in Image","Error in Data",0.00709639266706091
+"Concerns/Issues about Human Subject Welfare","Concerns/Issues about Peer Review",0.00707906774123285
+"Plagiarism of Text","Plagiarism of/in Article",0.00699300699300699
+"Paper Mill","Plagiarism of Text",0.00698797656972562
+"Concerns/Issues about Authorship/Affiliation","Informed/Patient Consent - None/Withdrawn",0.0069848661233993
+"Concerns/Issues about Human Subject Welfare","Falsification/Fabrication of Data",0.00696055684454756
+"Concerns/Issues about Human Subject Welfare","Concerns/Issues about Referencing/Attributions",0.00688966550174738
+"Misconduct by Author","Plagiarism of/in Article",0.00683994528043776
+"Falsification/Fabrication of Data","Informed/Patient Consent - None/Withdrawn",0.00683371298405467
+"Concerns/Issues about Image","Misconduct - Official Investigation(s) and/or Finding(s)",0.00679809653297077
+"Error in Results and/or Conclusions","Notice - Limited or No Information",0.00675675675675676
+"Duplication of/in Image","Falsification/Fabrication of Data",0.00675324675324675
+"Falsification/Fabrication of Data","Lack of IRB/IACUC Approval and/or Compliance",0.00671140939597315
+"Concerns/Issues about Results and/or Conclusions","Plagiarism of Image",0.00663900414937759
+"Concerns/Issues about Article","Unreliable Data",0.00662251655629139
+"Concerns/Issues about Third Party Involvement","Lack of Approval from Third Party",0.00662251655629139
+"Informed/Patient Consent - None/Withdrawn","Misconduct by Author",0.00662251655629139
+"Author Unresponsive","False/Forged Authorship",0.00658978583196046
+"Concerns/Issues about Human Subject Welfare","Error in Results and/or Conclusions",0.00656814449917898
+"Concerns/Issues about Authorship/Affiliation","Lack of Approval from Third Party",0.00656660412757974
+"Lack of IRB/IACUC Approval and/or Compliance","Plagiarism of Image",0.00655933214072749
+"False/Forged Authorship","Objections by Author(s)",0.00655737704918033
+"Removed","Results Not Reproducible",0.00649350649350649
+"Conflict of Interest","Objections by Author(s)",0.00647249190938511
+"Concerns/Issues about Authorship/Affiliation","Plagiarism of/in Article",0.00646087580760948
+"Investigation by Journal/Publisher","Plagiarism of Image",0.0064390785456564
+"Lack of Approval from Third Party","Paper Mill",0.00642087821043911
+"Misconduct by Author","Rogue Editor",0.00637755102040816
+"Duplication of Data","Error in Image",0.00636942675159236
+"Duplication of Data","Error in Data",0.00636435958631663
+"Error in Image","Notice - Limited or No Information",0.00635930047694754
+"Euphemisms for Plagiarism","Objections by Author(s)",0.0063441712926249
+"Lack of Approval from Third Party","Lack of IRB/IACUC Approval and/or Compliance",0.00633802816901408
+"Investigation by Company/Institution","Lack of Approval from Author",0.00632911392405063
+"Author Unresponsive","Concerns/Issues about Results and/or Conclusions",0.00632029994643814
+"Unreliable Data","Upgrade/Update of Prior Notice(s)",0.00631858995676754
+"Concerns/Issues about Data","Concerns/Issues about Third Party Involvement",0.00631717895530832
+"Concerns/Issues about Authorship/Affiliation","Notice - Limited or No Information",0.00630914826498423
+"Concerns/Issues about Article","Misconduct - Official Investigation(s) and/or Finding(s)",0.00626959247648903
+"Duplication of/in Image","Lack of Approval from Author",0.0062402496099844
+"Conflict of Interest","Date of Article and/or Notice Unknown",0.0062402496099844
+"Concerns/Issues about Article","Investigation by Company/Institution",0.00623052959501558
+"Date of Article and/or Notice Unknown","Plagiarism of Image",0.0062111801242236
+"Copyright Claims","Unreliable Results and/or Conclusions",0.00619020821609454
+"Error in Image","Falsification/Fabrication of Data",0.00613496932515337
+"Concerns/Issues about Image","Error in Text",0.00611995104039168
+"Date of Article and/or Notice Unknown","Duplication of/in Image",0.00608070757324489
+"Error in Analyses","Lack of Approval from Author",0.00607287449392713
+"Error in Image","Plagiarism of Text",0.00606060606060606
+"Concerns/Issues about Third Party Involvement","Unreliable Results and/or Conclusions",0.00605978075849391
+"Concerns/Issues about Referencing/Attributions","Euphemisms for Duplication",0.00605496040987424
+"Lack of Approval from Author","Lack of Approval from Third Party",0.00604229607250755
+"Error by Journal/Publisher","Misconduct - Official Investigation(s) and/or Finding(s)",0.00604063701263042
+"Error in Analyses","Falsification/Fabrication of Data",0.00603621730382294
+"Concerns/Issues about Authorship/Affiliation","Duplication of/in Image",0.00601374570446735
+"Conflict of Interest","Investigation by Company/Institution",0.006
+"Paper Mill","Removed",0.00597672223969802
+"Concerns/Issues about Human Subject Welfare","Investigation by Journal/Publisher",0.00595635715876197
+"Misconduct - Official Investigation(s) and/or Finding(s)","Rogue Editor",0.00595491280306253
+"Concerns/Issues about Human Subject Welfare","Euphemisms for Duplication",0.00587544065804935
+"Compromised Peer Review","Duplication of/in Image",0.00584581658750457
+"Objections by Third Party","Unreliable Data",0.00584453535943892
+"Ethical Violations by Author","Manipulation of Images",0.0058343057176196
+"Concerns/Issues about Data","Duplication of Data",0.00583196646619282
+"Concerns/Issues about Referencing/Attributions","Concerns/Issues about Third Party Involvement",0.00583033718783403
+"Error in Data","Euphemisms for Plagiarism",0.00582072176949942
+"Investigation by Company/Institution","Unreliable Data",0.00575539568345324
+"Lack of Approval from Author","Rogue Editor",0.00574492531597089
+"Concerns/Issues about Third Party Involvement","Error in Results and/or Conclusions",0.00571428571428571
+"Investigation by Third Party","Removed",0.00571115631356595
+"Duplication of Data","Misconduct - Official Investigation(s) and/or Finding(s)",0.00569568755085435
+"Concerns/Issues about Data","Manipulation of Images",0.00569003761211303
+"Concerns/Issues about Authorship/Affiliation","Investigation by Company/Institution",0.00568828213879408
+"Falsification/Fabrication of Data","Manipulation of Images",0.00564971751412429
+"Investigation by Third Party","Plagiarism of Image",0.00562139167426314
+"Notice - Limited or No Information","Removed",0.00561797752808989
+"Concerns/Issues about Article","Objections by Author(s)",0.00560747663551402
+"Compromised Peer Review","Error in Methods",0.00560389323108686
+"Concerns/Issues about Data","Plagiarism of Text",0.00557130290294204
+"Date of Article and/or Notice Unknown","Upgrade/Update of Prior Notice(s)",0.00555836280949975
+"Concerns/Issues about Results and/or Conclusions","Informed/Patient Consent - None/Withdrawn",0.00550170290804297
+"Date of Article and/or Notice Unknown","Error in Results and/or Conclusions",0.00547945205479452
+"Investigation by Company/Institution","Plagiarism of/in Article",0.00544959128065395
+"False/Forged Authorship","Removed",0.0054249547920434
+"Duplication of/in Image","Misconduct - Official Investigation(s) and/or Finding(s)",0.00540540540540541
+"Duplication of Data","Plagiarism of Image",0.0053603335318642
+"Concerns/Issues about Peer Review","Euphemisms for Duplication",0.0053481331987891
+"False/Forged Authorship","Lack of IRB/IACUC Approval and/or Compliance",0.0053226879574185
+"Concerns/Issues about Human Subject Welfare","Duplication of/in Article",0.00529100529100529
+"Lack of Approval from Author","Original Data and/or Images not Provided and/or not Available",0.00528169014084507
+"Concerns/Issues about Image","Ethical Violations by Author",0.00526932084309133
+"Author Unresponsive","Concerns/Issues about Authorship/Affiliation",0.00524781341107872
+"Duplication of/in Article","Error in Analyses",0.0052434456928839
+"Investigation by Journal/Publisher","Removed",0.00521069324875397
+"Error in Analyses","Error in Image",0.00519930675909879
+"Error in Data","Results Not Reproducible",0.00519930675909879
+"Conflict of Interest","False/Forged Authorship",0.00519480519480519
+"Ethical Violations by Author","Plagiarism of/in Article",0.00518134715025907
+"Concerns/Issues about Authorship/Affiliation","Concerns/Issues about Peer Review",0.00517204982056154
+"Investigation by Third Party","Lack of Approval from Third Party",0.00511112832029737
+"Plagiarism of/in Article","Upgrade/Update of Prior Notice(s)",0.00509770603228547
+"Lack of Approval from Author","Plagiarism of/in Article",0.00505050505050505
+"Error in Analyses","Error in Text",0.00503778337531486
+"Conflict of Interest","Investigation by Journal/Publisher",0.00503468337435668
+"Compromised Peer Review","Concerns/Issues about Human Subject Welfare",0.00503285334824549
+"Copyright Claims","Misconduct by Author",0.0050125313283208
+"Investigation by Third Party","Plagiarism of Text",0.00500192381685264
+"Computer-Aided Content or Computer-Generated Content","Lack of IRB/IACUC Approval and/or Compliance",0.00498566620964726
+"Conflict of Interest","Rogue Editor",0.00492610837438424
+"Duplication of Data","Error by Journal/Publisher",0.00492610837438424
+"Duplication of/in Article","Rogue Editor",0.00492182976259409
+"Conflict of Interest","Investigation by Third Party",0.0048424289008455
+"Error in Analyses","Upgrade/Update of Prior Notice(s)",0.00484131253362023
+"Concerns/Issues about Third Party Involvement","Paper Mill",0.0048347311297484
+"Copyright Claims","Objections by Author(s)",0.00482509047044632
+"Concerns/Issues about Results and/or Conclusions","Lack of Approval from Author",0.00482064369771728
+"False/Forged Authorship","Unreliable Data",0.00481637567730283
+"Euphemisms for Plagiarism","Misconduct by Author",0.00480192076830732
+"Notice - Limited or No Information","Results Not Reproducible",0.0048
+"Date of Article and/or Notice Unknown","Euphemisms for Duplication",0.0047978067169294
+"Concerns/Issues about Results and/or Conclusions","Plagiarism of/in Article",0.00478599753862984
+"Lack of Approval from Third Party","Unreliable Results and/or Conclusions",0.00477461030754108
+"Date of Article and/or Notice Unknown","False/Forged Authorship",0.00476190476190476
+"Concerns/Issues about Image","Concerns/Issues about Results and/or Conclusions",0.00471639568077448
+"Investigation by Journal/Publisher","Objections by Author(s)",0.00471488795207455
+"Author Unresponsive","Misconduct by Author",0.00469483568075117
+"Concerns/Issues about Image","Error in Methods",0.00467914438502674
+"Copyright Claims","Euphemisms for Duplication",0.00466666666666667
+"Investigation by Company/Institution","Misconduct - Official Investigation(s) and/or Finding(s)",0.00465116279069767
+"Concerns/Issues about Article","Error in Results and/or Conclusions",0.00462962962962963
+"Duplication of Data","Removed",0.0046189376443418
+"Error in Results and/or Conclusions","Objections by Author(s)",0.00460122699386503
+"Falsification/Fabrication of Data","Rogue Editor",0.00458540313335881
+"Date of Article and/or Notice Unknown","Plagiarism of/in Article",0.0045662100456621
+"Euphemisms for Duplication","Misconduct by Author",0.00455927051671732
+"Concerns/Issues about Authorship/Affiliation","Misconduct by Author",0.00455580865603645
+"Concerns/Issues about Article","Error in Methods",0.00453857791225416
+"Error in Data","Paper Mill",0.00452108085374829
+"Concerns/Issues about Authorship/Affiliation","Error in Results and/or Conclusions",0.00451977401129944
+"Investigation by Company/Institution","Plagiarism of Image",0.00451127819548872
+"Concerns/Issues about Human Subject Welfare","Conflict of Interest",0.00450958286358512
+"Error in Results and/or Conclusions","Misconduct by Author",0.0045045045045045
+"Concerns/Issues about Third Party Involvement","Error in Methods",0.00449943757030371
+"Concerns/Issues about Data","Lack of Approval from Author",0.00449701828135693
+"Investigation by Journal/Publisher","Lack of Approval from Third Party",0.00449640287769784
+"Error in Data","Objections by Author(s)",0.00446428571428571
+"Ethical Violations by Author","Investigation by Company/Institution",0.00444444444444444
+"Euphemisms for Duplication","Falsification/Fabrication of Data",0.00443880786303107
+"Concerns/Issues about Article","Falsification/Fabrication of Data",0.00443458980044346
+"Lack of Approval from Author","Objections by Author(s)",0.0044296788482835
+"Concerns/Issues about Authorship/Affiliation","Error in Data",0.00441988950276243
+"Informed/Patient Consent - None/Withdrawn","Notice - Limited or No Information",0.00440917107583774
+"Concerns/Issues about Image","Concerns/Issues about Referencing/Attributions",0.00439842389810318
+"Error in Results and/or Conclusions","Ethical Violations by Author",0.0043956043956044
+"Concerns/Issues about Authorship/Affiliation","Falsification/Fabrication of Data",0.00438981562774363
+"Author Unresponsive","Concerns/Issues about Third Party Involvement",0.00438084112149533
+"Concerns/Issues about Results and/or Conclusions","Objections by Third Party",0.0043527099129458
+"Compromised Peer Review","Date of Article and/or Notice Unknown",0.00433964993490525
+"Euphemisms for Duplication","Removed",0.00433839479392625
+"Investigation by Third Party","Manipulation of Images",0.00433690938141977
+"Concerns/Issues about Third Party Involvement","Conflict of Interest",0.00433651344319167
+"Manipulation of Images","Original Data and/or Images not Provided and/or not Available",0.00430570505920344
+"Concerns/Issues about Results and/or Conclusions","Falsification/Fabrication of Data",0.00424929178470255
+"Concerns/Issues about Article","Removed",0.00423728813559322
+"Concerns/Issues about Authorship/Affiliation","Removed",0.00423280423280423
+"Error in Analyses","Misconduct by Author",0.00421940928270042
+"Manipulation of Images","Objections by Third Party",0.00421496311907271
+"Objections by Author(s)","Removed",0.00421348314606742
+"Paper Mill","Plagiarism of/in Article",0.00419790104947526
+"Duplication of/in Image","Misconduct by Author",0.00419412822049131
+"Falsification/Fabrication of Data","Investigation by Company/Institution",0.00418410041841004
+"Objections by Third Party","Paper Mill",0.00417898277443686
+"Date of Article and/or Notice Unknown","Unreliable Results and/or Conclusions",0.00415375950436497
+"Concerns/Issues about Results and/or Conclusions","Copyright Claims",0.00415234822451317
+"Concerns/Issues about Data","Concerns/Issues about Human Subject Welfare",0.004149377593361
+"Error in Results and/or Conclusions","Falsification/Fabrication of Data",0.0041407867494824
+"Paper Mill","Plagiarism of Image",0.00412640901771337
+"False/Forged Authorship","Misconduct - Official Investigation(s) and/or Finding(s)",0.00412371134020619
+"Lack of Approval from Third Party","Objections by Third Party",0.00411522633744856
+"Compromised Peer Review","Concerns/Issues about Data",0.0041134837577884
+"Misconduct - Official Investigation(s) and/or Finding(s)","Plagiarism of/in Article",0.00410396716826265
+"Error in Data","Investigation by Company/Institution",0.00409836065573771
+"Falsification/Fabrication of Data","Original Data and/or Images not Provided and/or not Available",0.00409596255119953
+"Results Not Reproducible","Unreliable Data",0.00405561993047509
+"Concerns/Issues about Authorship/Affiliation","Concerns/Issues about Data",0.00404173324560579
+"Error in Results and/or Conclusions","Lack of IRB/IACUC Approval and/or Compliance",0.00403225806451613
+"Concerns/Issues about Image","Falsification/Fabrication of Data",0.00402761795166858
+"Copyright Claims","Investigation by Third Party",0.004024456311431
+"Error in Data","Error in Results and/or Conclusions",0.00401606425702811
+"Concerns/Issues about Image","False/Forged Authorship",0.00400228702115495
+"Error by Journal/Publisher","Unreliable Data",0.00399733510992672
+"Author Unresponsive","Ethical Violations by Author",0.00399467376830892
+"Error in Methods","Plagiarism of/in Article",0.00398406374501992
+"Error in Data","Falsification/Fabrication of Data",0.00397614314115308
+"Error in Analyses","Plagiarism of/in Article",0.00397350993377483
+"Conflict of Interest","Duplication of Data",0.003955174686882
+"Conflict of Interest","Error in Results and/or Conclusions",0.00395256916996047
+"Error in Data","Plagiarism of/in Article",0.00394736842105263
+"Duplication of/in Image","Euphemisms for Plagiarism",0.00393356643356643
+"Error in Analyses","False/Forged Authorship",0.00392927308447937
+"Error in Data","Plagiarism of Text",0.00389863547758285
+"Error in Data","False/Forged Authorship",0.00389105058365759
+"Concerns/Issues about Image","Objections by Third Party",0.00388672959466963
+"Copyright Claims","Investigation by Journal/Publisher",0.00387705793111198
+"Concerns/Issues about Human Subject Welfare","Objections by Author(s)",0.00386847195357834
+"Author Unresponsive","Compromised Peer Review",0.00385893450530603
+"Conflict of Interest","Error in Analyses",0.00383877159309021
+"Lack of IRB/IACUC Approval and/or Compliance","Notice - Limited or No Information",0.00382262996941896
+"Concerns/Issues about Article","Date of Article and/or Notice Unknown",0.00382165605095541
+"Error in Data","Error in Methods",0.00381679389312977
+"Copyright Claims","Unreliable Data",0.00380952380952381
+"Concerns/Issues about Data","Falsification/Fabrication of Data",0.00380896571930853
+"Plagiarism of Image","Unreliable Data",0.00380641653072322
+"Euphemisms for Duplication","Misconduct - Official Investigation(s) and/or Finding(s)",0.00380228136882129
+"Concerns/Issues about Referencing/Attributions","Notice - Limited or No Information",0.00380189066995479
+"Compromised Peer Review","Removed",0.00380116959064327
+"Euphemisms for Duplication","Investigation by Company/Institution",0.00379075056861259
+"Author Unresponsive","Manipulation of Images",0.00377121307353866
+"Informed/Patient Consent - None/Withdrawn","Investigation by Company/Institution",0.00376647834274953
+"Error in Methods","Euphemisms for Duplication",0.0037397157816006
+"Error in Data","Euphemisms for Duplication",0.0037202380952381
+"Removed","Rogue Editor",0.00371134020618557
+"Lack of Approval from Author","Results Not Reproducible",0.00370828182941904
+"Concerns/Issues about Human Subject Welfare","Duplication of Data",0.00369913686806412
+"Error in Analyses","Informed/Patient Consent - None/Withdrawn",0.00369685767097967
+"Misconduct - Official Investigation(s) and/or Finding(s)","Paper Mill",0.00368809272918862
+"Falsification/Fabrication of Data","Removed",0.00368324125230203
+"Duplication of/in Image","Ethical Violations by Author",0.00367840252233316
+"Investigation by Journal/Publisher","Notice - Limited or No Information",0.00367418461364536
+"Date of Article and/or Notice Unknown","Paper Mill",0.00363221253632213
+"Falsification/Fabrication of Data","Unreliable Data",0.0036319612590799
+"Falsification/Fabrication of Data","Notice - Limited or No Information",0.00362976406533575
+"Investigation by Company/Institution","Results Not Reproducible",0.00361663652802893
+"Plagiarism of Text","Removed",0.00361663652802893
+"Concerns/Issues about Human Subject Welfare","Concerns/Issues about Results and/or Conclusions",0.00361512791991101
+"Informed/Patient Consent - None/Withdrawn","Objections by Third Party",0.00361271676300578
+"Concerns/Issues about Data","Error in Data",0.00359748176276606
+"Error in Image","Misconduct by Author",0.00359712230215827
+"Misconduct by Author","Unreliable Data",0.00359453630481668
+"Euphemisms for Plagiarism","Investigation by Company/Institution",0.00358851674641148
+"Copyright Claims","Error in Text",0.00357142857142857
+"Ethical Violations by Author","Original Data and/or Images not Provided and/or not Available",0.00356718192627824
+"Concerns/Issues about Human Subject Welfare","Plagiarism of/in Article",0.0035650623885918
+"Duplication of Data","Lack of IRB/IACUC Approval and/or Compliance",0.00355239786856128
+"Error in Methods","Unreliable Data",0.00354358610914245
+"Concerns/Issues about Third Party Involvement","False/Forged Authorship",0.00350262697022767
+"Concerns/Issues about Third Party Involvement","Informed/Patient Consent - None/Withdrawn",0.00349854227405248
+"Ethical Violations by Author","Unreliable Results and/or Conclusions",0.00349577011815703
+"Error in Analyses","Results Not Reproducible",0.00349040139616056
+"Misconduct - Official Investigation(s) and/or Finding(s)","Notice - Limited or No Information",0.00347222222222222
+"Error in Results and/or Conclusions","Removed",0.00346020761245675
+"Duplication of/in Image","Removed",0.00345423143350604
+"Concerns/Issues about Data","Error by Journal/Publisher",0.00345006037605658
+"Concerns/Issues about Third Party Involvement","Misconduct by Author",0.00344827586206897
+"Concerns/Issues about Human Subject Welfare","Plagiarism of Text",0.00342857142857143
+"Concerns/Issues about Authorship/Affiliation","Misconduct - Official Investigation(s) and/or Finding(s)",0.00342075256556442
+"Ethical Violations by Author","Lack of IRB/IACUC Approval and/or Compliance",0.00340831629175187
+"Concerns/Issues about Data","Misconduct - Official Investigation(s) and/or Finding(s)",0.00340681362725451
+"Concerns/Issues about Data","Error in Results and/or Conclusions",0.00340374411853038
+"Concerns/Issues about Data","Objections by Author(s)",0.00336118313646404
+"Concerns/Issues about Image","Error in Analyses",0.00333333333333333
+"Concerns/Issues about Authorship/Affiliation","Error in Analyses",0.00332963374028857
+"Duplication of Data","Plagiarism of Text",0.00332225913621262
+"Plagiarism of Text","Upgrade/Update of Prior Notice(s)",0.00331596399810516
+"Author Unresponsive","Lack of Approval from Author",0.00329924117452986
+"Conflict of Interest","Manipulation of Images",0.0032967032967033
+"Error in Text","Ethical Violations by Author",0.00328407224958949
+"Concerns/Issues about Authorship/Affiliation","Error in Image",0.00327868852459016
+"Date of Article and/or Notice Unknown","Investigation by Journal/Publisher",0.00326447909044858
+"Date of Article and/or Notice Unknown","Lack of Approval from Author",0.00324149108589951
+"Objections by Author(s)","Unreliable Results and/or Conclusions",0.00324048538334253
+"False/Forged Authorship","Paper Mill",0.00317330330637732
+"Concerns/Issues about Human Subject Welfare","Upgrade/Update of Prior Notice(s)",0.00314042171377299
+"Error in Text","Falsification/Fabrication of Data",0.00313971742543171
+"Concerns/Issues about Human Subject Welfare","Paper Mill",0.00313574752174793
+"Concerns/Issues about Data","Ethical Violations by Author",0.00313172832256802
+"Concerns/Issues about Referencing/Attributions","Error in Methods",0.00309789343246592
+"Error in Text","Plagiarism of Text",0.00309119010819165
+"Concerns/Issues about Results and/or Conclusions","Concerns/Issues about Third Party Involvement",0.00308228357008845
+"Falsification/Fabrication of Data","Investigation by Third Party",0.00307455803228286
+"Concerns/Issues about Results and/or Conclusions","Euphemisms for Duplication",0.00303413400758534
+"Error in Results and/or Conclusions","Euphemisms for Duplication",0.0030188679245283
+"Error in Text","Euphemisms for Plagiarism",0.00301507537688442
+"Falsification/Fabrication of Data","Plagiarism of/in Article",0.00301507537688442
+"Concerns/Issues about Authorship/Affiliation","Plagiarism of Image",0.00301204819277108
+"Concerns/Issues about Article","Error in Data",0.00298953662182362
+"Concerns/Issues about Results and/or Conclusions","Ethical Violations by Author",0.00298253089049851
+"Error in Results and/or Conclusions","Plagiarism of Image",0.0029806259314456
+"Duplication of/in Image","Error in Results and/or Conclusions",0.00297973778307509
+"Error in Data","Investigation by Third Party",0.00297409407529154
+"Conflict of Interest","Paper Mill",0.00296432587140959
+"Concerns/Issues about Results and/or Conclusions","Conflict of Interest",0.00296108291032149
+"Error in Analyses","Rogue Editor",0.00293870696893367
+"Compromised Peer Review","Objections by Author(s)",0.0029126213592233
+"Investigation by Journal/Publisher","Lack of Approval from Author",0.00290697674418605
+"Concerns/Issues about Third Party Involvement","Plagiarism of/in Article",0.00287976961843053
+"Error by Journal/Publisher","Lack of Approval from Author",0.00287494010541447
+"Notice - Limited or No Information","Rogue Editor",0.00287474332648871
+"Author Unresponsive","Error in Analyses",0.00286123032904149
+"Manipulation of Images","Notice - Limited or No Information",0.00285306704707561
+"Duplication of Data","Plagiarism of/in Article",0.00285225328009127
+"Concerns/Issues about Third Party Involvement","Copyright Claims",0.0028436018957346
+"Error in Methods","Paper Mill",0.00283613445378151
+"Conflict of Interest","Upgrade/Update of Prior Notice(s)",0.00282352941176471
+"Investigation by Third Party","Misconduct - Official Investigation(s) and/or Finding(s)",0.00282352941176471
+"Copyright Claims","Duplication of Data",0.00281888653981677
+"Objections by Third Party","Original Data and/or Images not Provided and/or not Available",0.0028184892897407
+"Error in Results and/or Conclusions","Informed/Patient Consent - None/Withdrawn",0.00280898876404494
+"Error in Text","Results Not Reproducible",0.00280898876404494
+"Author Unresponsive","Notice - Limited or No Information",0.00280800280800281
+"Compromised Peer Review","Error in Data",0.00279124430733069
+"Date of Article and/or Notice Unknown","Misconduct by Author",0.00278551532033426
+"Error in Methods","Investigation by Journal/Publisher",0.00277588941762973
+"Misconduct - Official Investigation(s) and/or Finding(s)","Unreliable Results and/or Conclusions",0.00277027986929962
+"Concerns/Issues about Data","Date of Article and/or Notice Unknown",0.00276352151598895
+"Removed","Unreliable Data",0.00274160383824537
+"Notice - Limited or No Information","Unreliable Data",0.0027266530334015
+"Duplication of Data","Ethical Violations by Author",0.00272479564032698
+"Error in Analyses","Original Data and/or Images not Provided and/or not Available",0.00271739130434783
+"Concerns/Issues about Authorship/Affiliation","Unreliable Results and/or Conclusions",0.00271278399457443
+"Concerns/Issues about Image","Investigation by Company/Institution",0.00270087778528022
+"Concerns/Issues about Results and/or Conclusions","Plagiarism of Text",0.00268323683095608
+"Duplication of Data","Falsification/Fabrication of Data",0.00267379679144385
+"Concerns/Issues about Referencing/Attributions","Removed",0.00267077555213148
+"Concerns/Issues about Authorship/Affiliation","Lack of Approval from Author",0.00263620386643234
+"False/Forged Authorship","Plagiarism of Text",0.00263504611330698
+"Concerns/Issues about Authorship/Affiliation","Duplication of Data",0.00263296471827278
+"Misconduct by Author","Unreliable Results and/or Conclusions",0.00262746768924869
+"Falsification/Fabrication of Data","Investigation by Journal/Publisher",0.00262628520339741
+"Notice - Limited or No Information","Original Data and/or Images not Provided and/or not Available",0.00262295081967213
+"Concerns/Issues about Human Subject Welfare","Error in Text",0.00261437908496732
+"Error in Results and/or Conclusions","Error in Text",0.00261096605744125
+"Error in Data","Investigation by Journal/Publisher",0.00260446155588269
+"Date of Article and/or Notice Unknown","Manipulation of Images",0.0025974025974026
+"Concerns/Issues about Data","Removed",0.0025852639952272
+"Concerns/Issues about Authorship/Affiliation","Conflict of Interest",0.00257731958762887
+"Ethical Violations by Author","Results Not Reproducible",0.00254777070063694
+"Concerns/Issues about Human Subject Welfare","Copyright Claims",0.00253485424588086
+"Error in Methods","Error in Text",0.00252525252525253
+"Concerns/Issues about Article","Concerns/Issues about Results and/or Conclusions",0.00248687482730036
+"Error in Data","Error in Text",0.00248138957816377
+"Concerns/Issues about Image","Concerns/Issues about Peer Review",0.00247549262303198
+"Concerns/Issues about Third Party Involvement","Error in Image",0.00247524752475248
+"Notice - Limited or No Information","Plagiarism of/in Article",0.00247218788627936
+"Compromised Peer Review","Plagiarism of/in Article",0.00246541569647993
+"Lack of Approval from Third Party","Misconduct by Author",0.00246305418719212
+"Falsification/Fabrication of Data","Results Not Reproducible",0.002460024600246
+"Conflict of Interest","Objections by Third Party",0.00242718446601942
+"Investigation by Company/Institution","Lack of IRB/IACUC Approval and/or Compliance",0.00242522231204527
+"Error in Text","Plagiarism of Image",0.00242424242424242
+"Lack of Approval from Author","Unreliable Data",0.00242277407631738
+"Objections by Author(s)","Paper Mill",0.00241570206341218
+"Error in Text","Investigation by Third Party",0.00239975228363524
+"Conflict of Interest","Unreliable Data",0.00238521168753727
+"Copyright Claims","Error in Methods",0.00238095238095238
+"Concerns/Issues about Results and/or Conclusions","Results Not Reproducible",0.00237828763290431
+"Copyright Claims","Error in Analyses",0.0023696682464455
+"Duplication of/in Image","Error in Analyses",0.00236127508854782
+"Error in Data","Unreliable Results and/or Conclusions",0.00233826968043648
+"Euphemisms for Plagiarism","Plagiarism of Image",0.00233644859813084
+"Concerns/Issues about Image","Duplication of/in Article",0.00232468035645099
+"Ethical Violations by Author","Investigation by Third Party",0.00230911330049261
+"Date of Article and/or Notice Unknown","Notice - Limited or No Information",0.00230414746543779
+"Lack of IRB/IACUC Approval and/or Compliance","Removed",0.00230414746543779
+"False/Forged Authorship","Unreliable Results and/or Conclusions",0.00229821018176753
+"Duplication of/in Image","Notice - Limited or No Information",0.00228963938179737
+"Concerns/Issues about Article","Ethical Violations by Author",0.00228310502283105
+"Concerns/Issues about Human Subject Welfare","False/Forged Authorship",0.00228050171037628
+"Euphemisms for Plagiarism","Paper Mill",0.0022716049382716
+"Investigation by Journal/Publisher","Misconduct - Official Investigation(s) and/or Finding(s)",0.00226770225069448
+"Duplication of/in Article","Error in Results and/or Conclusions",0.00226586102719033
+"Date of Article and/or Notice Unknown","Investigation by Third Party",0.00224753933193831
+"Error in Analyses","Euphemisms for Duplication",0.00223713646532438
+"Error in Text","Plagiarism of/in Article",0.00223463687150838
+"Investigation by Third Party","Lack of Approval from Author",0.00222768474420034
+"Concerns/Issues about Third Party Involvement","Error in Data",0.0022271714922049
+"Concerns/Issues about Authorship/Affiliation","Concerns/Issues about Referencing/Attributions",0.00222501692947664
+"Concerns/Issues about Authorship/Affiliation","Error in Methods",0.00222222222222222
+"Concerns/Issues about Referencing/Attributions","Original Data and/or Images not Provided and/or not Available",0.0022002200220022
+"Euphemisms for Plagiarism","Notice - Limited or No Information",0.0021978021978022
+"Concerns/Issues about Human Subject Welfare","Rogue Editor",0.00218102508178844
+"Objections by Author(s)","Plagiarism of Text",0.00217864923747277
+"Author Unresponsive","Investigation by Company/Institution",0.00215982721382289
+"Misconduct - Official Investigation(s) and/or Finding(s)","Unreliable Data",0.00215672178289001
+"Error in Analyses","Ethical Violations by Author",0.00212314225053079
+"Concerns/Issues about Human Subject Welfare","Error in Image",0.00211416490486258
+"Error in Data","Unreliable Data",0.00211267605633803
+"Error in Data","Ethical Violations by Author",0.00210084033613445
+"Error in Methods","Rogue Editor",0.00209907640638119
+"Euphemisms for Plagiarism","Investigation by Third Party",0.00209251924370376
+"Lack of IRB/IACUC Approval and/or Compliance","Paper Mill",0.00208986415882968
+"Investigation by Company/Institution","Original Data and/or Images not Provided and/or not Available",0.00206469373709566
+"Misconduct - Official Investigation(s) and/or Finding(s)","Plagiarism of Text",0.00206185567010309
+"False/Forged Authorship","Misconduct by Author",0.00204918032786885
+"Euphemisms for Duplication","Upgrade/Update of Prior Notice(s)",0.00203665987780041
+"Error in Methods","Investigation by Third Party",0.00203411046784541
+"Concerns/Issues about Image","Misconduct by Author",0.00202702702702703
+"Error in Methods","Lack of Approval from Author",0.00202429149797571
+"Concerns/Issues about Image","Error in Results and/or Conclusions",0.00201748486886348
+"Error in Methods","Falsification/Fabrication of Data",0.00201207243460765
+"Conflict of Interest","Misconduct - Official Investigation(s) and/or Finding(s)",0.00200803212851406
+"Concerns/Issues about Third Party Involvement","Upgrade/Update of Prior Notice(s)",0.00200160128102482
+"Concerns/Issues about Authorship/Affiliation","Euphemisms for Plagiarism",0.002
+"Concerns/Issues about Authorship/Affiliation","Upgrade/Update of Prior Notice(s)",0.00199441563621859
+"Investigation by Journal/Publisher","Misconduct by Author",0.00198345234047376
+"Author Unresponsive","Falsification/Fabrication of Data",0.00197498354180382
+"Error in Analyses","Plagiarism of Text",0.00196463654223969
+"Concerns/Issues about Referencing/Attributions","Misconduct by Author",0.00196382428940568
+"Copyright Claims","Euphemisms for Plagiarism",0.00196078431372549
+"Concerns/Issues about Results and/or Conclusions","Objections by Author(s)",0.0019321004692244
+"Date of Article and/or Notice Unknown","Error in Text",0.00192307692307692
+"Conflict of Interest","Error in Methods",0.00192307692307692
+"Concerns/Issues about Authorship/Affiliation","Error in Text",0.00192122958693564
+"Error by Journal/Publisher","Falsification/Fabrication of Data",0.00191204588910134
+"Ethical Violations by Author","Notice - Limited or No Information",0.00190839694656489
+"Euphemisms for Duplication","Lack of Approval from Author",0.00190114068441065
+"Concerns/Issues about Data","Misconduct by Author",0.00190057017105132
+"Concerns/Issues about Human Subject Welfare","Plagiarism of Image",0.00189753320683112
+"Conflict of Interest","Error in Data",0.00189753320683112
+"Compromised Peer Review","Notice - Limited or No Information",0.00189476752659962
+"Objections by Third Party","Plagiarism of/in Article",0.00188857412653447
+"Informed/Patient Consent - None/Withdrawn","Misconduct - Official Investigation(s) and/or Finding(s)",0.00188679245283019
+"Concerns/Issues about Results and/or Conclusions","Lack of Approval from Third Party",0.00185555238367114
+"Ethical Violations by Author","Unreliable Data",0.00184388444990781
+"Investigation by Journal/Publisher","Plagiarism of Text",0.00184151785714286
+"Removed","Unreliable Results and/or Conclusions",0.0018361581920904
+"Compromised Peer Review","Informed/Patient Consent - None/Withdrawn",0.00183414122887462
+"Error in Results and/or Conclusions","Objections by Third Party",0.00182815356489945
+"Euphemisms for Plagiarism","Lack of Approval from Author",0.00182815356489945
+"Misconduct - Official Investigation(s) and/or Finding(s)","Results Not Reproducible",0.00181818181818182
+"Author Unresponsive","Concerns/Issues about Referencing/Attributions",0.00179767935937245
+"Concerns/Issues about Data","Error in Methods",0.00179676582152126
+"Concerns/Issues about Authorship/Affiliation","Ethical Violations by Author",0.00179533213644524
+"Ethical Violations by Author","Investigation by Journal/Publisher",0.00178940893586087
+"Lack of IRB/IACUC Approval and/or Compliance","Plagiarism of Data",0.00178465199286139
+"Concerns/Issues about Article","Concerns/Issues about Referencing/Attributions",0.00178147268408551
+"Notice - Limited or No Information","Plagiarism of Text",0.00177935943060498
+"Manipulation of Images","Upgrade/Update of Prior Notice(s)",0.00177462289263532
+"Compromised Peer Review","Misconduct - Official Investigation(s) and/or Finding(s)",0.00176860722181282
+"Error by Journal/Publisher","Plagiarism of Image",0.00175438596491228
+"Duplication of Data","Upgrade/Update of Prior Notice(s)",0.00174641983932937
+"Investigation by Third Party","Objections by Author(s)",0.0017428203379556
+"Falsification/Fabrication of Data","Paper Mill",0.0017396643471142
+"Concerns/Issues about Authorship/Affiliation","Plagiarism of Text",0.00173611111111111
+"Concerns/Issues about Referencing/Attributions","Date of Article and/or Notice Unknown",0.00173098462478363
+"Error in Image","Unreliable Data",0.00172910662824207
+"Concerns/Issues about Peer Review","Objections by Author(s)",0.00172543944785938
+"Concerns/Issues about Referencing/Attributions","Informed/Patient Consent - None/Withdrawn",0.00171037628278221
+"Concerns/Issues about Peer Review","Plagiarism of/in Article",0.00170921910052345
+"Concerns/Issues about Data","Error in Analyses",0.00169643748128929
+"Investigation by Company/Institution","Rogue Editor",0.00169133192389006
+"Date of Article and/or Notice Unknown","Ethical Violations by Author",0.00168634064080944
+"Concerns/Issues about Authorship/Affiliation","Objections by Third Party",0.0016597510373444
+"Concerns/Issues about Human Subject Welfare","Misconduct - Official Investigation(s) and/or Finding(s)",0.00165837479270315
+"Concerns/Issues about Third Party Involvement","Results Not Reproducible",0.00165562913907285
+"Investigation by Third Party","Misconduct by Author",0.00164486566930367
+"Error in Analyses","Investigation by Journal/Publisher",0.00164082833540794
+"Error in Results and/or Conclusions","Upgrade/Update of Prior Notice(s)",0.00162162162162162
+"Duplication of Data","Error in Results and/or Conclusions",0.00160901045856798
+"Duplication of Data","Error in Methods",0.00159235668789809
+"Investigation by Company/Institution","Manipulation of Images",0.00158982511923688
+"Concerns/Issues about Human Subject Welfare","Error in Data",0.00158227848101266
+"Error in Results and/or Conclusions","Manipulation of Images",0.00157728706624606
+"Compromised Peer Review","Lack of Approval from Third Party",0.00157615704255624
+"Ethical Violations by Author","Lack of Approval from Third Party",0.0015625
+"Concerns/Issues about Article","Misconduct by Author",0.0015552099533437
+"Concerns/Issues about Results and/or Conclusions","False/Forged Authorship",0.00155148095909732
+"Misconduct - Official Investigation(s) and/or Finding(s)","Objections by Author(s)",0.00155038759689922
+"Misconduct by Author","Objections by Author(s)",0.00154559505409583
+"Error in Analyses","Manipulation of Images",0.00154083204930663
+"Computer-Aided Content or Computer-Generated Content","Date of Article and/or Notice Unknown",0.00153331474770003
+"Duplication of Data","Notice - Limited or No Information",0.0015255530129672
+"Concerns/Issues about Peer Review","Duplication of Data",0.00152068126520681
+"Plagiarism of Text","Rogue Editor",0.0015180265654649
+"Misconduct by Author","Plagiarism of Data",0.00151285930408472
+"Conflict of Interest","Error in Text",0.00151285930408472
+"Euphemisms for Plagiarism","Plagiarism of/in Article",0.0014760147601476
+"Error in Results and/or Conclusions","Investigation by Journal/Publisher",0.00147208696636847
+"Concerns/Issues about Human Subject Welfare","Notice - Limited or No Information",0.00147058823529412
+"Error in Methods","Plagiarism of Data",0.00146842878120411
+"Date of Article and/or Notice Unknown","Objections by Third Party",0.00146198830409357
+"Concerns/Issues about Referencing/Attributions","Error in Results and/or Conclusions",0.00144523588314236
+"Error in Data","Plagiarism of Image",0.00144508670520231
+"Manipulation of Images","Removed",0.00144092219020173
+"Concerns/Issues about Results and/or Conclusions","Date of Article and/or Notice Unknown",0.00143636885952313
+"Duplication of Data","Error in Text",0.00143163922691482
+"Author Unresponsive","Error in Methods",0.00142959256611866
+"Error in Text","Objections by Third Party",0.0014265335235378
+"Error in Analyses","Unreliable Results and/or Conclusions",0.00141633028822321
+"Concerns/Issues about Data","Investigation by Company/Institution",0.00139944022391044
+"Concerns/Issues about Results and/or Conclusions","Error in Image",0.00139664804469274
+"Error in Image","Upgrade/Update of Prior Notice(s)",0.00137299771167048
+"Author Unresponsive","Error in Text",0.00136100714528751
+"Error in Methods","Original Data and/or Images not Provided and/or not Available",0.00135869565217391
+"Notice - Limited or No Information","Plagiarism of Image",0.00135135135135135
+"Duplication of Data","Lack of Approval from Author",0.00133779264214047
+"Concerns/Issues about Human Subject Welfare","Date of Article and/or Notice Unknown",0.00133511348464619
+"Lack of IRB/IACUC Approval and/or Compliance","Plagiarism of Text",0.0013262599469496
+"Concerns/Issues about Article","Upgrade/Update of Prior Notice(s)",0.00132100396301189
+"Plagiarism of Image","Upgrade/Update of Prior Notice(s)",0.00130832969908417
+"Compromised Peer Review","Upgrade/Update of Prior Notice(s)",0.00130672368733666
+"Author Unresponsive","Objections by Third Party",0.00128907508862391
+"Ethical Violations by Author","Euphemisms for Duplication",0.00128700128700129
+"Concerns/Issues about Image","Notice - Limited or No Information",0.0012853470437018
+"Error in Text","Manipulation of Images",0.00126903553299492
+"Lack of Approval from Author","Objections by Third Party",0.00125156445556946
+"Plagiarism of/in Article","Removed",0.00124688279301746
+"Computer-Aided Content or Computer-Generated Content","Lack of Approval from Third Party",0.00124601965942129
+"Concerns/Issues about Article","Error in Text",0.00124378109452736
+"Error in Text","Original Data and/or Images not Provided and/or not Available",0.00123992560446373
+"Error in Text","Objections by Author(s)",0.00123762376237624
+"Ethical Violations by Author","Paper Mill",0.00123089547645912
+"Concerns/Issues about Human Subject Welfare","Lack of IRB/IACUC Approval and/or Compliance",0.001230012300123
+"Error in Image","Lack of Approval from Author",0.00122549019607843
+"Concerns/Issues about Data","Euphemisms for Plagiarism",0.00122364457831325
+"Lack of Approval from Third Party","Manipulation of Images",0.00122249388753056
+"Euphemisms for Duplication","Objections by Third Party",0.00121580547112462
+"Plagiarism of Text","Results Not Reproducible",0.00121359223300971
+"Duplication of/in Article","Unreliable Data",0.00120144173007609
+"Plagiarism of Text","Unreliable Data",0.00120048019207683
+"Duplication of/in Image","Error in Methods",0.00118063754427391
+"Lack of Approval from Third Party","Plagiarism of Data",0.00117370892018779
+"Concerns/Issues about Results and/or Conclusions","Misconduct by Author",0.00117302052785924
+"Duplication of/in Article","Manipulation of Images",0.00115606936416185
+"Ethical Violations by Author","Rogue Editor",0.00115473441108545
+"Concerns/Issues about Referencing/Attributions","Misconduct - Official Investigation(s) and/or Finding(s)",0.00113624625555211
+"Ethical Violations by Author","Objections by Author(s)",0.00113507377979569
+"Compromised Peer Review","Lack of Approval from Author",0.00113475177304965
+"Error in Image","Objections by Third Party",0.00113378684807256
+"Manipulation of Images","Plagiarism of Text",0.00111234705228031
+"Concerns/Issues about Article","Lack of Approval from Author",0.00110864745011086
+"Concerns/Issues about Referencing/Attributions","Lack of Approval from Author",0.00110641721987528
+"Duplication of/in Image","Error in Text",0.00108991825613079
+"Concerns/Issues about Referencing/Attributions","Plagiarism of Data",0.00108599071971567
+"Concerns/Issues about Human Subject Welfare","Original Data and/or Images not Provided and/or not Available",0.001085776330076
+"Falsification/Fabrication of Data","Plagiarism of Data",0.00108342361863489
+"Error by Journal/Publisher","Error in Analyses",0.00107874865156419
+"Concerns/Issues about Referencing/Attributions","Plagiarism of/in Article",0.00107811428011369
+"Concerns/Issues about Human Subject Welfare","Concerns/Issues about Image",0.00106894708711919
+"Concerns/Issues about Third Party Involvement","Removed",0.00106496272630458
+"Computer-Aided Content or Computer-Generated Content","Duplication of/in Image",0.00105982100800754
+"Conflict of Interest","Plagiarism of Data",0.00105708245243129
+"Notice - Limited or No Information","Upgrade/Update of Prior Notice(s)",0.00104220948410631
+"Lack of Approval from Author","Paper Mill",0.00102291325695581
+"Concerns/Issues about Results and/or Conclusions","Notice - Limited or No Information",0.00101508120649652
+"Error in Image","Objections by Author(s)",0.00101112234580384
+"Objections by Third Party","Plagiarism of Image",0.00101010101010101
+"Euphemisms for Plagiarism","Rogue Editor",0.00100502512562814
+"Compromised Peer Review","Original Data and/or Images not Provided and/or not Available",0.000996388093162287
+"Euphemisms for Plagiarism","Unreliable Data",0.000992555831265509
+"Concerns/Issues about Data","Notice - Limited or No Information",0.000991965082829084
+"Compromised Peer Review","Objections by Third Party",0.000983560488970072
+"Concerns/Issues about Article","Concerns/Issues about Human Subject Welfare",0.000968054211035818
+"Concerns/Issues about Image","Euphemisms for Plagiarism",0.000951474785918173
+"Lack of Approval from Author","Upgrade/Update of Prior Notice(s)",0.000951022349025202
+"Author Unresponsive","Concerns/Issues about Human Subject Welfare",0.000946670874092774
+"Error in Analyses","Investigation by Third Party",0.00093764650726676
+"Duplication of/in Article","Informed/Patient Consent - None/Withdrawn",0.000923361034164358
+"Error in Methods","Informed/Patient Consent - None/Withdrawn",0.000923361034164358
+"Error in Results and/or Conclusions","Unreliable Results and/or Conclusions",0.000921136540778006
+"Error in Data","Informed/Patient Consent - None/Withdrawn",0.000917431192660551
+"Euphemisms for Plagiarism","Falsification/Fabrication of Data",0.000910746812386157
+"Concerns/Issues about Referencing/Attributions","Falsification/Fabrication of Data",0.000904795415703227
+"Concerns/Issues about Referencing/Attributions","False/Forged Authorship",0.000903795942960434
+"Euphemisms for Plagiarism","Plagiarism of Text",0.000902527075812274
+"Conflict of Interest","Euphemisms for Plagiarism",0.000892060660124889
+"Concerns/Issues about Referencing/Attributions","Objections by Author(s)",0.000889591776218246
+"Concerns/Issues about Authorship/Affiliation","Paper Mill",0.000883739198743126
+"Error by Journal/Publisher","Objections by Author(s)",0.00088339222614841
+"Compromised Peer Review","Error in Analyses",0.000880410858400587
+"Concerns/Issues about Results and/or Conclusions","Error in Analyses",0.000876680303915839
+"Duplication of Data","Duplication of/in Article",0.000854700854700855
+"Error by Journal/Publisher","Plagiarism of/in Article",0.000850340136054422
+"Error in Image","Euphemisms for Plagiarism",0.000848896434634975
+"Error in Results and/or Conclusions","Rogue Editor",0.000843170320404722
+"Error in Analyses","Paper Mill",0.000838486531810083
+"Concerns/Issues about Third Party Involvement","Objections by Third Party",0.000835421888053467
+"Concerns/Issues about Peer Review","Informed/Patient Consent - None/Withdrawn",0.000824997421883057
+"Concerns/Issues about Authorship/Affiliation","Results Not Reproducible",0.000821018062397373
+"Error in Text","Informed/Patient Consent - None/Withdrawn",0.000816993464052288
+"Concerns/Issues about Referencing/Attributions","Lack of Approval from Third Party",0.000809962539232561
+"Lack of IRB/IACUC Approval and/or Compliance","Misconduct - Official Investigation(s) and/or Finding(s)",0.000809716599190283
+"Duplication of Data","Investigation by Company/Institution",0.000807102502017756
+"Concerns/Issues about Results and/or Conclusions","Euphemisms for Plagiarism",0.000806126561870214
+"Computer-Aided Content or Computer-Generated Content","Manipulation of Images",0.000805693567879683
+"Concerns/Issues about Authorship/Affiliation","Concerns/Issues about Results and/or Conclusions",0.000801282051282051
+"Error in Methods","Lack of IRB/IACUC Approval and/or Compliance",0.000795544948289578
+"Duplication of Data","Error in Analyses",0.00079428117553614
+"Investigation by Company/Institution","Investigation by Journal/Publisher",0.000792348180429
+"Error in Text","Rogue Editor",0.000791765637371338
+"Concerns/Issues about Article","Euphemisms for Plagiarism",0.000791139240506329
+"Concerns/Issues about Referencing/Attributions","Plagiarism of Image",0.000789265982636148
+"Duplication of/in Article","Original Data and/or Images not Provided and/or not Available",0.000782472613458529
+"Euphemisms for Plagiarism","Plagiarism of Data",0.00078003120124805
+"Duplication of/in Article","Misconduct by Author",0.000758150113722517
+"Duplication of/in Article","Investigation by Company/Institution",0.000757002271006813
+"Compromised Peer Review","Misconduct by Author",0.000735943479540771
+"Concerns/Issues about Results and/or Conclusions","Error in Results and/or Conclusions",0.000732064421669107
+"Concerns/Issues about Referencing/Attributions","Error in Data",0.000720609429689108
+"Copyright Claims","Lack of IRB/IACUC Approval and/or Compliance",0.00070323488045007
+"Concerns/Issues about Referencing/Attributions","Results Not Reproducible",0.000698324022346369
+"Compromised Peer Review","Plagiarism of Image",0.000690226394257316
+"Concerns/Issues about Human Subject Welfare","Informed/Patient Consent - None/Withdrawn",0.000688231245698555
+"Error in Results and/or Conclusions","Original Data and/or Images not Provided and/or not Available",0.000684931506849315
+"Computer-Aided Content or Computer-Generated Content","Objections by Third Party",0.000679255535932618
+"Error in Text","Euphemisms for Duplication",0.000674763832658569
+"Informed/Patient Consent - None/Withdrawn","Plagiarism of Data",0.000662690523525514
+"Duplication of Data","Results Not Reproducible",0.000635324015247776
+"Notice - Limited or No Information","Unreliable Results and/or Conclusions",0.000634473034896017
+"Duplication of/in Article","Falsification/Fabrication of Data",0.000632511068943707
+"Plagiarism of Data","Unreliable Results and/or Conclusions",0.000618301731244847
+"Concerns/Issues about Referencing/Attributions","Conflict of Interest",0.000601624385841773
+"Duplication of/in Image","Investigation by Company/Institution",0.000596302921884317
+"Concerns/Issues about Peer Review","Duplication of/in Image",0.000581902822228688
+"Concerns/Issues about Data","Plagiarism of Data",0.000573833205814843
+"Concerns/Issues about Results and/or Conclusions","Error in Text",0.000572655690765927
+"Compromised Peer Review","Falsification/Fabrication of Data",0.000566813093382457
+"Concerns/Issues about Peer Review","Error in Results and/or Conclusions",0.000564397787560673
+"Concerns/Issues about Peer Review","Date of Article and/or Notice Unknown",0.000555802578923966
+"Error by Journal/Publisher","Misconduct by Author",0.000545553737043099
+"Duplication of/in Article","Plagiarism of/in Article",0.000543773790103317
+"Plagiarism of Data","Unreliable Data",0.000543183052688756
+"Misconduct by Author","Upgrade/Update of Prior Notice(s)",0.000542005420054201
+"Investigation by Company/Institution","Upgrade/Update of Prior Notice(s)",0.000541418516513265
+"Concerns/Issues about Third Party Involvement","Duplication of Data",0.000527983104540655
+"Original Data and/or Images not Provided and/or not Available","Plagiarism of Data",0.000526592943654555
+"Author Unresponsive","Concerns/Issues about Peer Review",0.000525532101252518
+"Concerns/Issues about Referencing/Attributions","Investigation by Company/Institution",0.000515942627179858
+"Author Unresponsive","Duplication of/in Article",0.000514933058702369
+"Euphemisms for Duplication","Euphemisms for Plagiarism",0.000514933058702369
+"Concerns/Issues about Referencing/Attributions","Error in Analyses",0.000514880032952322
+"Computer-Aided Content or Computer-Generated Content","Informed/Patient Consent - None/Withdrawn",0.000507292327203551
+"Compromised Peer Review","Duplication of/in Article",0.000506393214330928
+"Error in Text","Upgrade/Update of Prior Notice(s)",0.000498504486540379
+"Error by Journal/Publisher","Lack of Approval from Third Party",0.000494071146245059
+"Error by Journal/Publisher","Ethical Violations by Author",0.000483792936623125
+"Ethical Violations by Author","Upgrade/Update of Prior Notice(s)",0.000481000481000481
+"Falsification/Fabrication of Data","Upgrade/Update of Prior Notice(s)",0.000474608448030375
+"False/Forged Authorship","Upgrade/Update of Prior Notice(s)",0.000472143531633617
+"Concerns/Issues about Results and/or Conclusions","Investigation by Company/Institution",0.000439431668375568
+"Objections by Author(s)","Upgrade/Update of Prior Notice(s)",0.00043917435221783
+"Concerns/Issues about Results and/or Conclusions","Error in Data",0.000437828371278459
+"Euphemisms for Plagiarism","Investigation by Journal/Publisher",0.000437301847600306
+"Plagiarism of Data","Upgrade/Update of Prior Notice(s)",0.000436490615451768
+"Compromised Peer Review","Copyright Claims",0.000429737859905458
+"Computer-Aided Content or Computer-Generated Content","Error in Results and/or Conclusions",0.00042583392476934
+"Investigation by Company/Institution","Unreliable Results and/or Conclusions",0.000425079702444208
+"Compromised Peer Review","False/Forged Authorship",0.000424388173716226
+"Misconduct by Author","Paper Mill",0.000420035703034758
+"Error in Results and/or Conclusions","Paper Mill",0.000419727177334732
+"Compromised Peer Review","Concerns/Issues about Article",0.000415282392026578
+"Concerns/Issues about Human Subject Welfare","Unreliable Results and/or Conclusions",0.000413707508791285
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Human Subject Welfare",0.000403877221324717
+"Concerns/Issues about Referencing/Attributions","Plagiarism of Text",0.000401525798032524
+"Concerns/Issues about Peer Review","Original Data and/or Images not Provided and/or not Available",0.000396392825289862
+"Concerns/Issues about Data","Error in Text",0.000393197680133687
+"Investigation by Third Party","Notice - Limited or No Information",0.000388862964691243
+"Duplication of/in Article","Duplication of/in Image",0.000359841669665347
+"Author Unresponsive","Error in Results and/or Conclusions",0.000358680057388809
+"Euphemisms for Plagiarism","Unreliable Results and/or Conclusions",0.000339328130302002
+"Concerns/Issues about Peer Review","Misconduct by Author",0.000338829907386492
+"Concerns/Issues about Peer Review","Error in Analyses",0.000337990085624155
+"Concerns/Issues about Peer Review","Notice - Limited or No Information",0.000335983872774107
+"Concerns/Issues about Peer Review","Falsification/Fabrication of Data",0.000329091706888986
+"Concerns/Issues about Peer Review","Plagiarism of Text",0.000328731097961867
+"Notice - Limited or No Information","Paper Mill",0.000312532555474529
+"Author Unresponsive","Computer-Aided Content or Computer-Generated Content",0.000312369845897543
+"Author Unresponsive","Plagiarism of Data",0.000309885342423303
+"Concerns/Issues about Referencing/Attributions","Copyright Claims",0.000303766707168894
+"Concerns/Issues about Referencing/Attributions","Ethical Violations by Author",0.000302267002518892
+"Compromised Peer Review","Error in Results and/or Conclusions",0.000293944738389183
+"Concerns/Issues about Results and/or Conclusions","Misconduct - Official Investigation(s) and/or Finding(s)",0.000293083235638921
+"Concerns/Issues about Results and/or Conclusions","Error in Methods",0.000292141396435875
+"Concerns/Issues about Results and/or Conclusions","Removed",0.000290149426954882
+"Compromised Peer Review","Ethical Violations by Author",0.000284454558384298
+"Computer-Aided Content or Computer-Generated Content","Investigation by Company/Institution",0.000284050560999858
+"Computer-Aided Content or Computer-Generated Content","Notice - Limited or No Information",0.000281135788585887
+"Computer-Aided Content or Computer-Generated Content","Copyright Claims",0.000276854928017719
+"Computer-Aided Content or Computer-Generated Content","Objections by Author(s)",0.000267701780216838
+"Computer-Aided Content or Computer-Generated Content","Plagiarism of/in Article",0.000264585262600873
+"Computer-Aided Content or Computer-Generated Content","Original Data and/or Images not Provided and/or not Available",0.000241633442068382
+"Investigation by Company/Institution","Investigation by Third Party",0.000234613279111598
+"Error in Results and/or Conclusions","Investigation by Third Party",0.000234521575984991
+"Concerns/Issues about Peer Review","Lack of Approval from Third Party",0.000221092195445501
+"Concerns/Issues about Peer Review","Lack of Approval from Author",0.00021944261575598
+"Concerns/Issues about Peer Review","Results Not Reproducible",0.000217580504786771
+"Concerns/Issues about Article","Concerns/Issues about Peer Review",0.000215447592373155
+"Error in Methods","Unreliable Results and/or Conclusions",0.000212224108658744
+"Concerns/Issues about Referencing/Attributions","Error in Image",0.000199322304165836
+"Computer-Aided Content or Computer-Generated Content","Error in Analyses",0.000141602945341263
+"Compromised Peer Review","Plagiarism of Text",0.000141442715700141
+"Compromised Peer Review","Results Not Reproducible",0.000140154169586545
+"Concerns/Issues about Results and/or Conclusions","Plagiarism of Data",0.000137494843943352
+"Computer-Aided Content or Computer-Generated Content","Results Not Reproducible",0.000135556459265284
+"Concerns/Issues about Peer Review","Misconduct - Official Investigation(s) and/or Finding(s)",0.000112943302462164
+"Concerns/Issues about Peer Review","Ethical Violations by Author",0.00011001100110011
+"Concerns/Issues about Peer Review","False/Forged Authorship",0.000109541023113156
+"Concerns/Issues about Peer Review","Conflict of Interest",0.000109397221310579
+"Concerns/Issues about Peer Review","Error in Image",0.000108719286801479
+"Investigation by Company/Institution","Paper Mill",0.00010495382031906
+"Error in Text","Paper Mill",0.000103231134510168
+"Error by Journal/Publisher","Paper Mill",8.97343862167983e-05

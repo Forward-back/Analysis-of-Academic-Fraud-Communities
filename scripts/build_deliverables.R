@@ -101,9 +101,20 @@ copy_generated_tree <- function(source, destination, label) {
       stop("Failed to copy one or more files for ", label)
     }
     file_rows <- data.frame(
-      path = relative_path(destination_paths, destination),
+      path = unname(vapply(
+        destination_paths,
+        relative_path,
+        character(1),
+        root = destination
+      )),
       bytes = file.info(destination_paths)$size,
-      sha256 = vapply(destination_paths, digest, character(1), file = TRUE, algo = "sha256"),
+      sha256 = unname(vapply(
+        destination_paths,
+        digest,
+        character(1),
+        file = TRUE,
+        algo = "sha256"
+      )),
       stringsAsFactors = FALSE
     )
   }

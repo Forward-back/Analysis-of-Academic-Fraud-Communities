@@ -1,0 +1,5 @@
+"scenario","clusters","clusters_with_repeat_edges","clusters_enriched","median_enrichment_ratio","multi_year_repeat_edges"
+"all_papers",25,25,8,0.85726532361766,914
+"exclude_top_publisher",25,17,4,0.696864111498258,455
+"exclude_2023",25,25,8,0.841543513957307,814
+"exclude_top_publisher_and_2023",25,17,5,0.705218617771509,413

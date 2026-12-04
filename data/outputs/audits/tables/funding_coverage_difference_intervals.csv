@@ -1,0 +1,3 @@
+"analysis_group","comparison_group","selected_papers","selected_funded","comparator_papers","comparator_funded","selected_coverage","comparator_coverage","difference","difference_ci_low","difference_ci_high","direction"
+"selected_cluster_sample","matched_controls",250,163,494,338,0.652,0.684210526315789,-0.032210526315789,-0.104799555243018,0.0382301336820453,"inconclusive"
+"selected_cluster_sample","unselected_candidate_clusters",250,163,87,30,0.652,0.344827586206897,0.307172413793103,0.186178759076875,0.414543816760664,"higher"

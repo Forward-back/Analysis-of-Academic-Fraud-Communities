@@ -1,0 +1,401 @@
+"label_a","label_b","jaccard","cluster_a"
+"Investigation by Journal/Publisher","Investigation by Journal/Publisher",1,1
+"Unreliable Results and/or Conclusions","Investigation by Journal/Publisher",0.652920242830228,1
+"Investigation by Third Party","Investigation by Journal/Publisher",0.624409364261168,1
+"Concerns/Issues about Data","Investigation by Journal/Publisher",0.441437188565434,1
+"Concerns/Issues about Referencing/Attributions","Investigation by Journal/Publisher",0.516754160616553,1
+"Paper Mill","Investigation by Journal/Publisher",0.436814649206856,1
+"Concerns/Issues about Peer Review","Investigation by Journal/Publisher",0.485021156558533,1
+"Computer-Aided Content or Computer-Generated Content","Investigation by Journal/Publisher",0.387577147386898,1
+"Concerns/Issues about Results and/or Conclusions","Investigation by Journal/Publisher",0.353672127493592,1
+"Compromised Peer Review","Investigation by Journal/Publisher",0.336712208021155,2
+"Author Unresponsive","Investigation by Journal/Publisher",0.0450603902136884,2
+"Rogue Editor","Investigation by Journal/Publisher",0.0933950821479766,2
+"Upgrade/Update of Prior Notice(s)","Investigation by Journal/Publisher",0.0880049580258043,2
+"Error by Journal/Publisher","Investigation by Journal/Publisher",0.0856162457107498,2
+"Duplication of/in Image","Investigation by Journal/Publisher",0.0465853791896769,3
+"Concerns/Issues about Image","Investigation by Journal/Publisher",0.0612747843620477,3
+"Original Data and/or Images not Provided and/or not Available","Investigation by Journal/Publisher",0.0280947723073579,3
+"Unreliable Data","Investigation by Journal/Publisher",0.0499331997327989,3
+"Euphemisms for Duplication","Investigation by Journal/Publisher",0.0454064882310389,3
+"Duplication of/in Article","Investigation by Journal/Publisher",0.0664206642066421,3
+"Investigation by Journal/Publisher","Unreliable Results and/or Conclusions",0.652920242830228,1
+"Unreliable Results and/or Conclusions","Unreliable Results and/or Conclusions",1,1
+"Investigation by Third Party","Unreliable Results and/or Conclusions",0.61802861299709,1
+"Concerns/Issues about Data","Unreliable Results and/or Conclusions",0.522145857197404,1
+"Concerns/Issues about Referencing/Attributions","Unreliable Results and/or Conclusions",0.62816532118954,1
+"Paper Mill","Unreliable Results and/or Conclusions",0.472381072079432,1
+"Concerns/Issues about Peer Review","Unreliable Results and/or Conclusions",0.541692068007858,1
+"Computer-Aided Content or Computer-Generated Content","Unreliable Results and/or Conclusions",0.4313832695462,1
+"Concerns/Issues about Results and/or Conclusions","Unreliable Results and/or Conclusions",0.434373486473397,1
+"Compromised Peer Review","Unreliable Results and/or Conclusions",0.211564347164511,2
+"Author Unresponsive","Unreliable Results and/or Conclusions",0.0555450117036756,2
+"Rogue Editor","Unreliable Results and/or Conclusions",0.0553969901401142,2
+"Upgrade/Update of Prior Notice(s)","Unreliable Results and/or Conclusions",0.10565852288683,2
+"Error by Journal/Publisher","Unreliable Results and/or Conclusions",0.0577362548729668,2
+"Duplication of/in Image","Unreliable Results and/or Conclusions",0.036595914565174,3
+"Concerns/Issues about Image","Unreliable Results and/or Conclusions",0.0203594402811858,3
+"Original Data and/or Images not Provided and/or not Available","Unreliable Results and/or Conclusions",0.0337237479806139,3
+"Unreliable Data","Unreliable Results and/or Conclusions",0.0398287228981173,3
+"Euphemisms for Duplication","Unreliable Results and/or Conclusions",0.0101512738853503,3
+"Duplication of/in Article","Unreliable Results and/or Conclusions",0.080028378857751,3
+"Investigation by Journal/Publisher","Investigation by Third Party",0.624409364261168,1
+"Unreliable Results and/or Conclusions","Investigation by Third Party",0.61802861299709,1
+"Investigation by Third Party","Investigation by Third Party",1,1
+"Concerns/Issues about Data","Investigation by Third Party",0.566109685918325,1
+"Concerns/Issues about Referencing/Attributions","Investigation by Third Party",0.547754761573752,1
+"Paper Mill","Investigation by Third Party",0.610831693272104,1
+"Concerns/Issues about Peer Review","Investigation by Third Party",0.491750783153498,1
+"Computer-Aided Content or Computer-Generated Content","Investigation by Third Party",0.484708554125662,1
+"Concerns/Issues about Results and/or Conclusions","Investigation by Third Party",0.420101017495059,1
+"Compromised Peer Review","Investigation by Third Party",0.187239519490071,2
+"Author Unresponsive","Investigation by Third Party",0.0773224810552905,2
+"Rogue Editor","Investigation by Third Party",0.0776166774868355,2
+"Upgrade/Update of Prior Notice(s)","Investigation by Third Party",0.114133374546017,2
+"Error by Journal/Publisher","Investigation by Third Party",0.0255570584466434,2
+"Duplication of/in Image","Investigation by Third Party",0.0544701006512729,3
+"Concerns/Issues about Image","Investigation by Third Party",0.0368867576540022,3
+"Original Data and/or Images not Provided and/or not Available","Investigation by Third Party",0.03696584356055,3
+"Unreliable Data","Investigation by Third Party",0.0257766027759418,3
+"Euphemisms for Duplication","Investigation by Third Party",0.0406711107782189,3
+"Duplication of/in Article","Investigation by Third Party",0.0888854052359304,3
+"Investigation by Journal/Publisher","Concerns/Issues about Data",0.441437188565434,1
+"Unreliable Results and/or Conclusions","Concerns/Issues about Data",0.522145857197404,1
+"Investigation by Third Party","Concerns/Issues about Data",0.566109685918325,1
+"Concerns/Issues about Data","Concerns/Issues about Data",1,1
+"Concerns/Issues about Referencing/Attributions","Concerns/Issues about Data",0.607222359633935,1
+"Paper Mill","Concerns/Issues about Data",0.370514820592824,1
+"Concerns/Issues about Peer Review","Concerns/Issues about Data",0.636866116862608,1
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Data",0.494321206743567,1
+"Concerns/Issues about Results and/or Conclusions","Concerns/Issues about Data",0.595165003837299,1
+"Compromised Peer Review","Concerns/Issues about Data",0.0041134837577884,2
+"Author Unresponsive","Concerns/Issues about Data",0.0617721518987342,2
+"Rogue Editor","Concerns/Issues about Data",0.0584602000869943,2
+"Upgrade/Update of Prior Notice(s)","Concerns/Issues about Data",0.151700949367089,2
+"Error by Journal/Publisher","Concerns/Issues about Data",0.00345006037605658,2
+"Duplication of/in Image","Concerns/Issues about Data",0.0616096207215541,3
+"Concerns/Issues about Image","Concerns/Issues about Data",0.0161203170028818,3
+"Original Data and/or Images not Provided and/or not Available","Concerns/Issues about Data",0.0586022011099614,3
+"Unreliable Data","Concerns/Issues about Data",0.0104693140794224,3
+"Euphemisms for Duplication","Concerns/Issues about Data",0.0306737095727921,3
+"Duplication of/in Article","Concerns/Issues about Data",0.116241718530416,3
+"Investigation by Journal/Publisher","Concerns/Issues about Referencing/Attributions",0.516754160616553,1
+"Unreliable Results and/or Conclusions","Concerns/Issues about Referencing/Attributions",0.62816532118954,1
+"Investigation by Third Party","Concerns/Issues about Referencing/Attributions",0.547754761573752,1
+"Concerns/Issues about Data","Concerns/Issues about Referencing/Attributions",0.607222359633935,1
+"Concerns/Issues about Referencing/Attributions","Concerns/Issues about Referencing/Attributions",1,1
+"Paper Mill","Concerns/Issues about Referencing/Attributions",0.388138192973486,1
+"Concerns/Issues about Peer Review","Concerns/Issues about Referencing/Attributions",0.74253944117088,1
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Referencing/Attributions",0.619033617563462,1
+"Concerns/Issues about Results and/or Conclusions","Concerns/Issues about Referencing/Attributions",0.589123867069486,1
+"Compromised Peer Review","Concerns/Issues about Referencing/Attributions",0.100913087588772,2
+"Author Unresponsive","Concerns/Issues about Referencing/Attributions",0.00179767935937245,2
+"Rogue Editor","Concerns/Issues about Referencing/Attributions",0.0351306475574587,2
+"Upgrade/Update of Prior Notice(s)","Concerns/Issues about Referencing/Attributions",0.149294631076829,2
+"Error by Journal/Publisher","Concerns/Issues about Referencing/Attributions",0.0520833333333333,2
+"Duplication of/in Image","Concerns/Issues about Referencing/Attributions",0.00758807588075881,3
+"Concerns/Issues about Image","Concerns/Issues about Referencing/Attributions",0.00439842389810318,3
+"Original Data and/or Images not Provided and/or not Available","Concerns/Issues about Referencing/Attributions",0.0022002200220022,3
+"Unreliable Data","Concerns/Issues about Referencing/Attributions",0.0307109004739336,3
+"Euphemisms for Duplication","Concerns/Issues about Referencing/Attributions",0.00605496040987424,3
+"Duplication of/in Article","Concerns/Issues about Referencing/Attributions",0.116533967531796,3
+"Investigation by Journal/Publisher","Paper Mill",0.436814649206856,1
+"Unreliable Results and/or Conclusions","Paper Mill",0.472381072079432,1
+"Investigation by Third Party","Paper Mill",0.610831693272104,1
+"Concerns/Issues about Data","Paper Mill",0.370514820592824,1
+"Concerns/Issues about Referencing/Attributions","Paper Mill",0.388138192973486,1
+"Paper Mill","Paper Mill",1,1
+"Concerns/Issues about Peer Review","Paper Mill",0.325550853640741,1
+"Computer-Aided Content or Computer-Generated Content","Paper Mill",0.456748329621381,1
+"Concerns/Issues about Results and/or Conclusions","Paper Mill",0.396590515749394,1
+"Compromised Peer Review","Paper Mill",0.226307376113268,2
+"Author Unresponsive","Paper Mill",0.0850605652759085,2
+"Rogue Editor","Paper Mill",0.0497078651685393,2
+"Upgrade/Update of Prior Notice(s)","Paper Mill",0.0938235294117647,2
+"Error by Journal/Publisher","Paper Mill",8.97343862167983e-05,2
+"Duplication of/in Image","Paper Mill",0.0467797256097561,3
+"Concerns/Issues about Image","Paper Mill",0.0115265673320214,3
+"Original Data and/or Images not Provided and/or not Available","Paper Mill",0.0439294026377036,3
+"Unreliable Data","Paper Mill",0.0340931041143519,3
+"Euphemisms for Duplication","Paper Mill",0.0123774159763877,3
+"Duplication of/in Article","Paper Mill",0.096884028064383,3
+"Investigation by Journal/Publisher","Concerns/Issues about Peer Review",0.485021156558533,1
+"Unreliable Results and/or Conclusions","Concerns/Issues about Peer Review",0.541692068007858,1
+"Investigation by Third Party","Concerns/Issues about Peer Review",0.491750783153498,1
+"Concerns/Issues about Data","Concerns/Issues about Peer Review",0.636866116862608,1
+"Concerns/Issues about Referencing/Attributions","Concerns/Issues about Peer Review",0.74253944117088,1
+"Paper Mill","Concerns/Issues about Peer Review",0.325550853640741,1
+"Concerns/Issues about Peer Review","Concerns/Issues about Peer Review",1,1
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Peer Review",0.548533622988052,1
+"Concerns/Issues about Results and/or Conclusions","Concerns/Issues about Peer Review",0.623360268653584,1
+"Compromised Peer Review","Concerns/Issues about Peer Review",0.0280996137967772,2
+"Author Unresponsive","Concerns/Issues about Peer Review",0.000525532101252518,2
+"Rogue Editor","Concerns/Issues about Peer Review",0.0244765006979991,2
+"Upgrade/Update of Prior Notice(s)","Concerns/Issues about Peer Review",0.162252022608888,2
+"Error by Journal/Publisher","Concerns/Issues about Peer Review",0.0443668993020937,2
+"Duplication of/in Image","Concerns/Issues about Peer Review",0.000581902822228688,3
+"Concerns/Issues about Image","Concerns/Issues about Peer Review",0.00247549262303198,3
+"Original Data and/or Images not Provided and/or not Available","Concerns/Issues about Peer Review",0.000396392825289862,3
+"Unreliable Data","Concerns/Issues about Peer Review",0.0103684316488826,3
+"Euphemisms for Duplication","Concerns/Issues about Peer Review",0.0053481331987891,3
+"Duplication of/in Article","Concerns/Issues about Peer Review",0.127575277337559,3
+"Investigation by Journal/Publisher","Computer-Aided Content or Computer-Generated Content",0.387577147386898,1
+"Unreliable Results and/or Conclusions","Computer-Aided Content or Computer-Generated Content",0.4313832695462,1
+"Investigation by Third Party","Computer-Aided Content or Computer-Generated Content",0.484708554125662,1
+"Concerns/Issues about Data","Computer-Aided Content or Computer-Generated Content",0.494321206743567,1
+"Concerns/Issues about Referencing/Attributions","Computer-Aided Content or Computer-Generated Content",0.619033617563462,1
+"Paper Mill","Computer-Aided Content or Computer-Generated Content",0.456748329621381,1
+"Concerns/Issues about Peer Review","Computer-Aided Content or Computer-Generated Content",0.548533622988052,1
+"Computer-Aided Content or Computer-Generated Content","Computer-Aided Content or Computer-Generated Content",1,1
+"Concerns/Issues about Results and/or Conclusions","Computer-Aided Content or Computer-Generated Content",0.701944652206432,1
+"Compromised Peer Review","Computer-Aided Content or Computer-Generated Content",0.0961461099042562,2
+"Author Unresponsive","Computer-Aided Content or Computer-Generated Content",0.000312369845897543,2
+"Rogue Editor","Computer-Aided Content or Computer-Generated Content",0.0146815321779446,2
+"Upgrade/Update of Prior Notice(s)","Computer-Aided Content or Computer-Generated Content",0.146351136964569,2
+"Error by Journal/Publisher","Computer-Aided Content or Computer-Generated Content",0.0580400782013685,2
+"Duplication of/in Image","Computer-Aided Content or Computer-Generated Content",0.00105982100800754,3
+"Concerns/Issues about Image","Computer-Aided Content or Computer-Generated Content",0.0603701340140396,3
+"Original Data and/or Images not Provided and/or not Available","Computer-Aided Content or Computer-Generated Content",0.000241633442068382,3
+"Unreliable Data","Computer-Aided Content or Computer-Generated Content",0.0298133533759238,3
+"Euphemisms for Duplication","Computer-Aided Content or Computer-Generated Content",0.0125528212776535,3
+"Duplication of/in Article","Computer-Aided Content or Computer-Generated Content",0.158441189020054,3
+"Investigation by Journal/Publisher","Concerns/Issues about Results and/or Conclusions",0.353672127493592,1
+"Unreliable Results and/or Conclusions","Concerns/Issues about Results and/or Conclusions",0.434373486473397,1
+"Investigation by Third Party","Concerns/Issues about Results and/or Conclusions",0.420101017495059,1
+"Concerns/Issues about Data","Concerns/Issues about Results and/or Conclusions",0.595165003837299,1
+"Concerns/Issues about Referencing/Attributions","Concerns/Issues about Results and/or Conclusions",0.589123867069486,1
+"Paper Mill","Concerns/Issues about Results and/or Conclusions",0.396590515749394,1
+"Concerns/Issues about Peer Review","Concerns/Issues about Results and/or Conclusions",0.623360268653584,1
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Results and/or Conclusions",0.701944652206432,1
+"Concerns/Issues about Results and/or Conclusions","Concerns/Issues about Results and/or Conclusions",1,1
+"Compromised Peer Review","Concerns/Issues about Results and/or Conclusions",0.0168322086587308,2
+"Author Unresponsive","Concerns/Issues about Results and/or Conclusions",0.00632029994643814,2
+"Rogue Editor","Concerns/Issues about Results and/or Conclusions",0.0114903683676918,2
+"Upgrade/Update of Prior Notice(s)","Concerns/Issues about Results and/or Conclusions",0.157045143638851,2
+"Error by Journal/Publisher","Concerns/Issues about Results and/or Conclusions",0.014900264359529,2
+"Duplication of/in Image","Concerns/Issues about Results and/or Conclusions",0.0140707206656063,3
+"Concerns/Issues about Image","Concerns/Issues about Results and/or Conclusions",0.00471639568077448,3
+"Original Data and/or Images not Provided and/or not Available","Concerns/Issues about Results and/or Conclusions",0.0129348235589602,3
+"Unreliable Data","Concerns/Issues about Results and/or Conclusions",0.0188295165394402,3
+"Euphemisms for Duplication","Concerns/Issues about Results and/or Conclusions",0.00303413400758534,3
+"Duplication of/in Article","Concerns/Issues about Results and/or Conclusions",0.165613519470977,3
+"Investigation by Journal/Publisher","Compromised Peer Review",0.336712208021155,1
+"Unreliable Results and/or Conclusions","Compromised Peer Review",0.211564347164511,1
+"Investigation by Third Party","Compromised Peer Review",0.187239519490071,1
+"Concerns/Issues about Data","Compromised Peer Review",0.0041134837577884,1
+"Concerns/Issues about Referencing/Attributions","Compromised Peer Review",0.100913087588772,1
+"Paper Mill","Compromised Peer Review",0.226307376113268,1
+"Concerns/Issues about Peer Review","Compromised Peer Review",0.0280996137967772,1
+"Computer-Aided Content or Computer-Generated Content","Compromised Peer Review",0.0961461099042562,1
+"Concerns/Issues about Results and/or Conclusions","Compromised Peer Review",0.0168322086587308,1
+"Compromised Peer Review","Compromised Peer Review",1,2
+"Author Unresponsive","Compromised Peer Review",0.00385893450530603,2
+"Rogue Editor","Compromised Peer Review",0.10644084559278,2
+"Upgrade/Update of Prior Notice(s)","Compromised Peer Review",0.00130672368733666,2
+"Error by Journal/Publisher","Compromised Peer Review",0.216681121711477,2
+"Duplication of/in Image","Compromised Peer Review",0.00584581658750457,3
+"Concerns/Issues about Image","Compromised Peer Review",0.121679877624809,3
+"Original Data and/or Images not Provided and/or not Available","Compromised Peer Review",0.000996388093162287,3
+"Unreliable Data","Compromised Peer Review",0.0737451217871081,3
+"Euphemisms for Duplication","Compromised Peer Review",0.0185543100115964,3
+"Duplication of/in Article","Compromised Peer Review",0.000506393214330928,3
+"Investigation by Journal/Publisher","Author Unresponsive",0.0450603902136884,1
+"Unreliable Results and/or Conclusions","Author Unresponsive",0.0555450117036756,1
+"Investigation by Third Party","Author Unresponsive",0.0773224810552905,1
+"Concerns/Issues about Data","Author Unresponsive",0.0617721518987342,1
+"Concerns/Issues about Referencing/Attributions","Author Unresponsive",0.00179767935937245,1
+"Paper Mill","Author Unresponsive",0.0850605652759085,1
+"Concerns/Issues about Peer Review","Author Unresponsive",0.000525532101252518,1
+"Computer-Aided Content or Computer-Generated Content","Author Unresponsive",0.000312369845897543,1
+"Concerns/Issues about Results and/or Conclusions","Author Unresponsive",0.00632029994643814,1
+"Compromised Peer Review","Author Unresponsive",0.00385893450530603,2
+"Author Unresponsive","Author Unresponsive",1,2
+"Rogue Editor","Author Unresponsive",0.106798294817142,2
+"Upgrade/Update of Prior Notice(s)","Author Unresponsive",0.0112308044923218,2
+"Error by Journal/Publisher","Author Unresponsive",0,2
+"Duplication of/in Image","Author Unresponsive",0.175394846217789,3
+"Concerns/Issues about Image","Author Unresponsive",0.058562091503268,3
+"Original Data and/or Images not Provided and/or not Available","Author Unresponsive",0.169965075669383,3
+"Unreliable Data","Author Unresponsive",0.0156370161497052,3
+"Euphemisms for Duplication","Author Unresponsive",0.0307529162248144,3
+"Duplication of/in Article","Author Unresponsive",0.000514933058702369,3
+"Investigation by Journal/Publisher","Rogue Editor",0.0933950821479766,1
+"Unreliable Results and/or Conclusions","Rogue Editor",0.0553969901401142,1
+"Investigation by Third Party","Rogue Editor",0.0776166774868355,1
+"Concerns/Issues about Data","Rogue Editor",0.0584602000869943,1
+"Concerns/Issues about Referencing/Attributions","Rogue Editor",0.0351306475574587,1
+"Paper Mill","Rogue Editor",0.0497078651685393,1
+"Concerns/Issues about Peer Review","Rogue Editor",0.0244765006979991,1
+"Computer-Aided Content or Computer-Generated Content","Rogue Editor",0.0146815321779446,1
+"Concerns/Issues about Results and/or Conclusions","Rogue Editor",0.0114903683676918,1
+"Compromised Peer Review","Rogue Editor",0.10644084559278,2
+"Author Unresponsive","Rogue Editor",0.106798294817142,2
+"Rogue Editor","Rogue Editor",1,2
+"Upgrade/Update of Prior Notice(s)","Rogue Editor",0.0108750632271118,2
+"Error by Journal/Publisher","Rogue Editor",0.172748675691583,2
+"Duplication of/in Image","Rogue Editor",0.139327180708544,3
+"Concerns/Issues about Image","Rogue Editor",0.15255312400888,3
+"Original Data and/or Images not Provided and/or not Available","Rogue Editor",0.107867240319607,3
+"Unreliable Data","Rogue Editor",0.0450795521508544,3
+"Euphemisms for Duplication","Rogue Editor",0.13570961412688,3
+"Duplication of/in Article","Rogue Editor",0.00492182976259409,3
+"Investigation by Journal/Publisher","Upgrade/Update of Prior Notice(s)",0.0880049580258043,1
+"Unreliable Results and/or Conclusions","Upgrade/Update of Prior Notice(s)",0.10565852288683,1
+"Investigation by Third Party","Upgrade/Update of Prior Notice(s)",0.114133374546017,1
+"Concerns/Issues about Data","Upgrade/Update of Prior Notice(s)",0.151700949367089,1
+"Concerns/Issues about Referencing/Attributions","Upgrade/Update of Prior Notice(s)",0.149294631076829,1
+"Paper Mill","Upgrade/Update of Prior Notice(s)",0.0938235294117647,1
+"Concerns/Issues about Peer Review","Upgrade/Update of Prior Notice(s)",0.162252022608888,1
+"Computer-Aided Content or Computer-Generated Content","Upgrade/Update of Prior Notice(s)",0.146351136964569,1
+"Concerns/Issues about Results and/or Conclusions","Upgrade/Update of Prior Notice(s)",0.157045143638851,1
+"Compromised Peer Review","Upgrade/Update of Prior Notice(s)",0.00130672368733666,2
+"Author Unresponsive","Upgrade/Update of Prior Notice(s)",0.0112308044923218,2
+"Rogue Editor","Upgrade/Update of Prior Notice(s)",0.0108750632271118,2
+"Upgrade/Update of Prior Notice(s)","Upgrade/Update of Prior Notice(s)",1,2
+"Error by Journal/Publisher","Upgrade/Update of Prior Notice(s)",0,2
+"Duplication of/in Image","Upgrade/Update of Prior Notice(s)",0.0119375573921028,3
+"Concerns/Issues about Image","Upgrade/Update of Prior Notice(s)",0.00711743772241993,3
+"Original Data and/or Images not Provided and/or not Available","Upgrade/Update of Prior Notice(s)",0.0144736842105263,3
+"Unreliable Data","Upgrade/Update of Prior Notice(s)",0.00631858995676754,3
+"Euphemisms for Duplication","Upgrade/Update of Prior Notice(s)",0.00203665987780041,3
+"Duplication of/in Article","Upgrade/Update of Prior Notice(s)",0.663846587704456,3
+"Investigation by Journal/Publisher","Error by Journal/Publisher",0.0856162457107498,1
+"Unreliable Results and/or Conclusions","Error by Journal/Publisher",0.0577362548729668,1
+"Investigation by Third Party","Error by Journal/Publisher",0.0255570584466434,1
+"Concerns/Issues about Data","Error by Journal/Publisher",0.00345006037605658,1
+"Concerns/Issues about Referencing/Attributions","Error by Journal/Publisher",0.0520833333333333,1
+"Paper Mill","Error by Journal/Publisher",8.97343862167983e-05,1
+"Concerns/Issues about Peer Review","Error by Journal/Publisher",0.0443668993020937,1
+"Computer-Aided Content or Computer-Generated Content","Error by Journal/Publisher",0.0580400782013685,1
+"Concerns/Issues about Results and/or Conclusions","Error by Journal/Publisher",0.014900264359529,1
+"Compromised Peer Review","Error by Journal/Publisher",0.216681121711477,2
+"Author Unresponsive","Error by Journal/Publisher",0,2
+"Rogue Editor","Error by Journal/Publisher",0.172748675691583,2
+"Upgrade/Update of Prior Notice(s)","Error by Journal/Publisher",0,2
+"Error by Journal/Publisher","Error by Journal/Publisher",1,2
+"Duplication of/in Image","Error by Journal/Publisher",0.00950045969966289,3
+"Concerns/Issues about Image","Error by Journal/Publisher",0.295862933556206,3
+"Original Data and/or Images not Provided and/or not Available","Error by Journal/Publisher",0,3
+"Unreliable Data","Error by Journal/Publisher",0.00399733510992672,3
+"Euphemisms for Duplication","Error by Journal/Publisher",0.048876204067071,3
+"Duplication of/in Article","Error by Journal/Publisher",0,3
+"Investigation by Journal/Publisher","Duplication of/in Image",0.0465853791896769,1
+"Unreliable Results and/or Conclusions","Duplication of/in Image",0.036595914565174,1
+"Investigation by Third Party","Duplication of/in Image",0.0544701006512729,1
+"Concerns/Issues about Data","Duplication of/in Image",0.0616096207215541,1
+"Concerns/Issues about Referencing/Attributions","Duplication of/in Image",0.00758807588075881,1
+"Paper Mill","Duplication of/in Image",0.0467797256097561,1
+"Concerns/Issues about Peer Review","Duplication of/in Image",0.000581902822228688,1
+"Computer-Aided Content or Computer-Generated Content","Duplication of/in Image",0.00105982100800754,1
+"Concerns/Issues about Results and/or Conclusions","Duplication of/in Image",0.0140707206656063,1
+"Compromised Peer Review","Duplication of/in Image",0.00584581658750457,2
+"Author Unresponsive","Duplication of/in Image",0.175394846217789,2
+"Rogue Editor","Duplication of/in Image",0.139327180708544,2
+"Upgrade/Update of Prior Notice(s)","Duplication of/in Image",0.0119375573921028,2
+"Error by Journal/Publisher","Duplication of/in Image",0.00950045969966289,2
+"Duplication of/in Image","Duplication of/in Image",1,3
+"Concerns/Issues about Image","Duplication of/in Image",0.0510714285714286,3
+"Original Data and/or Images not Provided and/or not Available","Duplication of/in Image",0.189873417721519,3
+"Unreliable Data","Duplication of/in Image",0.024390243902439,3
+"Euphemisms for Duplication","Duplication of/in Image",0.0799689440993789,3
+"Duplication of/in Article","Duplication of/in Image",0.000359841669665347,3
+"Investigation by Journal/Publisher","Concerns/Issues about Image",0.0612747843620477,1
+"Unreliable Results and/or Conclusions","Concerns/Issues about Image",0.0203594402811858,1
+"Investigation by Third Party","Concerns/Issues about Image",0.0368867576540022,1
+"Concerns/Issues about Data","Concerns/Issues about Image",0.0161203170028818,1
+"Concerns/Issues about Referencing/Attributions","Concerns/Issues about Image",0.00439842389810318,1
+"Paper Mill","Concerns/Issues about Image",0.0115265673320214,1
+"Concerns/Issues about Peer Review","Concerns/Issues about Image",0.00247549262303198,1
+"Computer-Aided Content or Computer-Generated Content","Concerns/Issues about Image",0.0603701340140396,1
+"Concerns/Issues about Results and/or Conclusions","Concerns/Issues about Image",0.00471639568077448,1
+"Compromised Peer Review","Concerns/Issues about Image",0.121679877624809,2
+"Author Unresponsive","Concerns/Issues about Image",0.058562091503268,2
+"Rogue Editor","Concerns/Issues about Image",0.15255312400888,2
+"Upgrade/Update of Prior Notice(s)","Concerns/Issues about Image",0.00711743772241993,2
+"Error by Journal/Publisher","Concerns/Issues about Image",0.295862933556206,2
+"Duplication of/in Image","Concerns/Issues about Image",0.0510714285714286,3
+"Concerns/Issues about Image","Concerns/Issues about Image",1,3
+"Original Data and/or Images not Provided and/or not Available","Concerns/Issues about Image",0.0437284234752589,3
+"Unreliable Data","Concerns/Issues about Image",0.0414548298787642,3
+"Euphemisms for Duplication","Concerns/Issues about Image",0.0477539457709429,3
+"Duplication of/in Article","Concerns/Issues about Image",0.00232468035645099,3
+"Investigation by Journal/Publisher","Original Data and/or Images not Provided and/or not Available",0.0280947723073579,1
+"Unreliable Results and/or Conclusions","Original Data and/or Images not Provided and/or not Available",0.0337237479806139,1
+"Investigation by Third Party","Original Data and/or Images not Provided and/or not Available",0.03696584356055,1
+"Concerns/Issues about Data","Original Data and/or Images not Provided and/or not Available",0.0586022011099614,1
+"Concerns/Issues about Referencing/Attributions","Original Data and/or Images not Provided and/or not Available",0.0022002200220022,1
+"Paper Mill","Original Data and/or Images not Provided and/or not Available",0.0439294026377036,1
+"Concerns/Issues about Peer Review","Original Data and/or Images not Provided and/or not Available",0.000396392825289862,1
+"Computer-Aided Content or Computer-Generated Content","Original Data and/or Images not Provided and/or not Available",0.000241633442068382,1
+"Concerns/Issues about Results and/or Conclusions","Original Data and/or Images not Provided and/or not Available",0.0129348235589602,1
+"Compromised Peer Review","Original Data and/or Images not Provided and/or not Available",0.000996388093162287,2
+"Author Unresponsive","Original Data and/or Images not Provided and/or not Available",0.169965075669383,2
+"Rogue Editor","Original Data and/or Images not Provided and/or not Available",0.107867240319607,2
+"Upgrade/Update of Prior Notice(s)","Original Data and/or Images not Provided and/or not Available",0.0144736842105263,2
+"Error by Journal/Publisher","Original Data and/or Images not Provided and/or not Available",0,2
+"Duplication of/in Image","Original Data and/or Images not Provided and/or not Available",0.189873417721519,3
+"Concerns/Issues about Image","Original Data and/or Images not Provided and/or not Available",0.0437284234752589,3
+"Original Data and/or Images not Provided and/or not Available","Original Data and/or Images not Provided and/or not Available",1,3
+"Unreliable Data","Original Data and/or Images not Provided and/or not Available",0.0111324376199616,3
+"Euphemisms for Duplication","Original Data and/or Images not Provided and/or not Available",0.0281124497991968,3
+"Duplication of/in Article","Original Data and/or Images not Provided and/or not Available",0.000782472613458529,3
+"Investigation by Journal/Publisher","Unreliable Data",0.0499331997327989,1
+"Unreliable Results and/or Conclusions","Unreliable Data",0.0398287228981173,1
+"Investigation by Third Party","Unreliable Data",0.0257766027759418,1
+"Concerns/Issues about Data","Unreliable Data",0.0104693140794224,1
+"Concerns/Issues about Referencing/Attributions","Unreliable Data",0.0307109004739336,1
+"Paper Mill","Unreliable Data",0.0340931041143519,1
+"Concerns/Issues about Peer Review","Unreliable Data",0.0103684316488826,1
+"Computer-Aided Content or Computer-Generated Content","Unreliable Data",0.0298133533759238,1
+"Concerns/Issues about Results and/or Conclusions","Unreliable Data",0.0188295165394402,1
+"Compromised Peer Review","Unreliable Data",0.0737451217871081,2
+"Author Unresponsive","Unreliable Data",0.0156370161497052,2
+"Rogue Editor","Unreliable Data",0.0450795521508544,2
+"Upgrade/Update of Prior Notice(s)","Unreliable Data",0.00631858995676754,2
+"Error by Journal/Publisher","Unreliable Data",0.00399733510992672,2
+"Duplication of/in Image","Unreliable Data",0.024390243902439,3
+"Concerns/Issues about Image","Unreliable Data",0.0414548298787642,3
+"Original Data and/or Images not Provided and/or not Available","Unreliable Data",0.0111324376199616,3
+"Unreliable Data","Unreliable Data",1,3
+"Euphemisms for Duplication","Unreliable Data",0.0170731707317073,3
+"Duplication of/in Article","Unreliable Data",0.00120144173007609,3
+"Investigation by Journal/Publisher","Euphemisms for Duplication",0.0454064882310389,1
+"Unreliable Results and/or Conclusions","Euphemisms for Duplication",0.0101512738853503,1
+"Investigation by Third Party","Euphemisms for Duplication",0.0406711107782189,1
+"Concerns/Issues about Data","Euphemisms for Duplication",0.0306737095727921,1
+"Concerns/Issues about Referencing/Attributions","Euphemisms for Duplication",0.00605496040987424,1
+"Paper Mill","Euphemisms for Duplication",0.0123774159763877,1
+"Concerns/Issues about Peer Review","Euphemisms for Duplication",0.0053481331987891,1
+"Computer-Aided Content or Computer-Generated Content","Euphemisms for Duplication",0.0125528212776535,1
+"Concerns/Issues about Results and/or Conclusions","Euphemisms for Duplication",0.00303413400758534,1
+"Compromised Peer Review","Euphemisms for Duplication",0.0185543100115964,2
+"Author Unresponsive","Euphemisms for Duplication",0.0307529162248144,2
+"Rogue Editor","Euphemisms for Duplication",0.13570961412688,2
+"Upgrade/Update of Prior Notice(s)","Euphemisms for Duplication",0.00203665987780041,2
+"Error by Journal/Publisher","Euphemisms for Duplication",0.048876204067071,2
+"Duplication of/in Image","Euphemisms for Duplication",0.0799689440993789,3
+"Concerns/Issues about Image","Euphemisms for Duplication",0.0477539457709429,3
+"Original Data and/or Images not Provided and/or not Available","Euphemisms for Duplication",0.0281124497991968,3
+"Unreliable Data","Euphemisms for Duplication",0.0170731707317073,3
+"Euphemisms for Duplication","Euphemisms for Duplication",1,3
+"Duplication of/in Article","Euphemisms for Duplication",0,3
+"Investigation by Journal/Publisher","Duplication of/in Article",0.0664206642066421,1
+"Unreliable Results and/or Conclusions","Duplication of/in Article",0.080028378857751,1
+"Investigation by Third Party","Duplication of/in Article",0.0888854052359304,1
+"Concerns/Issues about Data","Duplication of/in Article",0.116241718530416,1
+"Concerns/Issues about Referencing/Attributions","Duplication of/in Article",0.116533967531796,1
+"Paper Mill","Duplication of/in Article",0.096884028064383,1
+"Concerns/Issues about Peer Review","Duplication of/in Article",0.127575277337559,1
+"Computer-Aided Content or Computer-Generated Content","Duplication of/in Article",0.158441189020054,1
+"Concerns/Issues about Results and/or Conclusions","Duplication of/in Article",0.165613519470977,1
+"Compromised Peer Review","Duplication of/in Article",0.000506393214330928,2
+"Author Unresponsive","Duplication of/in Article",0.000514933058702369,2
+"Rogue Editor","Duplication of/in Article",0.00492182976259409,2
+"Upgrade/Update of Prior Notice(s)","Duplication of/in Article",0.663846587704456,2
+"Error by Journal/Publisher","Duplication of/in Article",0,2
+"Duplication of/in Image","Duplication of/in Article",0.000359841669665347,3
+"Concerns/Issues about Image","Duplication of/in Article",0.00232468035645099,3
+"Original Data and/or Images not Provided and/or not Available","Duplication of/in Article",0.000782472613458529,3
+"Unreliable Data","Duplication of/in Article",0.00120144173007609,3
+"Euphemisms for Duplication","Duplication of/in Article",0,3
+"Duplication of/in Article","Duplication of/in Article",1,3

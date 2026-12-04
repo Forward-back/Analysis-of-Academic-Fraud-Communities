@@ -1,0 +1,2 @@
+"hypothesis","status","primary_statistic","observed","bootstrap_ci_low","bootstrap_ci_high","null_mean","null_multiplier","interpretation"
+"H3","primary_signal_cross_year_repeat_coauthorship","multi_year_repeat_edges",2123,2033.975,2218.025,261.09,8.13129572178176,"Cross-year repeat cooperation is the prespecified network signal. Raw repeat-edge excess and per-pair excess remain auxiliary because they depend on family size and edge occurrence."

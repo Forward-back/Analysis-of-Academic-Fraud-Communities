@@ -1,0 +1,5 @@
+"metric","value"
+"works_with_deterministic_tier",65581
+"works_without_deterministic_tier",904
+"cross_tier_groups_recovered_complete",21325
+"original_institution_complete_groups",12373

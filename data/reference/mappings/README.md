@@ -13,4 +13,4 @@
 | `provenance.json` | 来源、冻结日期和文件哈希 | `2.0` |
 
 `R/90_baseline_eda.R` 读取 v2 注册表和映射表，不再生成或覆盖单一族字典。
-分类原则见 [原因映射 v2 ADR](../../../docs/decisions/0003-reason-taxonomy-v2.md)。
+分类原则见 [原因映射 v2 ADR](../../../docs/08_决策记录/0003_原因映射v2.md)。

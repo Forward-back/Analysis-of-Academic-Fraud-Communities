@@ -1,0 +1,50 @@
+{
+  "contract_version": "1.0",
+  "generated_on": "2026-12-04",
+  "figures": [
+    {
+      "figure_id": "01_原因标签共现结构",
+      "palette": "Morandi 低饱和（蓝）顺序色阶",
+      "question": "原因标签之间是否存在稳定的共现簇？",
+      "denominator": "20 个高频标签，24974 篇论文",
+      "source_tables": ["data/outputs/audits/tables/reason_label_clusters.csv", "data/outputs/audits/tables/reason_label_cooccurrence.csv"],
+      "missing_rule": "少于 100 篇的标签不进入聚类。",
+      "script": "R/32_reason_label_combinations.R",
+      "table_fallback": "data/outputs/audits/tables/原因标签共现结构_data.csv",
+      "data_sha256": "d7f018a72dc11b17cb452cc30534454cc4e16255a33eac12963abe8f7b65faba",
+      "alt_text": "按聚类排序的标签共现热图。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/原因标签/01_原因标签共现结构.svg",
+          "sha256": "1f8394a415e4ba8587c80f603b0cb9d49ccbe40f84b52ca803195e7e50cd013b"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/原因标签/01_原因标签共现结构.png",
+          "sha256": "0c5e827e1d014169ca82f4e470257773816fc456be164e30cfa5032243d12b4e"
+        }
+      }
+    },
+    {
+      "figure_id": "02_原因标签批次剖面",
+      "palette": "Morandi 低饱和（蓝）顺序色阶",
+      "question": "高频原因标签在批次类型之间如何分布？",
+      "denominator": "三类批次的论文数",
+      "source_tables": "data/outputs/audits/tables/reason_label_by_batch_type.csv",
+      "missing_rule": "原因标签为多标签，占比不可加总。",
+      "script": "R/32_reason_label_combinations.R",
+      "table_fallback": "data/outputs/audits/tables/原因标签组合_批次类型_data.csv",
+      "data_sha256": "d2d6fc90e6da075ef9379c760466d50c745accd860371b8cc2e3b42e523ebc64",
+      "alt_text": "批次类型乘以标签的占比热图。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/原因标签/02_原因标签批次剖面.svg",
+          "sha256": "5db4082b820e7ef348de6037c6e4e164c7d483b3f2fd9a7becf5d7a973f5fdef"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/原因标签/02_原因标签批次剖面.png",
+          "sha256": "c6ec5d885bcd48c99c52fb341ac2104ed78932dfbee4443ac78e6cbc74947939"
+        }
+      }
+    }
+  ]
+}

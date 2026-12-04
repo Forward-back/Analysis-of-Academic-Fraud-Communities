@@ -163,10 +163,32 @@ write_audit_manifest <- function() {
   ensure_dir(audit_table_dir)
   ensure_dir(audit_figure_dir)
 
-  files <- list.files(
-    c(audit_table_dir, audit_figure_dir),
-    full.names = TRUE,
-    recursive = FALSE
+  # The project locale is Chinese MBCS, where list.files() can mangle
+  # non-ASCII file names. List and hash under a UTF-8 LC_CTYPE instead.
+  previous_locale <- Sys.getlocale("LC_CTYPE")
+  if (.Platform$OS.type == "windows") {
+    tryCatch(
+      Sys.setlocale("LC_CTYPE", "Chinese (Simplified)_China.utf8"),
+      warning = function(warning) previous_locale,
+      error = function(error) previous_locale
+    )
+  }
+  on.exit(
+    suppressWarnings(Sys.setlocale("LC_CTYPE", previous_locale)),
+    add = TRUE
+  )
+
+  files <- c(
+    list.files(
+      audit_table_dir,
+      full.names = TRUE,
+      recursive = FALSE
+    ),
+    list.files(
+      audit_figure_dir,
+      full.names = TRUE,
+      recursive = TRUE
+    )
   )
   files <- files[
     !basename(files) %in% c("README.md", "manifest.json") &

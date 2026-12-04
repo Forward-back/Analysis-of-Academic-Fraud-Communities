@@ -1,0 +1,28 @@
+{
+  "contract_version": "1.0",
+  "generated_on": "2026-12-04",
+  "figures": [
+    {
+      "figure_id": "04_全样本资助记录覆盖",
+      "palette": "Morandi 低饱和（蓝/橙/绿/粉）",
+      "question": "全样本中不同批次类型与匹配对照的资助记录覆盖如何？",
+      "denominator": "24,974 篇案例 + 44,287 篇匹配对照",
+      "source_tables": "data/outputs/audits/tables/funding_full_panel_group_coverage.csv",
+      "missing_rule": "无资助记录保留为未覆盖，不插补为无资助。",
+      "script": "R/31_funding_full_panel.R",
+      "table_fallback": "data/outputs/audits/tables/资助覆盖_批次类型_data.csv",
+      "data_sha256": "80f7dba87b9ab0aa6261723a0de122de8a6ba3e171ccc0b7a3826156d7bf856e",
+      "alt_text": "点区间图：四组论文的任一资助与项目编号覆盖率。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/资助审计/04_全样本资助记录覆盖.svg",
+          "sha256": "45bf2bcc78028f81f1f3813785c8b4d3458ac703f00d0474d5a7dbd5ff1834f5"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/资助审计/04_全样本资助记录覆盖.png",
+          "sha256": "fa0ed0891182f887c294b572da87c2d5489143754705f4ed1cdfe0a92a8f9e6e"
+        }
+      }
+    }
+  ]
+}

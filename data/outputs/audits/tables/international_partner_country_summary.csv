@@ -1,0 +1,7 @@
+"analysis_family","group_label","international_works","partner_countries","hhi","top_country","top_country_share","top5_share"
+"family_publication_process","cases",1138,89,0.0619537761737139,"PK",0.121031048623316,0.474809607498535
+"family_publication_process","matched_controls",2811,110,0.0878896806596277,"US",0.238258711524453,0.528097948535515
+"family_image_integrity","cases",385,52,0.26534297386802,"US",0.501298701298701,0.674180581323438
+"family_image_integrity","matched_controls",1019,62,0.330090020251645,"US",0.562452295278596,0.759666339548577
+"family_plagiarism_authorship","cases",465,67,0.137497845608356,"US",0.339665471923536,0.569020310633214
+"family_plagiarism_authorship","matched_controls",911,76,0.193482933545913,"US",0.413671527886676,0.669254961406443

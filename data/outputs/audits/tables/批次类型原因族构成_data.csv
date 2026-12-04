@@ -1,0 +1,10 @@
+"batch_type","batch_type_zh","analysis_family","family_zh","main_family","papers","papers_with_family","share","ci_low","ci_high"
+"mega","大规模批次","family_publication_process","出版流程",TRUE,14742,11694,0.793243793243793,0.786630443460698,0.799704356361294
+"mega","大规模批次","family_image_integrity","图像完整性",TRUE,14742,356,0.0241486908153575,0.0217918379941906,0.0267534729585561
+"mega","大规模批次","family_plagiarism_authorship","剽窃/署名",TRUE,14742,305,0.020689187355854,0.0185132165727983,0.0231148899406882
+"small","小规模批次","family_publication_process","出版流程",TRUE,5332,2226,0.417479369842461,0.404306819362279,0.430770739298075
+"small","小规模批次","family_image_integrity","图像完整性",TRUE,5332,1488,0.27906976744186,0.267192673321254,0.291264972364876
+"small","小规模批次","family_plagiarism_authorship","剽窃/署名",TRUE,5332,1161,0.217741935483871,0.206869579990895,0.229020705881454
+"singleton","单篇通知","family_publication_process","出版流程",TRUE,4900,724,0.147755102040816,0.138095280523601,0.157966790621029
+"singleton","单篇通知","family_image_integrity","图像完整性",TRUE,4900,1475,0.301020408163265,0.288336957708131,0.314015602758852
+"singleton","单篇通知","family_plagiarism_authorship","剽窃/署名",TRUE,4900,1548,0.315918367346939,0.303050452067881,0.329074685923113

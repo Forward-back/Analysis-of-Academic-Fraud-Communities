@@ -1,0 +1,216 @@
+{
+  "contract_version": "1.0",
+  "generated_on": "2026-12-04",
+  "figures": [
+    {
+      "figure_id": "review_01_tableau10_group_coverage",
+      "palette": "Tableau 10",
+      "scenario": "categorical_group_comparison",
+      "source_tables": ["data/outputs/audits/tables/funding_audit_group_coverage.csv", "data/outputs/audits/tables/funding_audit_cluster_coverage.csv", "data/outputs/audits/tables/funding_crossref_paper_metadata.csv", "data/outputs/audits/tables/event_2023_monthly.csv", "data/outputs/audits/tables/event_2023_same_day_batches.csv", "data/outputs/audits/tables/p2_audit_cluster_profiles.csv", "data/outputs/audits/tables/p2_audit_cluster_family_counts.csv"],
+      "script": "R/17b_palette_review_tests.R",
+      "access_date": "2026-12-04",
+      "alt_text": "三组资助覆盖率的 Tableau 10 横向条形图历史测试。",
+      "table_fallback": "data/outputs/audits/tables/review_01_tableau10_group_coverage_data.csv",
+      "data_sha256": "1ebd8041bbdd3f11c395478f0ad1791aee19bc925dc33c63a6fc60cb02202428",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/配色审查/02_Tableau10组间覆盖.svg",
+          "sha256": "50aaab433f6ec6ca2a7840f430e90711e14e298befc3378070bbcf12c8dd90b7"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/配色审查/02_Tableau10组间覆盖.png",
+          "sha256": "9a1ce1b0e10a1894d8dc755da436e418cdb62ff37bef7b8dcffdb93ee34eeda3"
+        }
+      }
+    },
+    {
+      "figure_id": "review_02_viridis_funding_heatmap",
+      "palette": "Viridis",
+      "scenario": "continuous_heatmap",
+      "source_tables": ["data/outputs/audits/tables/funding_audit_group_coverage.csv", "data/outputs/audits/tables/funding_audit_cluster_coverage.csv", "data/outputs/audits/tables/funding_crossref_paper_metadata.csv", "data/outputs/audits/tables/event_2023_monthly.csv", "data/outputs/audits/tables/event_2023_same_day_batches.csv", "data/outputs/audits/tables/p2_audit_cluster_profiles.csv", "data/outputs/audits/tables/p2_audit_cluster_family_counts.csv"],
+      "script": "R/17b_palette_review_tests.R",
+      "access_date": "2026-12-04",
+      "alt_text": "25 个审计簇的三项资助覆盖率 Viridis 热图。",
+      "table_fallback": "data/outputs/audits/tables/review_02_viridis_funding_heatmap_data.csv",
+      "data_sha256": "5c8894471dbc979f114c30ce2a2562d5d9a23555ef94708dead1c29c4fab62d4",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/配色审查/03_Viridis资助热图.svg",
+          "sha256": "9cd246f8f4543385009e61d020a476c9244223db2769a204c4c2b4a77297f6fe"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/配色审查/03_Viridis资助热图.png",
+          "sha256": "a35748b8d76dcc4467c18f991edd28cb0a3f5ba87ae85234817902b84311e3ad"
+        }
+      }
+    },
+    {
+      "figure_id": "review_03_rdbu_source_difference",
+      "palette": "RdBu_r",
+      "scenario": "signed_difference_heatmap",
+      "source_tables": ["data/outputs/audits/tables/funding_audit_group_coverage.csv", "data/outputs/audits/tables/funding_audit_cluster_coverage.csv", "data/outputs/audits/tables/funding_crossref_paper_metadata.csv", "data/outputs/audits/tables/event_2023_monthly.csv", "data/outputs/audits/tables/event_2023_same_day_batches.csv", "data/outputs/audits/tables/p2_audit_cluster_profiles.csv", "data/outputs/audits/tables/p2_audit_cluster_family_counts.csv"],
+      "script": "R/17b_palette_review_tests.R",
+      "access_date": "2026-12-04",
+      "alt_text": "Crossref 与 OpenAlex 资助覆盖率之差的双向热图。",
+      "table_fallback": "data/outputs/audits/tables/review_03_rdbu_source_difference_data.csv",
+      "data_sha256": "3c9611fc80584953c71d0c0aff7595617789d7091eb5347bc6cf8565acc42676",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/配色审查/04_RdBu来源差异.svg",
+          "sha256": "dbd3899b922d9725faf40311be9c15b69d914cc12be9e186c2e882762ae52172"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/配色审查/04_RdBu来源差异.png",
+          "sha256": "944b4d004bc96c59f62549a22684c665f37aa8bad9813e89c57fc48269591673"
+        }
+      }
+    },
+    {
+      "figure_id": "review_04_bloomberg_monthly_index",
+      "palette": "Bloomberg",
+      "scenario": "time_series_multi_line",
+      "source_tables": ["data/outputs/audits/tables/funding_audit_group_coverage.csv", "data/outputs/audits/tables/funding_audit_cluster_coverage.csv", "data/outputs/audits/tables/funding_crossref_paper_metadata.csv", "data/outputs/audits/tables/event_2023_monthly.csv", "data/outputs/audits/tables/event_2023_same_day_batches.csv", "data/outputs/audits/tables/p2_audit_cluster_profiles.csv", "data/outputs/audits/tables/p2_audit_cluster_family_counts.csv"],
+      "script": "R/17b_palette_review_tests.R",
+      "access_date": "2026-12-04",
+      "alt_text": "2023 年月度论文、出版社和期刊结构指数的历史多线测试。",
+      "table_fallback": "data/outputs/audits/tables/review_04_bloomberg_monthly_index_data.csv",
+      "data_sha256": "754f014ba4149ad1c8939697177a6cab0eb680590fa328bd6937d5d4becc49cd",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/配色审查/05_Bloomberg月度指数.svg",
+          "sha256": "59c11579a66097ed859ffa43ab7f958e819362d7395c2572783fc2fc01eb24fc"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/配色审查/05_Bloomberg月度指数.png",
+          "sha256": "0662f127ed3501fcbe2069bbab39d483064dc6cff46d391e0ac5f7c8e19e4e64"
+        }
+      }
+    },
+    {
+      "figure_id": "review_05_signed_pair_source_difference",
+      "palette": "Signed blue-coral pair",
+      "scenario": "signed_values",
+      "source_tables": ["data/outputs/audits/tables/funding_audit_group_coverage.csv", "data/outputs/audits/tables/funding_audit_cluster_coverage.csv", "data/outputs/audits/tables/funding_crossref_paper_metadata.csv", "data/outputs/audits/tables/event_2023_monthly.csv", "data/outputs/audits/tables/event_2023_same_day_batches.csv", "data/outputs/audits/tables/p2_audit_cluster_profiles.csv", "data/outputs/audits/tables/p2_audit_cluster_family_counts.csv"],
+      "script": "R/17b_palette_review_tests.R",
+      "access_date": "2026-12-04",
+      "alt_text": "Crossref 与 OpenAlex 任一资助覆盖率之差的历史正负双向条形图测试。",
+      "table_fallback": "data/outputs/audits/tables/review_05_signed_pair_source_difference_data.csv",
+      "data_sha256": "64c363771f5dafd2d717c361e2fdc73c88013ef08c40d3b6a66bc89dc804ed45",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/配色审查/06_冷暖双色对来源差异.svg",
+          "sha256": "d6461d9209b804d2223d851da68dca3a7d0b67328d0b99df8f99c06c5989f3fe"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/配色审查/06_冷暖双色对来源差异.png",
+          "sha256": "13e8d8c2401144a3b341622487f4eb0ea9611ad8082803965359db00848efcdd"
+        }
+      }
+    },
+    {
+      "figure_id": "review_06_tab10_soft_cluster_scatter",
+      "palette": "Tab10 soft",
+      "scenario": "categorical_scatter",
+      "source_tables": ["data/outputs/audits/tables/funding_audit_group_coverage.csv", "data/outputs/audits/tables/funding_audit_cluster_coverage.csv", "data/outputs/audits/tables/funding_crossref_paper_metadata.csv", "data/outputs/audits/tables/event_2023_monthly.csv", "data/outputs/audits/tables/event_2023_same_day_batches.csv", "data/outputs/audits/tables/p2_audit_cluster_profiles.csv", "data/outputs/audits/tables/p2_audit_cluster_family_counts.csv"],
+      "script": "R/17b_palette_review_tests.R",
+      "access_date": "2026-12-04",
+      "alt_text": "25 个审计簇按主导原因族着色的 Tab10 柔和版历史散点测试。",
+      "table_fallback": "data/outputs/audits/tables/review_06_tab10_soft_cluster_scatter_data.csv",
+      "data_sha256": "6592876b46ea6caf017dc051cd6c9d2be10043c7bbbf52b19d7f38594c1ec245",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/配色审查/07_Tab10柔和色板簇散点.svg",
+          "sha256": "3ab81593a089d928527ded949440ceac1e4bbd44bbe96a2c457fc202943a15ae"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/配色审查/07_Tab10柔和色板簇散点.png",
+          "sha256": "f7f8d0ea537c626a68ca7683ae73b463a03a6c9c17c6717cbf853f78308ed09f"
+        }
+      }
+    },
+    {
+      "figure_id": "review_07_gray_accent_batches",
+      "palette": "Gray + single accent",
+      "scenario": "emphasis",
+      "source_tables": ["data/outputs/audits/tables/funding_audit_group_coverage.csv", "data/outputs/audits/tables/funding_audit_cluster_coverage.csv", "data/outputs/audits/tables/funding_crossref_paper_metadata.csv", "data/outputs/audits/tables/event_2023_monthly.csv", "data/outputs/audits/tables/event_2023_same_day_batches.csv", "data/outputs/audits/tables/p2_audit_cluster_profiles.csv", "data/outputs/audits/tables/p2_audit_cluster_family_counts.csv"],
+      "script": "R/17b_palette_review_tests.R",
+      "access_date": "2026-12-04",
+      "alt_text": "2023 年前十个同日撤稿批次中仅最大批次使用强调色的条形图测试。",
+      "table_fallback": "data/outputs/audits/tables/review_07_gray_accent_batches_data.csv",
+      "data_sha256": "bc10fc6fa1a4dd9dcc7a21cb30c0f56c5b302e8f57d4abd723a31dafffe78ca8",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/配色审查/08_灰加强调批次图.svg",
+          "sha256": "2a428cca74ebb3bb348749c391e5b250eee668f27abb44f9a76398edc883a63c"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/配色审查/08_灰加强调批次图.png",
+          "sha256": "adb8bb5189e0061d282903999a5efb8fa08f8373a7f41fd28ac2e017e43b37f0"
+        }
+      }
+    },
+    {
+      "figure_id": "review_08_morandi_group_coverage",
+      "palette": "Morandi low saturation",
+      "scenario": "low_saturation_categorical",
+      "source_tables": ["data/outputs/audits/tables/funding_audit_group_coverage.csv", "data/outputs/audits/tables/funding_audit_cluster_coverage.csv", "data/outputs/audits/tables/funding_crossref_paper_metadata.csv", "data/outputs/audits/tables/event_2023_monthly.csv", "data/outputs/audits/tables/event_2023_same_day_batches.csv", "data/outputs/audits/tables/p2_audit_cluster_profiles.csv", "data/outputs/audits/tables/p2_audit_cluster_family_counts.csv"],
+      "script": "R/17b_palette_review_tests.R",
+      "access_date": "2026-12-04",
+      "alt_text": "三组资助覆盖率的 Morandi 低饱和历史测试。",
+      "table_fallback": "data/outputs/audits/tables/review_08_morandi_group_coverage_data.csv",
+      "data_sha256": "1ebd8041bbdd3f11c395478f0ad1791aee19bc925dc33c63a6fc60cb02202428",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/配色审查/09_Morandi组间覆盖.svg",
+          "sha256": "b08ecc1d2dca927614b935a47e80491cdb782db35884fa56be61c92c10cd9832"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/配色审查/09_Morandi组间覆盖.png",
+          "sha256": "e1a4047e890175271ed1ca03b170c6c5ccfc605df48ea423b0cfcba9afbeb21c"
+        }
+      }
+    },
+    {
+      "figure_id": "review_09_okabe_ito_group_coverage",
+      "palette": "Okabe-Ito",
+      "scenario": "colorblind_safe_categorical",
+      "source_tables": ["data/outputs/audits/tables/funding_audit_group_coverage.csv", "data/outputs/audits/tables/funding_audit_cluster_coverage.csv", "data/outputs/audits/tables/funding_crossref_paper_metadata.csv", "data/outputs/audits/tables/event_2023_monthly.csv", "data/outputs/audits/tables/event_2023_same_day_batches.csv", "data/outputs/audits/tables/p2_audit_cluster_profiles.csv", "data/outputs/audits/tables/p2_audit_cluster_family_counts.csv"],
+      "script": "R/17b_palette_review_tests.R",
+      "access_date": "2026-12-04",
+      "alt_text": "三组资助覆盖率的 Okabe-Ito 色盲安全测试。",
+      "table_fallback": "data/outputs/audits/tables/review_09_okabe_ito_group_coverage_data.csv",
+      "data_sha256": "0bda3907f48376a07057af21e103a01032217a8a5ffae01d625ab3bc1a5b3f18",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/配色审查/10_OkabeIto组间覆盖.svg",
+          "sha256": "c6918a59bcfa289d78f185a755bf3fc2f6d40350ff464fbdd82b8ed0ec14e29f"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/配色审查/10_OkabeIto组间覆盖.png",
+          "sha256": "7e753d1c68ce0c77c7f2eeb3c3a73ca1b7ec22108db7cb1a92ac4c1de7fcdc6c"
+        }
+      }
+    },
+    {
+      "figure_id": "review_00_palette_swatches",
+      "palette": "all reviewed palettes",
+      "scenario": "palette_swatches",
+      "source_tables": ["data/outputs/audits/tables/funding_audit_group_coverage.csv", "data/outputs/audits/tables/funding_audit_cluster_coverage.csv", "data/outputs/audits/tables/funding_crossref_paper_metadata.csv", "data/outputs/audits/tables/event_2023_monthly.csv", "data/outputs/audits/tables/event_2023_same_day_batches.csv", "data/outputs/audits/tables/p2_audit_cluster_profiles.csv", "data/outputs/audits/tables/p2_audit_cluster_family_counts.csv"],
+      "script": "R/17b_palette_review_tests.R",
+      "access_date": "2026-12-04",
+      "alt_text": "九套历史测试配色的完整色值总览。",
+      "table_fallback": "data/outputs/audits/tables/review_00_palette_swatches_data.csv",
+      "data_sha256": "2f8aeec186aea140364716e52a3b225fd60dc8fe36c07929b7da62d82288a061",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/配色审查/01_色板总览.svg",
+          "sha256": "80b398e549e14b73f86cdb12305c573008a7685c76e02c5506fe8789e3838552"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/配色审查/01_色板总览.png",
+          "sha256": "7d7c0ff18616249a31a15fa96f9af6315e258fba1bce1783e7b8a82b14286bfe"
+        }
+      }
+    }
+  ]
+}

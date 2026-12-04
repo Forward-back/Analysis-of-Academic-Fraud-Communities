@@ -1,0 +1,101 @@
+key,label
+app_title,中国大陆撤稿研究与审计仪表盘
+nav_coverage,数据覆盖
+nav_primary,原因族结构
+nav_network,网络与审计簇
+nav_event,2023 与资助
+coverage_title,样本与覆盖
+coverage_subtitle,冻结日期 2026-12-03；不同分析使用不同分母
+main_sample,大陆主分析论文
+matched_cases,有对照案例
+controls,最终非撤稿对照
+network_complete,网络完整论文
+event_sample,2023 事件样本
+funding_sample,资助审计样本
+coverage_note,机构与地理结果只使用 12,373 篇完整匹配案例，完整率 55.7%，低于 70% 门槛，统一标记为探索性。
+sample_flow,样本流
+metric,指标
+value,数量
+primary_title,原因族与合作结构
+primary_subtitle,条件 logistic 主模型；混合模型只作辅助；机构/地理结果为探索性
+family,原因族
+outcome,结局
+or,OR
+ci,95% CI
+fdr,BH FDR
+n,模型样本
+decision,模型裁决
+exploratory,探索性
+primary_note,OR 小于 1 表示撤稿案例低于匹配对照。机构/地理完整率为 55.7%，因此主表结论只作探索性证据。
+network_title,网络与重复合作
+network_subtitle,族内分层零模型保持论文数、团队人数、年份、学科和出版社
+network_ratio,观察/零模型
+network_family,原因族
+cluster_title,固定 25 个审计簇
+cluster_note,审计簇是重复合作线索，不是责任、风险或异常社群判断。
+event_title,2023 与资助
+event_subtitle,2023 峰值按出版社特刊治理与批量撤稿事件拆解
+month,月份
+papers,论文数
+publisher,出版社
+funding_title,资助同源覆盖
+funding_group,比较组
+coverage,覆盖率
+identity_title,资助机构身份统一
+match_title,匹配进入正性诊断
+download_table,下载当前表
+download_event,下载事件表
+family_publication_process,出版流程
+family_image_integrity,图像完整性
+family_plagiarism_authorship,剽窃/署名
+cross_tier,跨层级
+domestic_cross_province,国内跨省
+international,国际合作
+positive_distance,正距离
+all_network,全部网络
+selected_cluster_sample,审计簇样本
+matched_controls,匹配对照
+unselected_candidate_clusters,未入选候选
+audit_cluster_id,审计簇
+component_id,组件
+authors,作者数
+network_papers,簇内论文
+first_year,首年
+last_year,末年
+share_2023,2023 占比
+top_publisher,主要出版社
+top_publisher_share,出版社占比
+cross_tier_share,跨层级率
+international_share,国际合作率
+bootstrap_stability_mean,平均稳定性
+excluding_2023_stability,剔除 2023 稳定性
+source_id,来源
+source_name,名称
+source_doi,DOI
+canonical_funder_key,统一键
+mapping_rule,匹配规则
+confidence,置信度
+status,状态
+effects_estimated,是否估计
+reasons,原因
+all,全部
+no_primary,没有符合筛选条件的主效应。
+or_log,OR（对数刻度）
+no_network,没有该原因族的网络结果。
+edge_papers,有边论文
+edge_authors,有边作者
+repeat_edges,重复边
+repeat_multiplier,重复边倍数
+cross_year_multiplier,跨年重复倍数
+ci_low,区间下限
+ci_high,区间上限
+repeat_edges_label,重复边
+cross_year_edges,跨年重复边
+data_source,数据源
+choose_data_dir,选择数据目录
+data_source_note,本地运行时切换预计算数据目录；部署版默认读取 app/data。
+data_loaded,数据目录已加载
+data_load_failed,无法读取该目录：未找到 tables 数据表
+data_dir_button,数据目录
+network_table_title,网络族比较
+cluster_table_title,审计簇画像

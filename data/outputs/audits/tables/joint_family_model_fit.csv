@@ -1,0 +1,5 @@
+"analysis_set","outcome","model_type","status","rows","cases","controls","match_groups","converged","singular","warnings"
+"joint_multi_family_conditional","cross_tier","joint_matched_conditional","ok",60827,16540,44287,22198,TRUE,FALSE,""
+"joint_multi_family_conditional","domestic_cross_province","joint_matched_conditional","ok",60827,16540,44287,22198,TRUE,FALSE,""
+"joint_multi_family_conditional","international","joint_matched_conditional","ok",60827,16540,44287,22198,TRUE,FALSE,""
+"joint_multi_family_conditional","positive_distance","joint_matched_conditional","ok",60827,16540,44287,22198,TRUE,FALSE,""
