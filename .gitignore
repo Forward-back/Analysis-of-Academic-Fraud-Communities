@@ -38,6 +38,7 @@ app/data/*
 reports/assets/figures/manifest.json
 *.html
 *.pdf
+!reports/final-report.html
 !data/outputs/**/figures/*.pdf
 !reports/**/*.pdf
 

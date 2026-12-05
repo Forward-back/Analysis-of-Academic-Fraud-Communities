@@ -1,26 +1,26 @@
 {
   "contract_version": "1.0",
-  "generated_on": "2026-12-04",
+  "generated_on": "2026-12-05",
   "figures": [
     {
       "figure_id": "04_全样本资助记录覆盖",
-      "palette": "Morandi 低饱和（蓝/橙/绿/粉）",
-      "question": "全样本中不同批次类型与匹配对照的资助记录覆盖如何？",
-      "denominator": "24,974 篇案例 + 44,287 篇匹配对照",
+      "palette": "D 柔彩（丁香紫/雾蓝）",
+      "question": "全样本中批次类型与对照的资助记录覆盖如何？",
+      "denominator": "大规模 14,742；小规模 5,332；单篇 4,900；对照 44,287。",
       "source_tables": "data/outputs/audits/tables/funding_full_panel_group_coverage.csv",
-      "missing_rule": "无资助记录保留为未覆盖，不插补为无资助。",
-      "script": "R/31_funding_full_panel.R",
-      "table_fallback": "data/outputs/audits/tables/资助覆盖_批次类型_data.csv",
-      "data_sha256": "80f7dba87b9ab0aa6261723a0de122de8a6ba3e171ccc0b7a3826156d7bf856e",
-      "alt_text": "点区间图：四组论文的任一资助与项目编号覆盖率。",
+      "missing_rule": "无记录不等于无资助；仅描述覆盖。",
+      "script": "R/42_refactor_funding_figures.R",
+      "table_fallback": "data/outputs/audits/tables/funding_full_panel_group_coverage.csv",
+      "data_sha256": "aa42f2edcd91fac2f78dec7b6c943f68a56c220aed704bbfc20a6f50c0fe27f4",
+      "alt_text": "哑铃图：四组中有资助记录与有项目记录的覆盖率。",
       "outputs": {
         "svg": {
           "path": "data/outputs/audits/figures/资助审计/04_全样本资助记录覆盖.svg",
-          "sha256": "45bf2bcc78028f81f1f3813785c8b4d3458ac703f00d0474d5a7dbd5ff1834f5"
+          "sha256": "8b883f4ef97771e57b1992a2f9784e83e374698715da32ab4bbed64273a9907f"
         },
         "desktop_png": {
           "path": "data/outputs/audits/figures/资助审计/04_全样本资助记录覆盖.png",
-          "sha256": "fa0ed0891182f887c294b572da87c2d5489143754705f4ed1cdfe0a92a8f9e6e"
+          "sha256": "13801c95ebb5a16546e19124d2f30a84b67e850eed3a295474331afd654fe41b"
         }
       }
     }

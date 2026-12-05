@@ -1,0 +1,72 @@
+{
+  "contract_version": "1.0",
+  "generated_on": "2026-12-05",
+  "figures": [
+    {
+      "figure_id": "01_月度与治理时间线",
+      "palette": "D 柔彩（丁香紫/青瓷/柠檬黄）",
+      "question": "2023 撤稿峰与出版社治理事件在时间上如何对应？",
+      "denominator": "2023 年中国大陆候选撤稿论文 10,028 篇。",
+      "source_tables": ["data/outputs/audits/tables/event_2023_monthly.csv", "data/outputs/audits/tables/event_2023_external_timeline.csv"],
+      "missing_rule": "月度表覆盖 2023 年 12 个月；外部事件按公开日期对齐。",
+      "script": "R/40_missing_figures.R",
+      "table_fallback": "data/outputs/audits/tables/event_2023_monthly.csv",
+      "data_sha256": "02365c28f33eeecd7a8f6290c238cf9cee14ed1e0c0f0ced6097094fcc35a85b",
+      "alt_text": "2023 年月度撤稿柱状图；6 月高亮并标出 Hindawi 同日批次 465 篇； 上方事件 lane 标出 Clarivate、Wiley、Hindawi 等治理事件。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/2023事件/01_月度与治理时间线.svg",
+          "sha256": "56849555ea5fc8e91ca7b3002992b81983b0e3892e1bb25b0ff082f8ed5ec83e"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/2023事件/01_月度与治理时间线.png",
+          "sha256": "be5663b67b19740597df7af1182765621aee2c72239fda3ba016b17605c44121"
+        }
+      }
+    },
+    {
+      "figure_id": "01_撤稿与对照网络",
+      "palette": "D 柔彩（丁香紫/雾蓝）",
+      "question": "撤稿网络的跨年重复合作是否比普通合作网络更特异？",
+      "denominator": "撤稿网络 14,827 篇；非撤稿对照 44,287 篇。",
+      "source_tables": "data/outputs/audits/tables/control_network_comparison.csv",
+      "missing_rule": "网络完整子集；零模型与对照口径见网络审计表。",
+      "script": "R/40_missing_figures.R",
+      "table_fallback": "data/outputs/audits/tables/control_network_comparison.csv",
+      "data_sha256": "79329aef8f0bbb6864cd189ec10fec708975ba2ef24e8632508f83e20c39ca78",
+      "alt_text": "双面板点图：上为跨年重复合作观察/零模型倍数，撤稿 8.1、对照 170.7； 下为每千作者对超额，撤稿 4.9、对照 6.3。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/网络审计/01_撤稿与对照网络.svg",
+          "sha256": "221bd5ca644e4b4796c399c5c88e1c0b67d12bbb21f229f6840a7443885bfba6"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/网络审计/01_撤稿与对照网络.png",
+          "sha256": "6f2553e9efbe29a3108a859b955dbae46e4813f90c02e36877508f6ef9817929"
+        }
+      }
+    },
+    {
+      "figure_id": "01_零对照与原因族",
+      "palette": "D 柔彩（雾蓝/丁香紫/青瓷）",
+      "question": "哪些原因族和年份的案例缺少匹配对照？",
+      "denominator": "24,974 篇案例；22,198 篇有匹配对照，2,776 篇零对照。",
+      "source_tables": "data/outputs/audits/tables/zero_control_mechanism_by_family.csv",
+      "missing_rule": "零对照包括无匹配层与匹配层内无可用对照；不作随机缺失处理。",
+      "script": "R/40_missing_figures.R",
+      "table_fallback": "data/outputs/audits/tables/zero_control_mechanism_by_family.csv",
+      "data_sha256": "8be8f347d61ac5545f4cf6caf23a841d2663269843201d66a653af79d598916c",
+      "alt_text": "水平堆积条：四个原因族中已匹配对照、2023 零对照和其他年份零对照的占比； 右侧标注零对照占比及 2023 年贡献。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/样本选择/01_零对照与原因族.svg",
+          "sha256": "b25f7d310760f30543db05e4b65d047086e436e3ff6d8c46079cb4e31e54122c"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/样本选择/01_零对照与原因族.png",
+          "sha256": "5166d39f136c6b4dc8f5ccc095111a43dc922dfb3ff2d9e59ad7bc9056cbb5ca"
+        }
+      }
+    }
+  ]
+}

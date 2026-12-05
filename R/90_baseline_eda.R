@@ -16,7 +16,12 @@ suppressPackageStartupMessages({
   library(ggplot2)
   library(scales)
   library(forcats)
+  library(patchwork)
 })
+
+if (!requireNamespace("ragg", quietly = TRUE)) {
+  stop("Package 'ragg' is required for PNG previews.")
+}
 
 # readr's Windows file handling does not reliably support a Chinese project
 # path. Base connections preserve the same UTF-8 CSV contract here.

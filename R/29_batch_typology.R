@@ -19,10 +19,11 @@ if (!requireNamespace("ragg", quietly = TRUE)) {
   stop("Package 'ragg' is required for PNG previews.")
 }
 
-ink_color <- "#35424A"
-paper_color <- "#FFFFFF"
-grid_color <- "#DDDAD3"
-neutral_color <- "#7D898D"
+palette_d <- audit_palettes$D
+ink_color <- palette_d[["ink"]]
+paper_color <- palette_d[["paper"]]
+grid_color <- "#E7E6E0"
+neutral_color <- palette_d[["neutral"]]
 
 batch_type_labels <- c(
   mega = "大规模批次",
@@ -31,16 +32,16 @@ batch_type_labels <- c(
 )
 batch_type_levels <- unname(batch_type_labels[c("mega", "small", "singleton")])
 batch_type_colors <- c(
-  "大规模批次" = "#6F8FA3",
-  "小规模批次" = "#C09A75",
-  "单篇通知" = "#8FA287"
+  "大规模批次" = palette_d[["primary"]],
+  "小规模批次" = palette_d[["secondary"]],
+  "单篇通知" = palette_d[["blue"]]
 )
 team_levels <- c("1 人", "2–3 人", "4–6 人", "7 人及以上")
 team_colors <- c(
-  "1 人" = "#B78F96",
-  "2–3 人" = "#7995A8",
-  "4–6 人" = "#93A788",
-  "7 人及以上" = "#CBA57E"
+  "1 人" = palette_d[["uncertain"]],
+  "2–3 人" = palette_d[["blue"]],
+  "4–6 人" = palette_d[["secondary"]],
+  "7 人及以上" = palette_d[["primary"]]
 )
 family_labels <- c(
   family_publication_process = "出版流程",
@@ -685,42 +686,105 @@ size_counts[, group := ifelse(
   ifelse(size_bin %in% c("2–4 篇", "5–9 篇"), "小规模批次", "大规模批次")
 )]
 size_counts[, group := factor(group, levels = batch_type_levels)]
+size_papers <- batch_level[, .(
+  papers = sum(papers)
+), by = size_bin]
+size_counts <- merge(size_counts, size_papers, by = "size_bin", all.x = TRUE)
+size_counts[is.na(papers), papers := 0L]
+size_counts[, `:=`(
+  batch_share = batches / sum(batches),
+  paper_share = papers / sum(papers)
+)]
 size_data_path <- file.path(
   audit_table_dir,
   "批次规模分布_data.csv"
 )
 write_csv_utf8(as.data.frame(size_counts), size_data_path)
+size_long <- data.table::rbindlist(list(
+  size_counts[, .(
+    size_bin,
+    series = "批次数",
+    share = -batch_share
+  )],
+  size_counts[, .(
+    size_bin,
+    series = "论文数",
+    share = paper_share
+  )]
+), use.names = TRUE)
+size_long[, series := factor(series, levels = c("批次数", "论文数"))]
+message("building size_plot <-"); size_series_colors <- c(
+  "批次数" = palette_d[["secondary"]],
+  "论文数" = palette_d[["primary"]]
+)
+size_title <- "批次规模：批次数与论文量反向集中"
+size_subtitle <- sprintf(
+  "单篇占批次的 %s，仅占论文的 %s；大规模批次相反。",
+  percent(size_counts[size_bin == "1 篇", batch_share], accuracy = 1),
+  percent(size_counts[size_bin == "1 篇", paper_share], accuracy = 1)
+)
+size_x_title <- "占比"
 size_plot <- ggplot(
-  size_counts,
-  aes(x = size_bin, y = batches, fill = group)
+  size_long,
+  aes(y = size_bin, x = share, fill = series)
 ) +
-  geom_col(width = 0.68) +
+  geom_col(width = 0.62) +
+  geom_vline(xintercept = 0, color = ink_color, linewidth = 0.55) +
   geom_text(
-    aes(label = batches),
-    vjust = -0.4,
-    size = 3,
+    data = size_counts,
+    aes(
+      y = size_bin,
+      x = -batch_share - 0.012,
+      label = percent(batch_share, accuracy = 1)
+    ),
+    inherit.aes = FALSE,
+    hjust = 1,
+    size = 2.3,
     family = "SimHei",
     color = ink_color
   ) +
-  scale_fill_manual(values = batch_type_colors, drop = FALSE) +
-  scale_y_continuous(
-    expand = expansion(mult = c(0, 0.12)),
-    breaks = pretty_breaks()
+  geom_text(
+    data = size_counts,
+    aes(
+      y = size_bin,
+      x = paper_share + 0.012,
+      label = percent(paper_share, accuracy = 1)
+    ),
+    inherit.aes = FALSE,
+    hjust = 0,
+    size = 2.3,
+    family = "SimHei",
+    color = ink_color
+  ) +
+  scale_fill_manual(values = size_series_colors) +
+  scale_x_continuous(
+    limits = c(-0.82, 0.82),
+    breaks = seq(-0.6, 0.6, 0.2),
+    labels = function(x) percent(abs(x), accuracy = 1),
+    expand = c(0, 0)
   ) +
   labs(
-    title = "批次规模分布",
-    subtitle = sprintf(
-      "同社同日撤稿通知：%s 个批次覆盖 %s 篇论文；≥10 篇为大规模批次",
-      comma(nrow(batch_level)),
-      comma(nrow(papers_batched))
-    ),
-    x = "批次论文数",
-    y = "批次数",
+    title = size_title,
+    subtitle = size_subtitle,
+    x = size_x_title,
+    y = NULL,
+    fill = NULL,
     caption = source_caption
   ) +
   batch_theme() +
-  theme(axis.text.x = element_text(angle = 30, hjust = 1))
-size_paths <- save_batch_figure(size_plot, "批次类型学/01_批次规模分布")
+  theme(
+    legend.position = "top",
+    legend.justification = "left",
+    panel.grid.major.x = element_line(
+      color = grid_color,
+      linewidth = 0.25
+    )
+  )
+size_paths <- save_batch_figure(
+  size_plot,
+  "批次类型学/01_批次规模分布",
+  height_mm = 95
+)
 
 year_type[, batch_type := factor(batch_type, levels = type_order)]
 year_type[, batch_type_zh := factor(
@@ -728,6 +792,22 @@ year_type[, batch_type_zh := factor(
   levels = batch_type_levels
 )]
 year_plot_data <- year_type[retraction_year >= 2010L & retraction_year <= 2025L]
+year_plot_data <- data.table::dcast(
+  year_plot_data,
+  retraction_year ~ batch_type_zh,
+  value.var = "papers",
+  fill = 0L
+)
+year_plot_data <- data.table::melt(
+  year_plot_data,
+  id.vars = "retraction_year",
+  variable.name = "batch_type_zh",
+  value.name = "papers"
+)
+year_plot_data[, batch_type_zh := factor(
+  batch_type_zh,
+  levels = batch_type_levels
+)]
 year_totals <- year_plot_data[, .(total = sum(papers)), by = retraction_year]
 year_plot_data <- merge(
   year_plot_data,
@@ -735,47 +815,89 @@ year_plot_data <- merge(
   by = "retraction_year",
   all.x = TRUE
 )
+year_plot_data[, share := papers / total]
 year_data_path <- file.path(
   audit_table_dir,
   "批次类型时间构成_data.csv"
 )
 write_csv_utf8(as.data.frame(year_plot_data), year_data_path)
-year_plot <- ggplot(
+message("building year_plot <-"); year_plot <- ggplot(
   year_plot_data,
-  aes(x = factor(retraction_year), y = papers, fill = batch_type_zh)
+  aes(
+    x = retraction_year,
+    y = share,
+    fill = batch_type_zh
+  )
 ) +
-  geom_col(position = "fill", width = 0.72) +
+  geom_area(
+    aes(group = batch_type_zh),
+    position = "stack",
+    alpha = 0.92
+  ) +
+  geom_vline(
+    xintercept = 2023,
+    linetype = "dashed",
+    color = "#7F7A73",
+    linewidth = 0.4
+  ) +
   geom_text(
-    data = unique(year_plot_data[, .(retraction_year, total)]),
-    aes(
-      x = factor(retraction_year),
-      y = 1.035,
-      label = comma(total)
-    ),
+    data = unique(year_plot_data[
+      retraction_year %in% c(2014, 2018, 2023),
+      .(retraction_year, total)
+    ]),
+    aes(x = retraction_year, y = 1.055, label = comma(total)),
     inherit.aes = FALSE,
-    size = 2.7,
+    size = 2.5,
     family = "SimHei",
     color = ink_color
   ) +
-  scale_fill_manual(values = batch_type_colors) +
+  annotate(
+    "text",
+    x = 2023.2,
+    y = 0.93,
+    label = "2023",
+    hjust = 0,
+    size = 2.4,
+    family = "SimHei",
+    color = ink_color
+  ) +
+  scale_fill_manual(
+    values = batch_type_colors,
+    breaks = batch_type_levels,
+    limits = batch_type_levels
+  ) +
   scale_y_continuous(
     labels = percent_format(accuracy = 1),
-    expand = expansion(mult = c(0, 0.08))
+    limits = c(0, 1.12),
+    breaks = seq(0, 1, 0.25),
+    expand = c(0, 0)
+  ) +
+  scale_x_continuous(
+    breaks = seq(2012, 2024, 2),
+    expand = c(0, 0)
   ) +
   labs(
-    title = "批次类型的时间构成",
+    title = "批次类型的年度构成",
     subtitle = sprintf(
-      "各撤稿通知年份的论文构成；柱顶数字为该年论文数（%d–%d）",
+      "各撤稿通知年份的论文构成；图顶数字为该年论文数（%d–%d）",
       min(year_plot_data$retraction_year),
       max(year_plot_data$retraction_year)
     ),
     x = "撤稿通知年份",
     y = "论文占比",
+    fill = NULL,
     caption = source_caption
   ) +
   batch_theme() +
-  theme(axis.text.x = element_text(angle = 45, hjust = 1))
-year_paths <- save_batch_figure(year_plot, "批次类型学/02_批次类型时间构成", height_mm = 100)
+  theme(
+    legend.position = "top",
+    legend.justification = "left"
+  )
+year_paths <- save_batch_figure(
+  year_plot,
+  "批次类型学/02_批次类型时间构成",
+  height_mm = 100
+)
 
 family_plot_data <- family_composition[
   main_family == TRUE &
@@ -787,55 +909,117 @@ family_plot_data[, batch_type_zh := factor(
 )]
 family_plot_data[, family_zh := factor(
   family_zh,
-  levels = unname(family_labels[main_family_columns])
+  levels = rev(unname(family_labels[main_family_columns]))
 )]
+family_span <- family_plot_data[, .(
+  xmin = min(share),
+  xmax = max(share)
+), by = family_zh]
 family_data_path <- file.path(
   audit_table_dir,
   "批次类型原因族构成_data.csv"
 )
 write_csv_utf8(as.data.frame(family_plot_data), family_data_path)
-family_plot <- ggplot(
+message("building family_plot <-"); family_plot <- ggplot(
   family_plot_data,
-  aes(x = share, y = family_zh, fill = batch_type_zh)
+  aes(x = share, y = family_zh)
 ) +
-  geom_col(
-    position = position_dodge(width = 0.72),
-    width = 0.66
+  geom_segment(
+    data = family_span,
+    aes(x = xmin, xend = xmax, y = family_zh, yend = family_zh),
+    inherit.aes = FALSE,
+    color = "#C9C3B9",
+    linewidth = 0.7
   ) +
   geom_linerange(
-    aes(xmin = ci_low, xmax = ci_high),
-    position = position_dodge(width = 0.72),
-    linewidth = 0.55,
-    color = "#59656B"
-  ) +
-  geom_text(
     aes(
-      label = percent(share, accuracy = 0.1),
-      x = ci_high
+      xmin = ci_low,
+      xmax = ci_high,
+      color = batch_type_zh
     ),
-    position = position_dodge(width = 0.72),
-    hjust = -0.12,
-    size = 2.9,
-    family = "SimHei",
-    color = ink_color
+    position = position_dodge(width = 0.45),
+    linewidth = 0.6
   ) +
-  scale_fill_manual(values = batch_type_colors) +
+  geom_point(
+    aes(
+      fill = batch_type_zh,
+      color = batch_type_zh
+    ),
+    position = position_dodge(width = 0.45),
+    shape = 21,
+    size = 2.6,
+    stroke = 0.4
+  ) +
+  scale_fill_manual(
+    values = batch_type_colors,
+    breaks = batch_type_levels,
+    limits = batch_type_levels
+  ) +
+  scale_color_manual(
+    values = batch_type_colors,
+    breaks = batch_type_levels,
+    limits = batch_type_levels
+  ) +
   scale_x_continuous(
     labels = percent_format(accuracy = 1),
-    expand = expansion(mult = c(0, 0.18))
+    expand = expansion(mult = c(0, 0.16))
   ) +
   labs(
     title = "批次类型的原因族构成",
     subtitle = "原因族为多标签，同一论文可计入多个族；误差线为 95% Wilson 区间",
     x = "该类型论文中带此原因族的占比",
     y = NULL,
+    color = NULL,
+    fill = NULL,
     caption = source_caption
   ) +
-  batch_theme()
+  batch_theme() +
+  theme(
+    legend.position = "top",
+    legend.justification = "left"
+  )
 family_paths <- save_batch_figure(family_plot, "批次类型学/03_批次类型原因族构成", height_mm = 90)
 
+raincloud_polygon <- function(values, group_y, group_id, height = 0.38) {
+  values <- values[is.finite(values)]
+  density_object <- stats::density(values, adjust = 1.1, n = 256)
+  scaled <- density_object$y / max(density_object$y) * height
+  data.table::data.table(
+    group = group_id,
+    x = c(density_object$x, rev(density_object$x)),
+    y = c(group_y + scaled, rep(group_y, length(density_object$x)))
+  )
+}
+
+raincloud_boxes <- function(dt, value_column) {
+  data.table::rbindlist(lapply(
+    levels(dt$batch_type_zh),
+    function(group_name) {
+      values <- dt[batch_type_zh == group_name, get(value_column)]
+      quartiles <- stats::quantile(
+        values,
+        c(0.25, 0.5, 0.75),
+        na.rm = TRUE
+      )
+      iqr <- quartiles[[3L]] - quartiles[[1L]]
+      lo <- min(values[values >= quartiles[[1L]] - 1.5 * iqr])
+      hi <- max(values[values <= quartiles[[3L]] + 1.5 * iqr])
+      data.table::data.table(
+        batch_type_zh = group_name,
+        y = as.numeric(dt[batch_type_zh == group_name, batch_type_zh][[1L]]),
+        q1 = quartiles[[1L]],
+        med = quartiles[[2L]],
+        q3 = quartiles[[3L]],
+        lo = lo,
+        hi = hi,
+        n = length(values)
+      )
+    }
+  ))
+}
+
 lag_plot_data <- papers_batched[
-  !is.na(lag_years) & lag_years >= 0
+  !is.na(lag_years) & lag_years >= 0 & lag_years <= 16
 ]
 lag_plot_data[, batch_type_zh := factor(
   batch_type_labels[as.character(batch_type)],
@@ -845,6 +1029,26 @@ lag_annotation <- lag_plot_data[, .(
   n = .N,
   median_years = stats::median(lag_years)
 ), by = batch_type_zh]
+lag_annotation[, label := sprintf(
+  "中位 %.1f 年（n=%s）",
+  median_years,
+  comma(n)
+)]
+lag_plot_data[, y := as.numeric(batch_type_zh)]
+lag_polygons <- data.table::rbindlist(lapply(
+  levels(lag_plot_data$batch_type_zh),
+  function(group_name) {
+    raincloud_polygon(
+      lag_plot_data[batch_type_zh == group_name, lag_years],
+      as.numeric(lag_plot_data[
+        batch_type_zh == group_name,
+        batch_type_zh
+      ][[1L]]),
+      group_name
+    )
+  }
+), use.names = TRUE)
+lag_boxes <- raincloud_boxes(lag_plot_data, "lag_years")
 lag_data_path <- file.path(
   audit_table_dir,
   "批次类型撤稿时滞_data.csv"
@@ -857,96 +1061,217 @@ write_csv_utf8(
   )]),
   lag_data_path
 )
-lag_plot <- ggplot(
-  lag_plot_data,
-  aes(x = lag_years, y = batch_type_zh, fill = batch_type_zh)
-) +
-  geom_boxplot(
-    width = 0.5,
-    outlier.shape = NA,
-    linewidth = 0.5,
-    color = "#4F5B61"
+message("building lag_plot <-"); lag_plot <- ggplot() +
+  geom_polygon(
+    data = lag_polygons,
+    aes(x = x, y = y, group = group, fill = group),
+    alpha = 0.55,
+    color = NA
+  ) +
+  geom_segment(
+    data = lag_boxes,
+    aes(x = lo, xend = hi, y = y, yend = y),
+    color = "#6B6F6A",
+    linewidth = 0.35
+  ) +
+  geom_segment(
+    data = lag_boxes,
+    aes(x = q1, xend = q3, y = y, yend = y),
+    color = "#B9B3A9",
+    linewidth = 2.8
+  ) +
+  geom_segment(
+    data = lag_boxes,
+    aes(x = med, xend = med, y = y - 0.09, yend = y + 0.09),
+    color = ink_color,
+    linewidth = 0.55
+  ) +
+  geom_jitter(
+    data = lag_plot_data,
+    aes(x = lag_years, y = y - 0.18, color = batch_type_zh),
+    height = 0.05,
+    width = 0,
+    size = 0.28,
+    alpha = 0.08,
+    show.legend = FALSE
   ) +
   geom_text(
     data = lag_annotation,
     aes(
-      x = 15.5,
-      y = batch_type_zh,
-      label = sprintf("中位 %.1f 年（n=%s）", median_years, comma(n))
+      x = 15.7,
+      y = as.numeric(batch_type_zh),
+      label = label
     ),
     inherit.aes = FALSE,
     hjust = 1,
-    size = 3,
+    size = 2.2,
     family = "SimHei",
     color = ink_color
   ) +
-  scale_fill_manual(values = batch_type_colors) +
-  coord_cartesian(xlim = c(0, 16)) +
+  scale_fill_manual(
+    values = batch_type_colors,
+    breaks = batch_type_levels,
+    limits = batch_type_levels
+  ) +
+  scale_color_manual(
+    values = batch_type_colors,
+    breaks = batch_type_levels,
+    limits = batch_type_levels,
+    guide = "none"
+  ) +
   scale_x_continuous(
     breaks = seq(0, 15, 3),
-    expand = expansion(mult = c(0, 0))
+    expand = expansion(mult = c(0, 0.01))
+  ) +
+  scale_y_continuous(
+    limits = c(0.35, 3.65),
+    breaks = seq_len(length(levels(lag_plot_data$batch_type_zh))),
+    labels = levels(lag_plot_data$batch_type_zh),
+    expand = c(0, 0)
   ) +
   labs(
     title = "批次类型的撤稿时滞",
-    subtitle = "撤稿通知日减原论文发表日；箱线显示中位数与四分位，须线至 1.5 倍四分位距",
+    subtitle = "撤稿通知日减原论文发表日；密度、箱线与批次点同时展示",
     x = "撤稿时滞（年）",
     y = NULL,
+    fill = NULL,
     caption = paste(
       "仅含非负有效时滞；长尾截断于 16 年，完整分布见后备数据。",
       source_caption
     )
   ) +
   batch_theme() +
-  theme(legend.position = "none")
-lag_paths <- save_batch_figure(lag_plot, "批次类型学/04_批次类型撤稿时滞", height_mm = 85)
+  theme(
+    legend.position = "top",
+    legend.justification = "left",
+    panel.grid.major.y = element_blank()
+  )
+lag_paths <- save_batch_figure(
+  lag_plot,
+  "批次类型学/04_批次类型撤稿时滞",
+  height_mm = 90
+)
 
-team_plot_data <- data.table::copy(team_distribution)
-team_plot_data[, batch_type_zh := factor(
-  batch_type_labels[as.character(batch_type)],
-  levels = rev(batch_type_levels)
+team_plot_data <- papers_batched[
+  !is.na(team_size),
+  .(
+    batch_type_zh = factor(
+      batch_type_labels[as.character(batch_type)],
+      levels = rev(batch_type_levels)
+    ),
+    team_size
+  )
+]
+team_plot_data[, `:=`(
+  y = as.numeric(batch_type_zh),
+  log_team = log1p(team_size)
 )]
-team_plot_data[, team_category := factor(team_category, levels = team_levels)]
+ridge_polygon <- function(values, group_y, group_id, height = 0.82) {
+  density_object <- stats::density(
+    log1p(values),
+    adjust = 1.15,
+    n = 256
+  )
+  scaled <- density_object$y / max(density_object$y) * height
+  data.table::data.table(
+    group = group_id,
+    x = expm1(density_object$x),
+    y = group_y + scaled
+  )
+}
+team_polygons <- data.table::rbindlist(lapply(
+  levels(team_plot_data$batch_type_zh),
+  function(group_name) {
+    ridge_polygon(
+      team_plot_data[batch_type_zh == group_name, team_size],
+      as.numeric(team_plot_data[
+        batch_type_zh == group_name,
+        batch_type_zh
+      ][[1L]]),
+      group_name
+    )
+  }
+), use.names = TRUE)
+team_medians <- team_plot_data[, .(
+  med = stats::median(team_size),
+  n = .N
+), by = batch_type_zh]
+team_medians[, `:=`(
+  y = as.numeric(batch_type_zh),
+  label = sprintf("中位 %.0f 人（n=%s）", med, comma(n))
+)]
 team_data_path <- file.path(
   audit_table_dir,
-  "批次类型团队规模_data.csv"
+  "批次类型团队规模_分布_data.csv"
 )
-write_csv_utf8(as.data.frame(team_plot_data), team_data_path)
-team_plot <- ggplot(
-  team_plot_data,
-  aes(x = share, y = batch_type_zh, fill = team_category)
-) +
-  geom_col(
-    position = "fill",
-    width = 0.55
+write_csv_utf8(
+  as.data.frame(team_plot_data[, .(
+    batch_type_zh,
+    team_size
+  )]),
+  team_data_path
+)
+message("building team_plot <-"); team_plot <- ggplot() +
+  geom_polygon(
+    data = team_polygons,
+    aes(x = x, y = y, group = group, fill = group),
+    alpha = 0.82,
+    color = NA
+  ) +
+  geom_segment(
+    data = team_medians,
+    aes(x = med, xend = med, y = y, yend = y + 0.42),
+    color = ink_color,
+    linewidth = 0.6
   ) +
   geom_text(
-    data = team_plot_data[share >= 0.05],
-    aes(label = percent(share, accuracy = 1)),
-    position = position_stack(vjust = 0.5),
-    size = 2.9,
+    data = team_medians,
+    aes(
+      x = med,
+      y = y + 0.47,
+      label = label
+    ),
+    hjust = 0,
+    size = 2.2,
     family = "SimHei",
-    color = "#FFFFFF"
+    color = ink_color
   ) +
-  scale_fill_manual(values = team_colors) +
+  scale_fill_manual(values = batch_type_colors) +
   scale_x_continuous(
-    labels = function(x) percent(x, accuracy = 1),
-    expand = expansion(mult = c(0, 0))
+    trans = scales::log1p_trans(),
+    breaks = c(1, 2, 5, 10, 20, 50),
+    labels = scales::comma,
+    expand = expansion(mult = c(0.01, 0.08))
+  ) +
+  scale_y_continuous(
+    limits = c(0.75, 4.25),
+    breaks = seq_len(length(levels(team_plot_data$batch_type_zh))),
+    labels = levels(team_plot_data$batch_type_zh),
+    expand = c(0, 0)
   ) +
   labs(
-    title = "批次类型的团队规模构成",
-    subtitle = "各类型内论文作者人数的占比；仅标注 ≥5% 的区段",
-    x = "论文占比",
+    title = "团队规模：大规模批次更小",
+    subtitle = "逐篇团队人数；横轴为 log10(x+1)，密度按批次类型分层",
+    x = "团队人数（人）",
     y = NULL,
+    fill = NULL,
     caption = source_caption
   ) +
   batch_theme() +
-  guides(fill = guide_legend(nrow = 1))
-team_paths <- save_batch_figure(team_plot, "批次类型学/05_批次类型团队规模", height_mm = 80)
+  theme(
+    legend.position = "none",
+    panel.grid.major.y = element_blank()
+  )
+team_paths <- save_batch_figure(
+  team_plot,
+  "批次类型学/05_批次类型团队规模",
+  height_mm = 90
+)
 
 figure_records <- list(
   list(
     figure_id = "01_批次规模分布",
-    palette = "Morandi 低饱和（蓝/橙/绿）",
+    palette = "D 柔彩（丁香紫/青瓷/雾蓝）",
     question = "同社同日撤稿通知的批次有多大、如何分布？",
     denominator = sprintf(
       "%s 个批次、%s 篇论文",
@@ -964,7 +1289,7 @@ figure_records <- list(
     script = "R/29_batch_typology.R",
     table_fallback = project_relative_path(size_data_path),
     data_sha256 = sha256_canonical_file(size_data_path),
-    alt_text = "批次规模分布柱状图：单篇、小规模与大规模批次的批次数按论文数分箱。",
+    alt_text = "蝶状条形图：各规模分箱的批次数占比与论文数占比，展示单篇多批次、大规模多论文的反向集中。",
     outputs = lapply(size_paths, function(path) {
       list(
         path = project_relative_path(path),
@@ -974,7 +1299,7 @@ figure_records <- list(
   ),
   list(
     figure_id = "02_批次类型时间构成",
-    palette = "Morandi 低饱和（蓝/橙/绿）",
+    palette = "D 柔彩（丁香紫/青瓷/雾蓝）",
     question = "大规模批次在撤稿通知时间上如何变化？",
     denominator = "2010–2025 年撤稿通知的论文",
     source_tables = c(
@@ -984,7 +1309,7 @@ figure_records <- list(
     script = "R/29_batch_typology.R",
     table_fallback = project_relative_path(year_data_path),
     data_sha256 = sha256_canonical_file(year_data_path),
-    alt_text = "按年堆叠占比图：大规模批次、小规模批次与单篇通知的年度构成。",
+    alt_text = "年度堆叠面积图：大规模批次、小规模批次与单篇通知的论文占比，2023 年用虚线标出。",
     outputs = lapply(year_paths, function(path) {
       list(
         path = project_relative_path(path),
@@ -994,7 +1319,7 @@ figure_records <- list(
   ),
   list(
     figure_id = "03_批次类型原因族构成",
-    palette = "Morandi 低饱和（蓝/橙/绿）",
+    palette = "D 柔彩（丁香紫/青瓷/雾蓝）",
     question = "不同批次类型的原因族构成是否不同？",
     denominator = "三类批次类型的论文数",
     source_tables = c(
@@ -1004,7 +1329,7 @@ figure_records <- list(
     script = "R/29_batch_typology.R",
     table_fallback = project_relative_path(family_data_path),
     data_sha256 = sha256_canonical_file(family_data_path),
-    alt_text = "分组条形图：三类批次中出版流程、图像完整性与剽窃/署名的占比及区间。",
+    alt_text = "三类型点区间图：三类批次中出版流程、图像完整性与剽窃/署名的占比及 Wilson 区间。",
     outputs = lapply(family_paths, function(path) {
       list(
         path = project_relative_path(path),
@@ -1014,7 +1339,7 @@ figure_records <- list(
   ),
   list(
     figure_id = "04_批次类型撤稿时滞",
-    palette = "Morandi 低饱和（蓝/橙/绿）",
+    palette = "D 柔彩（丁香紫/青瓷/雾蓝）",
     question = "大规模批次是否对应更长或更短的撤稿时滞？",
     denominator = "非负有效时滞的论文",
     source_tables = c(
@@ -1024,7 +1349,7 @@ figure_records <- list(
     script = "R/29_batch_typology.R",
     table_fallback = project_relative_path(lag_data_path),
     data_sha256 = sha256_canonical_file(lag_data_path),
-    alt_text = "箱线图：三类批次的撤稿时滞分布与中位数。",
+    alt_text = "云雨图：三类批次的撤稿时滞密度、箱线与批次点，标出中位数。",
     outputs = lapply(lag_paths, function(path) {
       list(
         path = project_relative_path(path),
@@ -1034,7 +1359,7 @@ figure_records <- list(
   ),
   list(
     figure_id = "05_批次类型团队规模",
-    palette = "Morandi 低饱和（粉/蓝/绿/橙）",
+    palette = "D 柔彩（丁香紫/青瓷/雾蓝/藕粉）",
     question = "不同批次类型的论文团队规模构成如何？",
     denominator = "作者人数非缺失的论文",
     source_tables = c(
@@ -1047,7 +1372,7 @@ figure_records <- list(
     script = "R/29_batch_typology.R",
     table_fallback = project_relative_path(team_data_path),
     data_sha256 = sha256_canonical_file(team_data_path),
-    alt_text = "百分比堆叠条形图：三类批次论文的团队规模区间构成。",
+    alt_text = "山脊图：三类批次论文的团队人数密度分层，横轴为 log1p 刻度。",
     outputs = lapply(team_paths, function(path) {
       list(
         path = project_relative_path(path),

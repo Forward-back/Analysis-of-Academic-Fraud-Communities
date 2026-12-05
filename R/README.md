@@ -51,6 +51,15 @@
 32_reason_label_combinations.R 原因标签共现与批次剖面
 33_author_position.R   作者位序与机构位势（含覆盖门禁）
 34_placebo_outcomes.R  安慰剂结局：OA 与引用量
+35_batch_within_publisher_support.R 出版社内批次支持矩阵
+36_batch_within_publisher_models.R 出版社内批次模型
+37_batch_within_publisher_figures.R 出版社内批次图组 A–D
+38_batch_within_publisher_deep_models.R 批次稳健性、剂量反应与期刊分解
+39_batch_within_publisher_deep_figures.R 深挖图组 E–G
+40_missing_figures.R   2023 事件、网络特异性和零对照补充图
+41_refactor_reason_author_placebo.R 原因标签、作者位序、安慰剂重构图
+42_refactor_funding_figures.R 资助审计重构图
+43_refactor_baseline_figures.R 基线 EDA 重构图
 90_baseline_eda.R      基础 EDA
 ```
 
@@ -62,9 +71,8 @@
 `13_event_2023.R` 已完成本地构成，外部治理证据见
 `15a_event_2023_external_evidence.R`。
 
-`17a_visualization_style_tests.R` 和 `17b_palette_review_tests.R` 是历史证据生成器，
-输出已被 `data/outputs/audits/figures/*_metadata.json` 冻结并由可视化测试校验；
-没有启动器，只在需要重建色板审查证据时手动运行。
+`17a_visualization_style_tests.R` 和 `17b_palette_review_tests.R` 是历史证据生成器；
+对应图片与元数据已于 2026-12-05 清理，逐色指标保留在审计表中。
 
 `18_paper_optimization.R`、`19_network_optimization.R` 和
 `20_funding_scope_audit.R` 是 2026-11-22 新增的后处理敏感性入口，

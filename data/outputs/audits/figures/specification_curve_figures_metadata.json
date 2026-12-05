@@ -1,10 +1,10 @@
 {
   "contract_version": "1.0",
-  "generated_on": "2026-12-04",
+  "generated_on": "2026-12-05",
   "figures": [
     {
       "figure_id": "01_主效应跨规格分布",
-      "palette": "Morandi 低饱和（蓝/橙/绿）",
+      "palette": "D 柔彩（丁香紫/青瓷/雾蓝）",
       "question": "主效应在冻结模型与敏感性规格之间如何变化？",
       "denominator": "219 个规格点",
       "source_tables": ["data/outputs/final/tables/primary_effects_frozen.csv", "data/outputs/audits/tables/match_layer_sensitivity_effects.csv", "data/outputs/audits/tables/p1c_sensitivity_effects.csv", "data/outputs/audits/tables/hindawi_2023_exclusion_effects.csv", "data/outputs/audits/tables/institution_tier_recovery_effects.csv", "data/outputs/audits/tables/institution_country_recovery_effects.csv", "data/outputs/audits/tables/p1c_fixed_tier_effects.csv"],
@@ -12,21 +12,21 @@
       "script": "R/30_specification_curve.R",
       "table_fallback": "data/outputs/audits/tables/规范曲线_主效应分布_data.csv",
       "data_sha256": "4e3d5da330636853c52a8b8e501c2b7ec4f76737214db64d35b64afea238acd8",
-      "alt_text": "四面板图：跨层级、跨省、国际合作与正距离结局在多种规格下的比值比与区间。",
+      "alt_text": "四面板密度图：四个结局下三族规格点估计的密度分布与族内中位数。",
       "outputs": {
         "svg": {
           "path": "data/outputs/audits/figures/规范曲线/01_主效应跨规格分布.svg",
-          "sha256": "ac5238965134275ff63cac004e24fd1023a51c0937b56c777118012ae0783132"
+          "sha256": "8b3695aa877d1de03c34866e206f90758e352de17448292f261d32643126906b"
         },
         "desktop_png": {
           "path": "data/outputs/audits/figures/规范曲线/01_主效应跨规格分布.png",
-          "sha256": "442fd63c04b52052d5c44cf48a334e27a9c72020f027b697031cd45ae22b10f9"
+          "sha256": "8d35182a00b28c7e0902c7e4dc1f8a7a39d3f9d585200613bc0bbc9cd466d638"
         }
       }
     },
     {
       "figure_id": "02_跨层级合作规范曲线",
-      "palette": "Morandi 低饱和（蓝/橙/绿）",
+      "palette": "D 柔彩（丁香紫/青瓷/雾蓝）",
       "question": "跨层级合作的主效应排序后落在什么范围？",
       "denominator": "62 种冻结规格",
       "source_tables": "data/outputs/audits/tables/specification_curve_specs.csv",
@@ -34,15 +34,15 @@
       "script": "R/30_specification_curve.R",
       "table_fallback": "data/outputs/audits/tables/规范曲线_跨层级排序_data.csv",
       "data_sha256": "c3f6f59a14e2539b339920328567a08a20fa60bb8b13ce5cae64b2e80db529c0",
-      "alt_text": "排序散点图：跨层级合作 21 种规格的比值比及区间，标注区间方向计数。",
+      "alt_text": "排序点区间图：跨层级合作 62 种规格的比值比及区间，标注 CI 方向计数。",
       "outputs": {
         "svg": {
           "path": "data/outputs/audits/figures/规范曲线/02_跨层级合作规范曲线.svg",
-          "sha256": "9b4bc45e3633e38a94d783258ec97e2f091c2d223daa13d9df7089bdca645149"
+          "sha256": "f94b5f66bdc7d57692729994af27cc4b131030615734fe62aa589a9671319cba"
         },
         "desktop_png": {
           "path": "data/outputs/audits/figures/规范曲线/02_跨层级合作规范曲线.png",
-          "sha256": "f00dc8efc4f47f26ddb8f02a94c3050159edce64c16d2f60f5d8f0f9c645b6b9"
+          "sha256": "deebd06eb3c85242109909d707ca22d4100bf73e3dca1d4719fbd3825bf7b081"
         }
       }
     }

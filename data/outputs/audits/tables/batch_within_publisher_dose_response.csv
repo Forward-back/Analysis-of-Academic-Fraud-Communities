@@ -1,0 +1,16 @@
+"scenario","size_category","family","estimate_pp","ci_low_pp","ci_high_pp","p_value","n_papers","n_batches","n_publishers","n_strata","mega_papers","singleton_papers","model","term","label","n_journals","events_mega","events_singleton"
+"dose_category","2-4","family_publication_process",24.3188037013386,18.2227499091962,30.4148574934811,6.98852648542428e-15,3539,957,6,10,1745,1794,"lpm_size_category","size_2_4","2-4",371,1516,928
+"dose_category","5-9","family_publication_process",41.2132908530937,34.2822987892864,48.1442829169009,7.95229414441872e-31,3539,957,6,10,1745,1794,"lpm_size_category","size_5_9","5-9",371,1516,928
+"dose_category","10-19","family_publication_process",48.3163551022694,41.1111632334158,55.5215469711231,1.48313081057249e-38,3539,957,6,10,1745,1794,"lpm_size_category","size_10_19","10-19",371,1516,928
+"dose_category","20+","family_publication_process",62.8448036560849,54.5992444992526,71.0903628129172,5.68590692093881e-49,3539,957,6,10,1745,1794,"lpm_size_category","size_20plus","20+",371,1516,928
+"dose_trend","trend","family_publication_process",11.2226342044426,10.2041049834437,12.2411634254415,3.00266075708975e-97,3539,957,6,10,1745,1794,"lpm_log2_batch_size","log2_batch","每翻倍",371,1516,928
+"dose_category","2-4","family_image_integrity",-11.6474607082655,-17.1591897331606,-6.13573168337046,3.52638097828134e-05,3539,957,6,10,1745,1794,"lpm_size_category","size_2_4","2-4",371,148,332
+"dose_category","5-9","family_image_integrity",-16.3860789342139,-22.5800512817026,-10.1921065867253,2.28096104613599e-07,3539,957,6,10,1745,1794,"lpm_size_category","size_5_9","5-9",371,148,332
+"dose_category","10-19","family_image_integrity",-21.5483498090347,-26.2844965672485,-16.8122030508209,7.51024398381042e-19,3539,957,6,10,1745,1794,"lpm_size_category","size_10_19","10-19",371,148,332
+"dose_category","20+","family_image_integrity",-22.6717680448818,-29.1202010451003,-16.2233350446632,6.53700125025861e-12,3539,957,6,10,1745,1794,"lpm_size_category","size_20plus","20+",371,148,332
+"dose_trend","trend","family_image_integrity",-4.07478749982788,-5.15821389909872,-2.99136110055705,2.09181878835276e-13,3539,957,6,10,1745,1794,"lpm_log2_batch_size","log2_batch","每翻倍",371,148,332
+"dose_category","2-4","family_plagiarism_authorship",-13.4967926126047,-18.7609322147021,-8.23265301050726,5.27980513896845e-07,3539,957,6,10,1745,1794,"lpm_size_category","size_2_4","2-4",371,154,291
+"dose_category","5-9","family_plagiarism_authorship",-22.3113294664608,-27.6878308309183,-16.9348281020033,5.7226119452662e-16,3539,957,6,10,1745,1794,"lpm_size_category","size_5_9","5-9",371,154,291
+"dose_category","10-19","family_plagiarism_authorship",-23.8614920359385,-29.3311368155204,-18.3918472563567,1.80103285738389e-17,3539,957,6,10,1745,1794,"lpm_size_category","size_10_19","10-19",371,154,291
+"dose_category","20+","family_plagiarism_authorship",-18.0656118666734,-30.8075535240932,-5.32367020925359,0.0054840675065706,3539,957,6,10,1745,1794,"lpm_size_category","size_20plus","20+",371,154,291
+"dose_trend","trend","family_plagiarism_authorship",-2.49882051140284,-5.66386784005812,0.666226817252448,0.121856208217152,3539,957,6,10,1745,1794,"lpm_log2_batch_size","log2_batch","每翻倍",371,154,291

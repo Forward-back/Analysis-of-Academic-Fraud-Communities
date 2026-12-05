@@ -1,48 +1,48 @@
 {
   "contract_version": "1.0",
-  "generated_on": "2026-12-04",
+  "generated_on": "2026-12-05",
   "figures": [
     {
       "figure_id": "01_原因标签共现结构",
-      "palette": "Morandi 低饱和（蓝）顺序色阶",
-      "question": "原因标签之间是否存在稳定的共现簇？",
-      "denominator": "20 个高频标签，24974 篇论文",
-      "source_tables": ["data/outputs/audits/tables/reason_label_clusters.csv", "data/outputs/audits/tables/reason_label_cooccurrence.csv"],
-      "missing_rule": "少于 100 篇的标签不进入聚类。",
-      "script": "R/32_reason_label_combinations.R",
-      "table_fallback": "data/outputs/audits/tables/原因标签共现结构_data.csv",
+      "palette": "D 柔彩（丁香紫/雾蓝/青瓷）",
+      "question": "高频原因标签如何共现、形成哪些证据簇？",
+      "denominator": "24,974 篇中国大陆主分析论文；高频标签共现。",
+      "source_tables": ["data/outputs/audits/tables/reason_label_cooccurrence_with_cluster.csv", "data/outputs/audits/tables/reason_label_clusters.csv"],
+      "missing_rule": "原因标签多标签；仅展示 Jaccard ≥ 0.18 的边。",
+      "script": "R/41_refactor_reason_author_placebo.R",
+      "table_fallback": "data/outputs/audits/tables/reason_label_cooccurrence_with_cluster.csv",
       "data_sha256": "d7f018a72dc11b17cb452cc30534454cc4e16255a33eac12963abe8f7b65faba",
-      "alt_text": "按聚类排序的标签共现热图。",
+      "alt_text": "原因标签共现网络：节点为标签，连线为 Jaccard 共现，颜色为证据簇。",
       "outputs": {
         "svg": {
           "path": "data/outputs/audits/figures/原因标签/01_原因标签共现结构.svg",
-          "sha256": "1f8394a415e4ba8587c80f603b0cb9d49ccbe40f84b52ca803195e7e50cd013b"
+          "sha256": "c9950302cf5c3ca7c45491ee52946d6b92cdc980f784a048ca64d03abdbd2744"
         },
         "desktop_png": {
           "path": "data/outputs/audits/figures/原因标签/01_原因标签共现结构.png",
-          "sha256": "0c5e827e1d014169ca82f4e470257773816fc456be164e30cfa5032243d12b4e"
+          "sha256": "de7628aab02cb4233c15965660dd9f21b44fc55626bb81cc8fe4189755144f54"
         }
       }
     },
     {
       "figure_id": "02_原因标签批次剖面",
-      "palette": "Morandi 低饱和（蓝）顺序色阶",
-      "question": "高频原因标签在批次类型之间如何分布？",
-      "denominator": "三类批次的论文数",
+      "palette": "D 柔彩（丁香紫/雾蓝/青瓷）",
+      "question": "哪些高频原因标签在不同批次类型中占比不同？",
+      "denominator": "三类批次的论文数。",
       "source_tables": "data/outputs/audits/tables/reason_label_by_batch_type.csv",
-      "missing_rule": "原因标签为多标签，占比不可加总。",
-      "script": "R/32_reason_label_combinations.R",
-      "table_fallback": "data/outputs/audits/tables/原因标签组合_批次类型_data.csv",
+      "missing_rule": "气泡为占比；仅展示平均占比最高的 12 个标签。",
+      "script": "R/41_refactor_reason_author_placebo.R",
+      "table_fallback": "data/outputs/audits/tables/reason_label_by_batch_type.csv",
       "data_sha256": "d2d6fc90e6da075ef9379c760466d50c745accd860371b8cc2e3b42e523ebc64",
-      "alt_text": "批次类型乘以标签的占比热图。",
+      "alt_text": "气泡矩阵：三列批次类型、十二行原因标签，气泡大小表示占比。",
       "outputs": {
         "svg": {
           "path": "data/outputs/audits/figures/原因标签/02_原因标签批次剖面.svg",
-          "sha256": "5db4082b820e7ef348de6037c6e4e164c7d483b3f2fd9a7becf5d7a973f5fdef"
+          "sha256": "a32d3a20f1f2f2b35e7a48cd942fd767737ab3f54f4bb90cebdc324878518151"
         },
         "desktop_png": {
           "path": "data/outputs/audits/figures/原因标签/02_原因标签批次剖面.png",
-          "sha256": "c6ec5d885bcd48c99c52fb341ac2104ed78932dfbee4443ac78e6cbc74947939"
+          "sha256": "f29f65ad2f40079ba8950b8e88f9573b9e9a91daf3df9b32a3e506765bbb050a"
         }
       }
     }

@@ -1,0 +1,94 @@
+{
+  "contract_version": "1.0",
+  "generated_on": "2026-12-05",
+  "figures": [
+    {
+      "figure_id": "01_支持门槛",
+      "palette": "D 柔彩（丁香紫/柠檬黄/藕粉/雾蓝/青瓷）",
+      "question": "主对比的出版社×年层如何筛选，是否存在挑层？",
+      "denominator": "755 个出版社×撤稿通知年层；主样本 10 层、6 个出版社、2,280 篇论文、611 个批次。",
+      "source_tables": ["data/outputs/audits/tables/batch_within_publisher_year_support.csv", "data/outputs/audits/tables/batch_within_publisher_support_summary.csv", "data/outputs/audits/tables/batch_within_publisher_support_status.csv"],
+      "missing_rule": "出版社未知排除；未同时满足论文与批次门槛的层不进入主样本。",
+      "script": "R/37_batch_within_publisher_figures.R",
+      "table_fallback": "data/outputs/audits/tables/批次内出版社对比支持图_data.csv",
+      "data_sha256": "b201c34d81dfe3a8e58f414d755086ae0effaca5fc6a4388eb687917dafff877",
+      "alt_text": "三面板图：左侧散点展示 755 个出版社×年层的两类论文数、log1p 坐标、 20 篇门槛线与五类支持状态；右上全量瀑布展示 755 到 59 的排除（缺一类 696，占 92.2%），右下放大展示 59 到 25 到 10 的尾部筛选，敏感性 16 层单列，主样本为 10 层。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/01_支持门槛.svg",
+          "sha256": "8943cdc77bd769fed370804423ff3864318f7fb4b36d4af74a50dfd6bf81a8a6"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/01_支持门槛.png",
+          "sha256": "2636e4d7900dbab2471fd7896a69ae0e35c2ef808955d54a6655988dee95df3b"
+        }
+      }
+    },
+    {
+      "figure_id": "02_主效应森林图",
+      "palette": "D 柔彩（丁香紫/雾蓝/藕粉）",
+      "question": "出版社内、通知年内，大规模批次与单篇通知在三个结果类别上的 风险差如何，是否只在单一出版社出现？",
+      "denominator": "2,280 篇论文、611 个批次、6 个出版社、10 个出版社×通知年层。",
+      "source_tables": ["data/outputs/audits/tables/batch_within_publisher_models.csv", "data/outputs/audits/tables/batch_within_publisher_by_publisher.csv"],
+      "missing_rule": "仅纳入主支持层；出版社未知排除； 未调整团队人数、期刊和原论文发表年。",
+      "script": "R/37_batch_within_publisher_figures.R",
+      "table_fallback": "data/outputs/audits/tables/批次内出版社对比主效应森林图_data.csv",
+      "data_sha256": "f3d0adeeaff208c1b5ab476b9090c635e15d82b750c20c24c7765be847a7841c",
+      "alt_text": "三分面森林图：出版流程、图像完整性、剽窃/署名三个结果类别； 每面板顶部为合并风险差，下面六行为六家出版社的估计； 行标签后为论文数和批次数；横轴为百分点，零线与合并参考线标出方向， 线段为按批次聚类的 95% 区间。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/02_主效应森林图.svg",
+          "sha256": "ec58837d5cea291b3a48095f223cad28d1265dfb2cc4dcae49e51f01bedd4766"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/02_主效应森林图.png",
+          "sha256": "c0fb5921a827cad9738b72c0a4482387f6d6bc772f821e0a9e4b684f0a9f3d00"
+        }
+      }
+    },
+    {
+      "figure_id": "03_稳健性设定",
+      "palette": "D 柔彩（丁香紫/雾蓝/藕粉）",
+      "question": "三个结果类别的风险差在预设设定之间是否保持方向与量级？",
+      "denominator": "主设定 2,280 篇论文、611 个批次；设定样本量见图顶行。",
+      "source_tables": ["data/outputs/audits/tables/batch_within_publisher_models.csv", "data/outputs/audits/tables/batch_within_publisher_batch_level_models.csv"],
+      "missing_rule": "各设定按原模型口径；批次等权以批次为单位； 未纳入 logit（OR 尺度不同）和未冻结的替代批次定义。",
+      "script": "R/37_batch_within_publisher_figures.R",
+      "table_fallback": "data/outputs/audits/tables/批次内出版社对比稳健性设定_data.csv",
+      "data_sha256": "3c29736bb4442a1b880e6753f64c3a67263848ecc258175b6743facb1d9dac76",
+      "alt_text": "单面板规范轨迹图：横轴八项预设设定，纵轴风险差百分点； 三个结果类别以不同颜色和形状错位绘制，点带按批次聚类的 95% 区间； 主设定浅灰带高亮，顶行为样本量。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/03_稳健性设定.svg",
+          "sha256": "6690faf012746055e533b1bbc8391e3bf2befc0d19c000006517952148b1ce16"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/03_稳健性设定.png",
+          "sha256": "71bcb809a964a5c4e71fdea7be1b2a33d351a7be4b695722b53184a34c414255"
+        }
+      }
+    },
+    {
+      "figure_id": "04_批次构成",
+      "palette": "D 柔彩（丁香紫/青瓷）",
+      "question": "大规模批次与单篇通知在原因族构成、团队规模和 撤稿时滞上有何描述性差异？",
+      "denominator": "大规模 76 批 / 1,745 篇；单篇 535 批 / 535 篇。",
+      "source_tables": "data/outputs/audits/tables/batch_within_publisher_batch_level.csv",
+      "missing_rule": "仅主支持样本；原因族为多标签，占比分母为各类型论文数； 团队规模和时滞为逐批中位数。",
+      "script": "R/37_batch_within_publisher_figures.R",
+      "table_fallback": "data/outputs/audits/tables/批次内出版社对比批次构成_data.csv",
+      "data_sha256": "1ba52f4b04e32bcbfb5268fa081a87c3157b118b1caa91537e8f82e1ee7fd57a",
+      "alt_text": "三分面批次画像：左侧哑铃图展示大规模与单篇的原因族论文占比； 中面板和右面板用云雨图展示团队规模与撤稿时滞的批次分布， 横向为 log1p 刻度，箱线和点分别标出分位数与批次值。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/04_批次构成.svg",
+          "sha256": "8165da5c6ebbf1c597b5e5443bdf679ef907c73cb0caa8503f51b220e6e72ffb"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/04_批次构成.png",
+          "sha256": "b44e1f859f074fd2dca7489e0619e43166a3b09c7be9de26401e6ef105e3e2b7"
+        }
+      }
+    }
+  ]
+}

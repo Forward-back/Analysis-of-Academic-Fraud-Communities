@@ -1,0 +1,210 @@
+"publisher","years","eligible_primary_years","eligible_sensitivity_years","papers","papers_mega","papers_small","papers_singleton","batches_mega","batches_small","batches_singleton","mega_share","singleton_share"
+"Springer",14,3,3,1805,684,656,465,34,204,465,0.378947368421053,0.257617728531856
+"Wiley",14,2,3,1564,650,548,366,19,155,366,0.415601023017903,0.234015345268542
+"Elsevier",14,2,2,2202,617,870,715,16,299,715,0.280199818346957,0.324704813805631
+"Springer - Nature Publishing Group",14,1,1,1089,325,449,315,17,145,315,0.298438934802571,0.289256198347107
+"PLoS",14,1,2,569,128,208,233,10,66,233,0.224956063268893,0.409490333919156
+"Elsevier - Cell Press",9,1,1,342,92,176,74,7,53,74,0.269005847953216,0.216374269005848
+"Hindawi",13,0,2,9299,8933,250,116,43,62,116,0.960640929132165,0.0124744596193139
+"IOS Press (bought by Sage November 2023)",8,0,0,1090,1049,20,21,8,8,21,0.962385321100917,0.0192660550458716
+"IOP Publishing",10,0,1,534,444,27,63,3,12,63,0.831460674157303,0.117977528089888
+"SAGE Publications",14,0,0,580,368,121,91,7,30,91,0.63448275862069,0.156896551724138
+"Association for Computing Machinery (ACM)",5,0,0,339,328,0,11,2,0,11,0.967551622418879,0.0324483775811209
+"IEEE: Institute of Electrical and Electronics Engineers",10,0,0,409,312,34,63,4,9,63,0.762836185819071,0.154034229828851
+"Taylor and Francis",14,0,0,535,182,211,142,8,42,142,0.34018691588785,0.265420560747664
+"Frontiers",12,0,0,447,136,131,180,4,54,180,0.304250559284116,0.402684563758389
+"Verduci Editore",7,0,0,228,111,82,35,6,16,35,0.486842105263158,0.153508771929825
+"Bentham Open",5,0,0,89,63,13,13,2,3,13,0.707865168539326,0.146067415730337
+"Royal Society of Chemistry (RSC)",14,0,1,236,55,79,102,5,22,102,0.233050847457627,0.432203389830508
+"Trans Tech Publications Ltd",2,0,0,55,54,0,1,1,0,1,0.981818181818182,0.0181818181818182
+"Cellular Physiol Biochem Press",6,0,0,115,46,65,4,3,16,4,0.4,0.0347826086956522
+"BioMed Central (BMC)",7,0,0,63,35,6,22,1,2,22,0.555555555555556,0.349206349206349
+"International Union of Crystallography",3,0,0,37,28,6,3,1,2,3,0.756756756756757,0.0810810810810811
+"Serbian Genetic Society (Dru<U+0161>tvo geneti<U+010D>ara Srbije)",1,0,0,26,26,0,0,1,0,0,1,0
+"Impact Journals",11,0,0,133,24,19,90,1,9,90,0.180451127819549,0.676691729323308
+"Portland Press",7,0,0,200,23,90,87,1,34,87,0.115,0.435
+"International Scientific Information, Inc",8,0,0,65,17,13,35,1,4,35,0.261538461538462,0.538461538461538
+"International Association of Online Engineering",1,0,0,12,12,0,0,1,0,0,1,0
+"Springer - Biomed Central (BMC)",12,0,0,377,0,100,277,0,45,277,0,0.73474801061008
+"Spandidos",13,0,0,847,0,604,243,0,203,243,0,0.28689492325856
+"Taylor and Francis - Dove Press",12,0,0,441,0,281,160,0,99,160,0,0.36281179138322
+"MDPI",12,0,0,135,0,16,119,0,7,119,0,0.881481481481482
+"American Chemical Society (ACS)",14,0,0,96,0,18,78,0,8,78,0,0.8125
+"Oxford University Press",14,0,0,76,0,18,58,0,5,58,0,0.763157894736842
+"Mary Ann Liebert",10,0,0,67,0,18,49,0,6,49,0,0.73134328358209
+"Wolters Kluwer - Lippincott Williams & Wilkins",11,0,0,52,0,8,44,0,4,44,0,0.846153846153846
+"AME Publishing Company",10,0,0,36,0,2,34,0,1,34,0,0.944444444444444
+"Karger",9,0,0,40,0,8,32,0,3,32,0,0.8
+"Wolters Kluwer",11,0,0,40,0,11,29,0,3,29,0,0.725
+"World Scientific Publishing Company",12,0,0,37,0,9,28,0,4,28,0,0.756756756756757
+"De Gruyter",10,0,0,26,0,5,21,0,1,21,0,0.807692307692308
+"AIP Publishing",11,0,0,22,0,3,19,0,1,19,0,0.863636363636364
+"American Society for Biochemistry and Molecular Biology (ASBMB)",7,0,0,25,0,9,16,0,4,16,0,0.64
+"Ivyspring International Publisher",10,0,0,18,0,2,16,0,1,16,0,0.888888888888889
+"Nature Publishing Group",7,0,0,17,0,2,15,0,1,15,0,0.882352941176471
+"American Society for Microbiology",7,0,0,13,0,0,13,0,0,13,0,1
+"Optica (formerly Optical Society of America -OSA-)",7,0,0,11,0,0,11,0,0,11,0,1
+"Cambridge University Press",9,0,0,11,0,0,11,0,0,11,0,1
+"Canadian Science Publishing",5,0,0,13,0,3,10,0,1,10,0,0.769230769230769
+"American Physiological Society",6,0,0,9,0,0,9,0,0,9,0,1
+"EDP Sciences",5,0,0,17,0,8,9,0,2,9,0,0.529411764705882
+"Future Medicine - Future Science Group",4,0,0,8,0,0,8,0,0,8,0,1
+"Wolters Kluwer - Medknow",7,0,0,10,0,2,8,0,1,8,0,0.8
+"Associa<U+00E7><U+00E3>o Brasileira de Divulga<U+00E7><U+00E3>o Científica (ABDC)",7,0,0,18,0,10,8,0,4,8,0,0.444444444444444
+"Modestum",2,0,0,11,0,4,7,0,2,7,0,0.636363636363636
+"American Association for Cancer Research",5,0,0,17,0,10,7,0,4,7,0,0.411764705882353
+"American Heart Association",5,0,0,9,0,2,7,0,1,7,0,0.777777777777778
+"Royal Society Publishing",4,0,0,15,0,8,7,0,2,7,0,0.466666666666667
+"Scientific.net",5,0,0,11,0,4,7,0,2,7,0,0.636363636363636
+"American Society of Civil Engineers",6,0,0,9,0,2,7,0,1,7,0,0.777777777777778
+"Cold Spring Harbor Laboratory Press",2,0,0,6,0,0,6,0,0,6,0,1
+"AIMS Press",3,0,0,6,0,0,6,0,0,6,0,1
+"Pharmacotherapy Group",4,0,0,6,0,0,6,0,0,6,0,1
+"American Society of Plant Biologists",4,0,0,6,0,0,6,0,0,6,0,1
+"IMR Press",2,0,0,5,0,0,5,0,0,5,0,1
+"Sciendo Publishing",2,0,0,5,0,0,5,0,0,5,0,1
+"Asian Pacific Organization for Cancer Prevention",2,0,0,5,0,0,5,0,0,5,0,1
+"BMJ Publishing",4,0,0,5,0,0,5,0,0,5,0,1
+"ESG",4,0,0,5,0,0,5,0,0,5,0,1
+"Emerald",4,0,0,7,0,2,5,0,1,5,0,0.714285714285714
+"Tech Science Press",5,0,0,12,0,7,5,0,2,5,0,0.416666666666667
+"American Physical Society",5,0,0,5,0,0,5,0,0,5,0,1
+"Inderscience Publishers",6,0,0,10,0,5,5,0,2,5,0,0.5
+"The Institute of Electronics, Information and Communication Engineers",5,0,0,5,0,0,5,0,0,5,0,1
+"SPIE",2,0,0,16,0,12,4,0,2,4,0,0.25
+"Scientific Research Publishing (SCIRP)",1,0,0,4,0,0,4,0,0,4,0,1
+"Association for the Advancement of Artificial Intelligence",2,0,0,4,0,0,4,0,0,4,0,1
+"American Association for the Advancement of Science (AAAS)",3,0,0,4,0,0,4,0,0,4,0,1
+"Baishideng Publishing Group",3,0,0,4,0,0,4,0,0,4,0,1
+"Lippincott Williams and Wilkins",3,0,0,4,0,0,4,0,0,4,0,1
+"Serbian Biological Society",3,0,0,4,0,0,4,0,0,4,0,1
+"BioScientifica",4,0,0,4,0,0,4,0,0,4,0,1
+"IJO Press: Press of International Journal of Ophthalmology",4,0,0,4,0,0,4,0,0,4,0,1
+"International Heart Journal Association",4,0,0,4,0,0,4,0,0,4,0,1
+"American Scientific Publishers",2,0,0,3,0,0,3,0,0,3,0,1
+"American Society for Clinical Investigation",2,0,0,5,0,2,3,0,1,3,0,0.6
+"Cureus (Part of Springer Nature as of December 2022)",3,0,0,7,0,4,3,0,1,3,0,0.428571428571429
+"Electrochemical Society",2,0,0,3,0,0,3,0,0,3,0,1
+"FUNPEC-RP",2,0,0,19,0,16,3,0,3,3,0,0.157894736842105
+"PeerJ",2,0,0,3,0,0,3,0,0,3,0,1
+"Research Square",2,0,0,3,0,0,3,0,0,3,0,1
+"Society of Exploration Geophysicists",2,0,0,3,0,0,3,0,0,3,0,1
+"eLife Sciences Publications",2,0,0,3,0,0,3,0,0,3,0,1
+"Society for Neuroscience",3,0,0,3,0,0,3,0,0,3,0,1
+"American Institute of Physics (AIP Publishing)",1,0,0,2,0,0,2,0,0,2,0,1
+"British Institute of Radiology",1,0,0,2,0,0,2,0,0,2,0,1
+"Dovepress",1,0,0,2,0,0,2,0,0,2,0,1
+"Institute of Materials, Minerals and Mining",1,0,0,2,0,0,2,0,0,2,0,1
+"ASPET: American Society for Pharmacology and Experimental Therapeutics",2,0,0,2,0,0,2,0,0,2,0,1
+"American Diabetes Association",2,0,0,2,0,0,2,0,0,2,0,1
+"American Institute of Aeronautics and Astronautics",2,0,0,2,0,0,2,0,0,2,0,1
+"American Society for Cell Biology",2,0,0,2,0,0,2,0,0,2,0,1
+"American Thoracic Society",2,0,0,2,0,0,2,0,0,2,0,1
+"Asian Society of Gynecologic Oncology",2,0,0,2,0,0,2,0,0,2,0,1
+"Association of Basic Medical Sciences of FBIH",2,0,0,2,0,0,2,0,0,2,0,1
+"Chinese Academy of Sciences",2,0,0,2,0,0,2,0,0,2,0,1
+"Chinese Medical Association",2,0,0,2,0,0,2,0,0,2,0,1
+"Cognizant Communication Corporation",5,0,0,23,0,21,2,0,6,2,0,0.0869565217391304
+"IOS Publishing (Institute of Science Publishing)",2,0,0,2,0,0,2,0,0,2,0,1
+"Japan Oil Chemists' Society",2,0,0,2,0,0,2,0,0,2,0,1
+"Japan Society for Analytical Chemistry",2,0,0,2,0,0,2,0,0,2,0,1
+"Japanese Society of Veterinary Science",2,0,0,2,0,0,2,0,0,2,0,1
+"Korean Cancer Association",2,0,0,2,0,0,2,0,0,2,0,1
+"Korean Society for Molecular and Cellular Biology",2,0,0,2,0,0,2,0,0,2,0,1
+"Microbiology Society",2,0,0,2,0,0,2,0,0,2,0,1
+"National Academy of Sciences (NAS)",2,0,0,2,0,0,2,0,0,2,0,1
+"Pharmaceutical Society of Japan",2,0,0,2,0,0,2,0,0,2,0,1
+"Termedia Publishing",2,0,0,5,0,3,2,0,1,2,0,0.4
+"The Japan Institute of Metals and Materials",2,0,0,2,0,0,2,0,0,2,0,1
+"The Japanese Society of Toxicology",2,0,0,2,0,0,2,0,0,2,0,1
+"Tohoku University Medical Press",2,0,0,2,0,0,2,0,0,2,0,1
+"springer",2,0,0,2,0,0,2,0,0,2,0,1
+"AEPress",1,0,0,1,0,0,1,0,0,1,0,1
+"APS: American Physiological Society",1,0,0,1,0,0,1,0,0,1,0,1
+"AVES Yayincilik Ltd",1,0,0,1,0,0,1,0,0,1,0,1
+"American Academy of Neurology",1,0,0,1,0,0,1,0,0,1,0,1
+"American Institute of Chemical Engineers",1,0,0,1,0,0,1,0,0,1,0,1
+"American Medical Association",1,0,0,1,0,0,1,0,0,1,0,1
+"American Society for Clinical Pharmacology and Therapeutics",1,0,0,1,0,0,1,0,0,1,0,1
+"American Society for Horticultural Science",1,0,0,1,0,0,1,0,0,1,0,1
+"American Society of Hematology",1,0,0,1,0,0,1,0,0,1,0,1
+"Aristotle University of Thessaloniki",1,0,0,1,0,0,1,0,0,1,0,1
+"Asia Pacific Association of Allergy, Asthma and Clinical Immunology",1,0,0,1,0,0,1,0,0,1,0,1
+"Asian Economic and Social Society (AESS)",1,0,0,1,0,0,1,0,0,1,0,1
+"Asian Journal of Economics, Business and Accounting",1,0,0,1,0,0,1,0,0,1,0,1
+"Association for Scientific Computing Electrical and Engineering (ASCEE)",1,0,0,1,0,0,1,0,0,1,0,1
+"Birkh<U+00E4>user",1,0,0,1,0,0,1,0,0,1,0,1
+"Centre of Sociological Research",1,0,0,1,0,0,1,0,0,1,0,1
+"Chengdu Shi : Hua xi yi ke da xue Fu shu di 1 yi yuan",1,0,0,1,0,0,1,0,0,1,0,1
+"Chinese Academy of Medical Sciences",1,0,0,1,0,0,1,0,0,1,0,1
+"Chinese Center for Disease Control and Prevention",1,0,0,1,0,0,1,0,0,1,0,1
+"Chinese Chemical Society Publishing",1,0,0,1,0,0,1,0,0,1,0,1
+"Clinical Laboratory Publications GmbH",1,0,0,1,0,0,1,0,0,1,0,1
+"Cogent OA",1,0,0,1,0,0,1,0,0,1,0,1
+"Commonwealth Scientific and Industrial Research Organisation (CSIRO)",1,0,0,1,0,0,1,0,0,1,0,1
+"Cornell University",1,0,0,1,0,0,1,0,0,1,0,1
+"EHP Publishing (NIEHS)",1,0,0,1,0,0,1,0,0,1,0,1
+"Edizioni Minerva Medica",1,0,0,1,0,0,1,0,0,1,0,1
+"Elmer Press",1,0,0,1,0,0,1,0,0,1,0,1
+"Faculty of Sciences and Mathematics, University of Nis",1,0,0,1,0,0,1,0,0,1,0,1
+"Galenos Publishing",1,0,0,1,0,0,1,0,0,1,0,1
+"Genetics Society of America",1,0,0,1,0,0,1,0,0,1,0,1
+"Growing Science Publishing Company",1,0,0,1,0,0,1,0,0,1,0,1
+"Guoji Shudian",1,0,0,1,0,0,1,0,0,1,0,1
+"IAES Indonesian Section",1,0,0,1,0,0,1,0,0,1,0,1
+"Ingenta",1,0,0,1,0,0,1,0,0,1,0,1
+"Institute of Physics (IOP)",1,0,0,1,0,0,1,0,0,1,0,1
+"International Institute for the Science of Sintering, Beograd",1,0,0,1,0,0,1,0,0,1,0,1
+"International Research and Cooperation Association for Bio & Socio-Sciences Advancement (IRCA-BSSA)",1,0,0,1,0,0,1,0,0,1,0,1
+"International Scientific Literature, Inc",1,0,0,1,0,0,1,0,0,1,0,1
+"International Scientific Publications",1,0,0,1,0,0,1,0,0,1,0,1
+"Japan Atherosclerosis Society",1,0,0,1,0,0,1,0,0,1,0,1
+"Japan Society of Histochemistry and Cytochemistry",1,0,0,1,0,0,1,0,0,1,0,1
+"JoVE",1,0,0,1,0,0,1,0,0,1,0,1
+"Kassel University Press",1,0,0,1,0,0,1,0,0,1,0,1
+"Kaunas University of Technology",1,0,0,1,0,0,1,0,0,1,0,1
+"Ke xue chu ban she",1,0,0,1,0,0,1,0,0,1,0,1
+"Korean Association of Internal Medicine",1,0,0,1,0,0,1,0,0,1,0,1
+"Korean Association of Medical Journal Editors",1,0,0,1,0,0,1,0,0,1,0,1
+"Korean Breast Cancer Society",1,0,0,1,0,0,1,0,0,1,0,1
+"Korean Physiological Society",1,0,0,1,0,0,1,0,0,1,0,1
+"Korean Society for Biochemistry and Molecular Biology",1,0,0,1,0,0,1,0,0,1,0,1
+"Korean Society of Otorhinolaryngology - Head and Neck Surgery",1,0,0,1,0,0,1,0,0,1,0,1
+"MedSci Publications Group",1,0,0,1,0,0,1,0,0,1,0,1
+"Medip Academy",1,0,0,1,0,0,1,0,0,1,0,1
+"Multidisciplinary Digital Publishing Institute (MDPI)",1,0,0,1,0,0,1,0,0,1,0,1
+"National Research Council of Canada (NRC)",1,0,0,1,0,0,1,0,0,1,0,1
+"Neurological Society of India",1,0,0,1,0,0,1,0,0,1,0,1
+"Open Journal Systems",1,0,0,1,0,0,1,0,0,1,0,1
+"PAGEPress",1,0,0,1,0,0,1,0,0,1,0,1
+"Pioneer Scientific Publisher",1,0,0,1,0,0,1,0,0,1,0,1
+"Polskie Towarzystwo Farmaceutyczne [Polish Pharmaceutical Society]",1,0,0,1,0,0,1,0,0,1,0,1
+"Professional Medical Publications",1,0,0,1,0,0,1,0,0,1,0,1
+"Scientific Journal Publishers Ltd",1,0,0,1,0,0,1,0,0,1,0,1
+"Sichuan da xue xue bao (yi xue ban) bian ji bu",1,0,0,1,0,0,1,0,0,1,0,1
+"Singapore Medical Association",1,0,0,1,0,0,1,0,0,1,0,1
+"Sociedade Brasileira de Genética",1,0,0,1,0,0,1,0,0,1,0,1
+"South Carolina Entomological Society",1,0,0,1,0,0,1,0,0,1,0,1
+"Spanish Society of Pediatric Allergy and Clinical Immunology (SEICAP)",1,0,0,1,0,0,1,0,0,1,0,1
+"The Company of Biologists",1,0,0,3,0,2,1,0,1,1,0,0.333333333333333
+"The Ecological Society of Japan",1,0,0,1,0,0,1,0,0,1,0,1
+"The Institution of Engineering and Technology",1,0,0,1,0,0,1,0,0,1,0,1
+"The International Institute of Anticancer Research",1,0,0,1,0,0,1,0,0,1,0,1
+"The Iron and Steel Institute of Japan",2,0,0,3,0,2,1,0,1,1,0,0.333333333333333
+"The Japanese Society of Internal Medicine",1,0,0,1,0,0,1,0,0,1,0,1
+"Thieme",1,0,0,1,0,0,1,0,0,1,0,1
+"Turkish Neurosurgical Society",1,0,0,1,0,0,1,0,0,1,0,1
+"Universal Wiser",1,0,0,1,0,0,1,0,0,1,0,1
+"University of Sao Paulo",1,0,0,1,0,0,1,0,0,1,0,1
+"VGTU Press",1,0,0,1,0,0,1,0,0,1,0,1
+"Vinca Institute of Nuclear Sciences",1,0,0,1,0,0,1,0,0,1,0,1
+"West China Medical Publishers",1,0,0,1,0,0,1,0,0,1,0,1
+"Whioce Publishing Pte. Ltd",1,0,0,1,0,0,1,0,0,1,0,1
+"Yonsei University College of Medicine",1,0,0,1,0,0,1,0,0,1,0,1
+"Zhong Nan Da Xue Xue Bao Yi Xue Ban",1,0,0,1,0,0,1,0,0,1,0,1
+"Zhongguo Fei Ai Za Zhi Bian Ji Wei Yuan Hui",1,0,0,1,0,0,1,0,0,1,0,1
+"Zhonghua Yi Xue Hui",1,0,0,1,0,0,1,0,0,1,0,1
+"e-Century Publishing Corporation",1,0,0,1,0,0,1,0,0,1,0,1
+"AOSIS Publishing",1,0,0,9,0,9,0,0,1,0,0,0
+"American Association of Immunologists",2,0,0,4,0,4,0,0,2,0,0,0
+"IFAC (International Federation of Automatic Control)",1,0,0,2,0,2,0,0,1,0,0,0

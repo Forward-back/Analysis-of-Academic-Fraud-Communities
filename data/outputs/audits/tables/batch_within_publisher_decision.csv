@@ -1,0 +1,4 @@
+"family","pooled_estimate","pooled_ci_low","pooled_ci_high","pooled_ci_excludes_zero","publisher_estimates","same_direction_publishers","same_direction_ci_publishers","decision"
+"family_publication_process",0.563266118982647,0.497862631685023,0.628669606280271,TRUE,6,5,4,"conditional_association_supported"
+"family_image_integrity",-0.220343580712839,-0.264828093430583,-0.175859067995096,TRUE,6,6,4,"conditional_association_supported"
+"family_plagiarism_authorship",-0.206284178330599,-0.287742760023905,-0.124825596637293,TRUE,6,6,4,"conditional_association_supported"

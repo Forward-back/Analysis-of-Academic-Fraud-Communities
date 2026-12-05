@@ -1,21 +1,21 @@
-# Shared Morandi figure helpers for the batch/B/C analysis figure series.
+# Shared figure helpers for the legacy audit figure series; colors follow palette D.
 # ASCII-only source: the project locale is MBCS, so Chinese literals must stay
 # in the analysis scripts, which are parsed under a UTF-8 locale by launchers.
 
-morandi_ink <- "#35424A"
+morandi_ink <- "#24343A"
 morandi_paper <- "#FFFFFF"
-morandi_grid <- "#DDDAD3"
-morandi_neutral <- "#7D898D"
+morandi_grid <- "#E7E6E0"
+morandi_neutral <- "#7F7A73"
 morandi_three <- c(
-  mega = "#6F8FA3",
-  small = "#C09A75",
-  singleton = "#8FA287"
+  mega = "#DCA7EB",
+  small = "#A0D0D0",
+  singleton = "#A7C0DF"
 )
 morandi_four <- c(
-  pink = "#B78F96",
-  blue = "#7995A8",
-  green = "#93A788",
-  orange = "#CBA57E"
+  pink = "#D5AABE",
+  blue = "#A7C0DF",
+  green = "#B7F5DE",
+  orange = "#EAE936"
 )
 
 morandi_theme <- function(base_size = 8.5) {

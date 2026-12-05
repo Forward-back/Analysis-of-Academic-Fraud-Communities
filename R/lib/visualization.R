@@ -16,7 +16,7 @@ audit_font_family <- function() {
   "sans"
 }
 
-audit_theme <- function(palette_name = c("B", "C"), base_size = 8.5) {
+audit_theme <- function(palette_name = c("D", "B", "C"), base_size = 8.5) {
   palette_name <- match.arg(palette_name)
   palette <- audit_palettes[[palette_name]]
   font_family <- audit_font_family()
@@ -109,7 +109,7 @@ save_audit_figure <- function(
     plot,
     output_dir,
     figure_id,
-    palette_name = c("B", "C"),
+    palette_name = c("D", "B", "C"),
     report_width_mm = 165,
     report_height_mm = 95,
     desktop_width_px = 1600L,

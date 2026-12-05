@@ -1,0 +1,5 @@
+"outcome","model","estimate","ci_low","ci_high","p_value","n_papers","n_batches","n_publishers","n_strata","status","scenario","family","term","n_mega_papers","n_singleton_papers","n_mega_batches","n_singleton_batches","events_mega","events_singleton","effect_scale","estimate_per100","ci_low_per100","ci_high_per100"
+"award_any","lpm_publisher_year_fe",-0.236275275213995,-0.286965968397998,-0.185584582029992,1.40047649550345e-19,2280,611,6,10,"estimated","primary_secondary","award_any","mega",1745,535,76,535,241,203,"risk_difference",-23.6275275213995,-28.6965968397998,-18.5584582029992
+"funder_any","lpm_publisher_year_fe",-0.25181735785339,-0.305525014126565,-0.198109701580216,8.64292014417726e-20,2280,611,6,10,"estimated","primary_secondary","funder_any","mega",1745,535,76,535,349,251,"risk_difference",-25.181735785339,-30.5525014126565,-19.8109701580216
+"lag_days","median_regression",-137,-216.791726226445,-57.2082737735547,0.000777616503725653,2280,611,6,10,"estimated",,,,,,,,,,"days",,,
+"team_size","negative_binomial_irr",0.53912439357821,0.476851281596918,0.609529895311813,5.88585424300311e-23,2280,611,6,10,"estimated",,,,,,,,,,"ratio",,,

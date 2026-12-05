@@ -313,65 +313,111 @@ write_csv_utf8(
   distribution_data_path
 )
 
-distribution_plot <- ggplot(
-  plot_data,
-  aes(
-    x = estimate,
-    y = y_position,
-    color = analysis_family_zh,
-    shape = model_group
-  )
-) +
+ridge_rows <- list()
+median_rows <- list()
+for (outcome_name in unique(plot_data$outcome_zh)) {
+  for (family_index in seq_along(family_levels)) {
+    family_name <- family_levels[[family_index]]
+    values <- plot_data[
+      outcome_zh == outcome_name &
+        analysis_family_zh == family_name,
+      estimate
+    ]
+    if (length(values) < 3L) {
+      next
+    }
+    density_object <- stats::density(
+      log10(values),
+      adjust = 1.05,
+      n = 256
+    )
+    scaled <- density_object$y /
+      max(density_object$y) * 0.78
+    ridge_rows[[length(ridge_rows) + 1L]] <- data.table::data.table(
+      outcome_zh = outcome_name,
+      family = family_name,
+      x = 10^density_object$x,
+      y = family_index + scaled
+    )
+    median_rows[[length(median_rows) + 1L]] <- data.table::data.table(
+      outcome_zh = outcome_name,
+      family = family_name,
+      x = stats::median(values),
+      y = family_index
+    )
+  }
+}
+ridge_data <- data.table::rbindlist(ridge_rows, use.names = TRUE)
+median_data <- data.table::rbindlist(median_rows, use.names = TRUE)
+
+distribution_plot <- ggplot() +
+  geom_polygon(
+    data = ridge_data,
+    aes(x = x, y = y, group = family, fill = family),
+    alpha = 0.8,
+    color = NA
+  ) +
   geom_vline(
     xintercept = 1,
     color = morandi_neutral,
     linewidth = 0.45,
     linetype = "22"
   ) +
-  geom_linerange(
-    aes(xmin = ci_low, xmax = ci_high),
-    linewidth = 0.45,
-    alpha = 0.75
+  geom_segment(
+    data = median_data,
+    aes(x = x, xend = x, y = y, yend = y + 0.34),
+    color = morandi_ink,
+    linewidth = 0.55
   ) +
-  geom_point(size = 1.5) +
+  geom_point(
+    data = median_data,
+    aes(x = x, y = y),
+    shape = 21,
+    size = 2.0,
+    fill = morandi_paper,
+    color = morandi_ink,
+    stroke = 0.4
+  ) +
   geom_text(
     data = spec_counts,
-    aes(
-      x = Inf,
-      y = Inf,
-      label = spec_note
-    ),
+    aes(x = 0.28, y = 3.62, label = spec_note),
     inherit.aes = FALSE,
-    hjust = 1.06,
-    vjust = 1.5,
-    size = 2.9,
+    hjust = 0,
+    size = 2.3,
     family = "SimHei",
     color = morandi_ink
   ) +
   facet_wrap(~outcome_zh, nrow = 2, scales = "free_y") +
   scale_x_log10(
+    limits = c(0.25, 4.2),
     breaks = c(0.5, 0.75, 1, 1.5, 2, 3),
     labels = label_number(accuracy = 0.01),
-    expand = expansion(mult = c(0.04, 0.06))
+    expand = expansion(mult = c(0.02, 0.04))
   ) +
   scale_y_continuous(
     breaks = seq_along(family_levels),
     labels = family_levels,
-    expand = expansion(mult = c(0.08, 0.12))
+    limits = c(0.35, 3.78),
+    expand = c(0, 0)
   ) +
-  scale_color_manual(values = color_map) +
-  scale_shape_manual(values = shape_map) +
+  scale_fill_manual(values = color_map) +
   labs(
     title = distribution_title,
-    subtitle = distribution_subtitle,
+    subtitle = "密度按规格点估计分布；点为族内中位数，虚线为 OR = 1",
     x = distribution_x,
     y = NULL,
+    fill = NULL,
     caption = distribution_caption
   ) +
   morandi_theme() +
-  guides(
-    color = guide_legend(order = 1),
-    shape = guide_legend(order = 2)
+  theme(
+    strip.text = element_text(
+      family = "SimHei",
+      color = morandi_ink,
+      face = "bold",
+      size = 8
+    ),
+    panel.grid.major.y = element_blank()
   )
 distribution_paths <- save_morandi_figure(
   distribution_plot,
@@ -481,7 +527,7 @@ ranking_paths <- save_morandi_figure(
 figure_records <- list(
   list(
     figure_id = "01_主效应跨规格分布",
-    palette = "Morandi 低饱和（蓝/橙/绿）",
+    palette = "D 柔彩（丁香紫/青瓷/雾蓝）",
     question = "主效应在冻结模型与敏感性规格之间如何变化？",
     denominator = sprintf("%d 个规格点", nrow(plot_data)),
     source_tables = c(
@@ -497,7 +543,7 @@ figure_records <- list(
     script = "R/30_specification_curve.R",
     table_fallback = project_relative_path(distribution_data_path),
     data_sha256 = sha256_canonical_file(distribution_data_path),
-    alt_text = "四面板图：跨层级、跨省、国际合作与正距离结局在多种规格下的比值比与区间。",
+    alt_text = "四面板密度图：四个结局下三族规格点估计的密度分布与族内中位数。",
     outputs = lapply(distribution_paths, function(path) {
       list(
         path = project_relative_path(path),
@@ -507,7 +553,7 @@ figure_records <- list(
   ),
   list(
     figure_id = "02_跨层级合作规范曲线",
-    palette = "Morandi 低饱和（蓝/橙/绿）",
+    palette = "D 柔彩（丁香紫/青瓷/雾蓝）",
     question = "跨层级合作的主效应排序后落在什么范围？",
     denominator = sprintf("%d 种冻结规格", nrow(cross_tier)),
     source_tables = c(
@@ -517,7 +563,7 @@ figure_records <- list(
     script = "R/30_specification_curve.R",
     table_fallback = project_relative_path(ranking_data_path),
     data_sha256 = sha256_canonical_file(ranking_data_path),
-    alt_text = "排序散点图：跨层级合作 21 种规格的比值比及区间，标注区间方向计数。",
+    alt_text = "排序点区间图：跨层级合作 62 种规格的比值比及区间，标注 CI 方向计数。",
     outputs = lapply(ranking_paths, function(path) {
       list(
         path = project_relative_path(path),

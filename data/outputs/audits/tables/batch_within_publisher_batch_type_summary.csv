@@ -1,0 +1,3 @@
+"batch_type","batches","papers","median_batch_papers","batch_equal_share_publication_process","batch_equal_share_image_integrity","batch_equal_share_plagiarism_authorship","paper_weighted_share_publication_process","paper_weighted_share_image_integrity","paper_weighted_share_plagiarism_authorship","median_team_size","median_lag_days"
+"mega",76,1745,17.5,0.823052382797514,0.0774348935386881,0.0462706935945751,0.868767908309456,0.0848137535816619,0.0882521489971347,3,538
+"singleton",535,535,1,0.28785046728972,0.291588785046729,0.291588785046729,0.28785046728972,0.291588785046729,0.291588785046729,5,862

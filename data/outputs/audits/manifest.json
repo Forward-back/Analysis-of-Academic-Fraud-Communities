@@ -1,268 +1,240 @@
 {
   "contract_version": "1.0",
   "artifact": "audits",
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "source_path_type": "project-relative",
   "files": [
     {
-      "path": "data/outputs/audits/figures/安慰剂/02_引用量分布.svg",
-      "sha256": "349337984dd703df5dec39265ae52ed8b31853cb43cd94ec22b94cd0a6a812a6"
+      "path": "data/outputs/audits/figures/资助审计/03_官方核验状态.svg",
+      "sha256": "5f39ab6e3be8e1424f711dce155eb149ce9d2b36cb935aec9f4aa4366841d173"
     },
     {
       "path": "data/outputs/audits/figures/资助审计/04_全样本资助记录覆盖.png",
-      "sha256": "fa0ed0891182f887c294b572da87c2d5489143754705f4ed1cdfe0a92a8f9e6e"
+      "sha256": "13801c95ebb5a16546e19124d2f30a84b67e850eed3a295474331afd654fe41b"
     },
     {
       "path": "data/outputs/audits/figures/资助审计/04_全样本资助记录覆盖.svg",
-      "sha256": "45bf2bcc78028f81f1f3813785c8b4d3458ac703f00d0474d5a7dbd5ff1834f5"
-    },
-    {
-      "path": "data/outputs/audits/figures/安慰剂/01_开放获取状态.svg",
-      "sha256": "2188ddb3a2952650fdc18ef4afbc8d06b378dbc950980c8b77af78a102a20d33"
-    },
-    {
-      "path": "data/outputs/audits/figures/资助审计/03_官方核验状态.svg",
-      "sha256": "330a554bb829beb93a4f8d68db76bd638489ff08bea98ddaad41dc719a50ddc9"
-    },
-    {
-      "path": "data/outputs/audits/figures/批次类型学/01_批次规模分布.svg",
-      "sha256": "bdcd0831300824238e83d49085d11159b5259a4c3a78e52700960677b283b67e"
-    },
-    {
-      "path": "data/outputs/audits/figures/批次类型学/02_批次类型时间构成.png",
-      "sha256": "557b6dbcc35b7d0a6ec8d55c33995435c842ea81559425e423d4b632a082d3cc"
-    },
-    {
-      "path": "data/outputs/audits/figures/安慰剂/02_引用量分布.png",
-      "sha256": "4a7a98bb538eceb440b59b676ae5569aec2c4d4b6576e0608323410e453fa477"
+      "sha256": "8b883f4ef97771e57b1992a2f9784e83e374698715da32ab4bbed64273a9907f"
     },
     {
       "path": "data/outputs/audits/figures/资助审计/03_官方核验状态.png",
-      "sha256": "19f08ea268a77daba9aec4848a0e43846deaa437d2e9a5c09304c14d684bc770"
-    },
-    {
-      "path": "data/outputs/audits/figures/安慰剂/01_开放获取状态.png",
-      "sha256": "f607e5c1be459460bb3705dbf1fa716e472c4faba459d68458a8fa8a9dbaabe4"
-    },
-    {
-      "path": "data/outputs/audits/figures/批次类型学/05_批次类型团队规模.png",
-      "sha256": "59301b360820c758e8d655a359c68a4755745761646478094f135385d11c12f0"
+      "sha256": "0f0a1a5d174988c00e7d450962fd0fbae5b79fb1f89282e9a12211a94e9bb5a4"
     },
     {
       "path": "data/outputs/audits/figures/批次类型学/04_批次类型撤稿时滞.png",
-      "sha256": "b9a400fbb0e135a9a5dbfae5ff0bce3f6a7376e47230311b1ada670f2aa01067"
-    },
-    {
-      "path": "data/outputs/audits/figures/批次类型学/01_批次规模分布.png",
-      "sha256": "aee258ba721100b835c208ee9f7c65854ab1a8638fb777cf1d21d544a1bc80b8"
-    },
-    {
-      "path": "data/outputs/audits/figures/批次类型学/05_批次类型团队规模.svg",
-      "sha256": "1f0f03c54dfd0793df192bf67975b1685984f37dc289beb7140ab6348dfb09f8"
-    },
-    {
-      "path": "data/outputs/audits/figures/批次类型学/04_批次类型撤稿时滞.svg",
-      "sha256": "fc6b354afe8c4569f43f094460fc8cc185ec8565e7c739d1712ddd511fdaa7e5"
-    },
-    {
-      "path": "data/outputs/audits/figures/配色审查/06_冷暖双色对来源差异.svg",
-      "sha256": "d6461d9209b804d2223d851da68dca3a7d0b67328d0b99df8f99c06c5989f3fe"
-    },
-    {
-      "path": "data/outputs/audits/figures/批次类型学/02_批次类型时间构成.svg",
-      "sha256": "5c25e296340082eaf813f4d650fe18c409c2fca9c553132ff26f45a1bae5d1e1"
+      "sha256": "2f6cda165735e9773c3596880c0fdfbd68b40d7097407419283d645214d89baf"
     },
     {
       "path": "data/outputs/audits/figures/作者位序/01_作者位序机构位势.png",
-      "sha256": "34d2fe9dbd0878172ef7a36c65b06d3671f07962721af71b35c8b17091eea284"
+      "sha256": "1c42bfd3375184c74d965cd33502beafca578713e304f756e2f2bbe1b57a12b2"
     },
     {
-      "path": "data/outputs/audits/figures/作者位序/01_作者位序机构位势.svg",
-      "sha256": "49db7b08a982c25f5b60e39e58f2697d889d8d0d7c37f5bb0b193668209031fd"
+      "path": "data/outputs/audits/figures/批次类型学/02_批次类型时间构成.svg",
+      "sha256": "b017c1a2c0a2dd3fb0bfd318c4e5c599ac69ca85bee4198d2f7205d03bcee1bc"
     },
     {
-      "path": "data/outputs/audits/figures/资助审计/02_资助来源一致性.png",
-      "sha256": "b2c4437a75c7e1115a3897917b90000488c9911883accea02b9812d6c2579f04"
+      "path": "data/outputs/audits/figures/网络审计/01_撤稿与对照网络.svg",
+      "sha256": "221bd5ca644e4b4796c399c5c88e1c0b67d12bbb21f229f6840a7443885bfba6"
+    },
+    {
+      "path": "data/outputs/audits/figures/样本选择/01_零对照与原因族.svg",
+      "sha256": "b25f7d310760f30543db05e4b65d047086e436e3ff6d8c46079cb4e31e54122c"
+    },
+    {
+      "path": "data/outputs/audits/figures/批次类型学/05_批次类型团队规模.png",
+      "sha256": "4794b5482a3f1aef16c3bb0b29ad97caba210f564a29055fdbf295ee64b5d556"
+    },
+    {
+      "path": "data/outputs/audits/figures/批次类型学/04_批次类型撤稿时滞.svg",
+      "sha256": "8f539658c497f6b10743d04df45f0ef85dfb3d418d5ece836f1579b70b021788"
     },
     {
       "path": "data/outputs/audits/figures/批次类型学/03_批次类型原因族构成.png",
-      "sha256": "b6a71df901d29d4519d74f6d2d5e46aba0b46af10b43528d944afaf9e8d428e5"
+      "sha256": "11ccf9fcdca7299eea390da49d09b87b942759d9d5d4f8e6aa8a36f68129503e"
+    },
+    {
+      "path": "data/outputs/audits/figures/批次类型学/01_批次规模分布.svg",
+      "sha256": "3e0dea1aa8854a6a951fecc67fa3a853c0a2f87272944ef78f19379d2eab1b23"
+    },
+    {
+      "path": "data/outputs/audits/figures/批次出版社内对比/05_定义与留一法.png",
+      "sha256": "82a987a1ba979695e0d3a99e433a1da669aaac1161dc935504b6fd010beacac2"
+    },
+    {
+      "path": "data/outputs/audits/figures/批次出版社内对比/03_稳健性设定.png",
+      "sha256": "71bcb809a964a5c4e71fdea7be1b2a33d351a7be4b695722b53184a34c414255"
+    },
+    {
+      "path": "data/outputs/audits/figures/网络审计/01_撤稿与对照网络.png",
+      "sha256": "6f2553e9efbe29a3108a859b955dbae46e4813f90c02e36877508f6ef9817929"
     },
     {
       "path": "data/outputs/audits/figures/批次类型学/03_批次类型原因族构成.svg",
-      "sha256": "0bacd1a47825bf864dcfc3df5db714889cd45b3a80f891a743068709b8094bc7"
+      "sha256": "d9b78460b5daa2b4af05b175688af9dff57456c08210f7bd039612f695a06bf9"
     },
     {
-      "path": "data/outputs/audits/figures/资助审计/02_资助来源一致性.svg",
-      "sha256": "5bfdb985f00cf81471d7fa15aa25c7ed70649034ceed714f4c76ae08597c467e"
-    },
-    {
-      "path": "data/outputs/audits/figures/配色审查/06_冷暖双色对来源差异.png",
-      "sha256": "13e8d8c2401144a3b341622487f4eb0ea9611ad8082803965359db00848efcdd"
-    },
-    {
-      "path": "data/outputs/audits/figures/author_position_figures_metadata.json",
-      "sha256": "811addc846e941e7604733f784b5b9b3c75f4ff0525d80a2918c18f67970caa8"
-    },
-    {
-      "path": "data/outputs/audits/figures/batch_typology_figures_metadata.json",
-      "sha256": "1951988e2ff7947616074a6ca9c227c0b474d9f2b6552d567cb7c5d4a7d71e2d"
-    },
-    {
-      "path": "data/outputs/audits/figures/规范曲线/02_跨层级合作规范曲线.svg",
-      "sha256": "9b4bc45e3633e38a94d783258ec97e2f091c2d223daa13d9df7089bdca645149"
-    },
-    {
-      "path": "data/outputs/audits/figures/配色审查/08_灰加强调批次图.png",
-      "sha256": "adb8bb5189e0061d282903999a5efb8fa08f8373a7f41fd28ac2e017e43b37f0"
-    },
-    {
-      "path": "data/outputs/audits/figures/配色审查/08_灰加强调批次图.svg",
-      "sha256": "2a428cca74ebb3bb348749c391e5b250eee668f27abb44f9a76398edc883a63c"
-    },
-    {
-      "path": "data/outputs/audits/figures/配色审查/07_Tab10柔和色板簇散点.png",
-      "sha256": "f7f8d0ea537c626a68ca7683ae73b463a03a6c9c17c6717cbf853f78308ed09f"
-    },
-    {
-      "path": "data/outputs/audits/figures/配色审查/07_Tab10柔和色板簇散点.svg",
-      "sha256": "3ab81593a089d928527ded949440ceac1e4bbd44bbe96a2c457fc202943a15ae"
-    },
-    {
-      "path": "data/outputs/audits/figures/funding_figures_metadata.json",
-      "sha256": "84ffeba4580acae672a2e968aa1902b68935655abe567249ec9770afdf4fb968"
-    },
-    {
-      "path": "data/outputs/audits/figures/funding_full_panel_figures_metadata.json",
-      "sha256": "d2340ef86522898d6d2b6812139ee705319dbf9488dc19683907f6ac6b3446a2"
-    },
-    {
-      "path": "data/outputs/audits/figures/palette_review_metadata.json",
-      "sha256": "e2869f3098c015e2080ed73c36a5a39fce160379588f00d29104ad015d68022c"
+      "path": "data/outputs/audits/figures/批次类型学/02_批次类型时间构成.png",
+      "sha256": "0fe878f4af615e863127c38c1db5f21e6a40a293d8c1eb2122c68226d2db99a1"
     },
     {
       "path": "data/outputs/audits/figures/规范曲线/02_跨层级合作规范曲线.png",
-      "sha256": "f00dc8efc4f47f26ddb8f02a94c3050159edce64c16d2f60f5d8f0f9c645b6b9"
+      "sha256": "deebd06eb3c85242109909d707ca22d4100bf73e3dca1d4719fbd3825bf7b081"
+    },
+    {
+      "path": "data/outputs/audits/figures/规范曲线/02_跨层级合作规范曲线.svg",
+      "sha256": "f94b5f66bdc7d57692729994af27cc4b131030615734fe62aa589a9671319cba"
+    },
+    {
+      "path": "data/outputs/audits/figures/安慰剂/02_引用量分布.svg",
+      "sha256": "d0e06104d772e61cbd62deddb2022b6d59a67bc8cec4a9f43a23aa2ca4432722"
+    },
+    {
+      "path": "data/outputs/audits/figures/资助审计/02_资助来源一致性.png",
+      "sha256": "73c4aaf05ffff655df2dcccab1ec9485018d5edc989ab889593fc79b13d7ce12"
+    },
+    {
+      "path": "data/outputs/audits/figures/资助审计/02_资助来源一致性.svg",
+      "sha256": "f13acc1f8ed5a834678eeed3d0fd99c46a7a4374c886150952c73f19bc8b4471"
+    },
+    {
+      "path": "data/outputs/audits/figures/批次出版社内对比/05_定义与留一法.svg",
+      "sha256": "c277b098b9c5b59365749e5aa11dd5dc437da7a36f37021e563bc9b506676941"
+    },
+    {
+      "path": "data/outputs/audits/figures/作者位序/01_作者位序机构位势.svg",
+      "sha256": "6b38580d717fe4a4b96ec9106aeb438484dbb8e036303c8d1d55785023a45349"
+    },
+    {
+      "path": "data/outputs/audits/figures/安慰剂/02_引用量分布.png",
+      "sha256": "62a4a6376eead8bbe9c5d507286c1e03521320080bac37193afa694d949f6fe4"
+    },
+    {
+      "path": "data/outputs/audits/figures/样本选择/01_零对照与原因族.png",
+      "sha256": "5166d39f136c6b4dc8f5ccc095111a43dc922dfb3ff2d9e59ad7bc9056cbb5ca"
+    },
+    {
+      "path": "data/outputs/audits/figures/安慰剂/01_开放获取状态.png",
+      "sha256": "c3c4385e84d360592f6211ac11c290d6aa94b0b73e8d2fe5a4d2a6488d93625e"
+    },
+    {
+      "path": "data/outputs/audits/figures/2023事件/01_月度与治理时间线.png",
+      "sha256": "be5663b67b19740597df7af1182765621aee2c72239fda3ba016b17605c44121"
+    },
+    {
+      "path": "data/outputs/audits/figures/2023事件/01_月度与治理时间线.svg",
+      "sha256": "56849555ea5fc8e91ca7b3002992b81983b0e3892e1bb25b0ff082f8ed5ec83e"
+    },
+    {
+      "path": "data/outputs/audits/figures/author_position_figures_metadata.json",
+      "sha256": "59424c3328a63ae3c33a775b71ae8780e7591a09dd54659c9d57db29ad75d334"
+    },
+    {
+      "path": "data/outputs/audits/figures/batch_typology_figures_metadata.json",
+      "sha256": "5cabaa771b2911fc0a10b0eeecebd745d68c982df7519d20d77debfd83c6ff46"
+    },
+    {
+      "path": "data/outputs/audits/figures/batch_within_publisher_deep_figures_metadata.json",
+      "sha256": "5eab69b8cf762512b831469add1163233d855488f924d7059941f2543e2c20be"
+    },
+    {
+      "path": "data/outputs/audits/figures/batch_within_publisher_figures_metadata.json",
+      "sha256": "f916606cd9cf0db8b4fffa1d5bd6bc700368f44646e5925ae582d3f364722ea4"
+    },
+    {
+      "path": "data/outputs/audits/figures/funding_figures_metadata.json",
+      "sha256": "cdc60601789813aac539e52f74501f2812b6e4504defde35d336446a25b0f50e"
+    },
+    {
+      "path": "data/outputs/audits/figures/funding_full_panel_figures_metadata.json",
+      "sha256": "01a84f7637ba89e73519b220633531ff3353f9bcdde72b493092e910348990b4"
+    },
+    {
+      "path": "data/outputs/audits/figures/missing_figures_metadata.json",
+      "sha256": "6b02d8b29fe9e787cadaa9c4beb80455a8c4ab8fe9c9febddec849112157b3d9"
     },
     {
       "path": "data/outputs/audits/figures/placebo_outcome_figures_metadata.json",
-      "sha256": "df5ed22c5b1abb0cc30b37f55372f6d8c283074bb657735b6ed3e9d7510df56e"
+      "sha256": "737cadfda0628571e75d09b43a2107895715ecb0f504c060cb7738b8f40ccf36"
     },
     {
       "path": "data/outputs/audits/figures/reason_label_figures_metadata.json",
-      "sha256": "9560bb2b18ab1c5a451eebfe7777618468c8f1d5f0aa59054c3f23a12f271e50"
+      "sha256": "7503ddf8d878e90ccffd3ffd8a35d2d6cf723306f7bf37f5351768944d78d51c"
     },
     {
       "path": "data/outputs/audits/figures/specification_curve_figures_metadata.json",
-      "sha256": "a345c2af9383137305b4cd8945973758f5c831f59daf316aa4304e189a9d3cf6"
-    },
-    {
-      "path": "data/outputs/audits/figures/style_test_metadata.json",
-      "sha256": "894c4dbc6b13a4d988fffd51f91e41bb7e2be3f151d90063a8de50a96c643197"
+      "sha256": "b4248843780515e8de1044dd5a56d0c06d8043376f583b82aef12b22c99caaed"
     },
     {
       "path": "data/outputs/audits/figures/资助审计/01_同源资助覆盖对比.png",
-      "sha256": "8b2cc2a46c8a04fc5942e8c085397de5c7be31e50dbf233787ce4bb1d807101e"
+      "sha256": "21310d82891c00abeee303d9ee8f672f3c50d3889c1561032333291fb9f12370"
     },
     {
       "path": "data/outputs/audits/figures/资助审计/01_同源资助覆盖对比.svg",
-      "sha256": "12858388576627841aa36217b31b7a33c8e8a6406cebaa26b19471893a30d19a"
+      "sha256": "9cf7dd86661e1065269de21000f9527c445c7df3c3430d207b25afe01d7a56d2"
     },
     {
-      "path": "data/outputs/audits/figures/配色审查/01_色板总览.png",
-      "sha256": "7d7c0ff18616249a31a15fa96f9af6315e258fba1bce1783e7b8a82b14286bfe"
+      "path": "data/outputs/audits/figures/批次出版社内对比/01_支持门槛.png",
+      "sha256": "2636e4d7900dbab2471fd7896a69ae0e35c2ef808955d54a6655988dee95df3b"
     },
     {
-      "path": "data/outputs/audits/figures/配色审查/01_色板总览.svg",
-      "sha256": "80b398e549e14b73f86cdb12305c573008a7685c76e02c5506fe8789e3838552"
+      "path": "data/outputs/audits/figures/批次出版社内对比/01_支持门槛.svg",
+      "sha256": "8943cdc77bd769fed370804423ff3864318f7fb4b36d4af74a50dfd6bf81a8a6"
     },
     {
-      "path": "data/outputs/audits/figures/配色审查/02_Tableau10组间覆盖.png",
-      "sha256": "9a1ce1b0e10a1894d8dc755da436e418cdb62ff37bef7b8dcffdb93ee34eeda3"
+      "path": "data/outputs/audits/figures/批次出版社内对比/02_主效应森林图.png",
+      "sha256": "c0fb5921a827cad9738b72c0a4482387f6d6bc772f821e0a9e4b684f0a9f3d00"
     },
     {
-      "path": "data/outputs/audits/figures/配色审查/02_Tableau10组间覆盖.svg",
-      "sha256": "50aaab433f6ec6ca2a7840f430e90711e14e298befc3378070bbcf12c8dd90b7"
+      "path": "data/outputs/audits/figures/批次出版社内对比/02_主效应森林图.svg",
+      "sha256": "ec58837d5cea291b3a48095f223cad28d1265dfb2cc4dcae49e51f01bedd4766"
     },
     {
-      "path": "data/outputs/audits/figures/配色审查/03_Viridis资助热图.png",
-      "sha256": "a35748b8d76dcc4467c18f991edd28cb0a3f5ba87ae85234817902b84311e3ad"
+      "path": "data/outputs/audits/figures/批次出版社内对比/04_批次构成.png",
+      "sha256": "b44e1f859f074fd2dca7489e0619e43166a3b09c7be9de26401e6ef105e3e2b7"
     },
     {
-      "path": "data/outputs/audits/figures/配色审查/03_Viridis资助热图.svg",
-      "sha256": "9cd246f8f4543385009e61d020a476c9244223db2769a204c4c2b4a77297f6fe"
+      "path": "data/outputs/audits/figures/批次出版社内对比/04_批次构成.svg",
+      "sha256": "8165da5c6ebbf1c597b5e5443bdf679ef907c73cb0caa8503f51b220e6e72ffb"
     },
     {
-      "path": "data/outputs/audits/figures/配色审查/04_RdBu来源差异.png",
-      "sha256": "944b4d004bc96c59f62549a22684c665f37aa8bad9813e89c57fc48269591673"
+      "path": "data/outputs/audits/figures/批次出版社内对比/06_剂量反应.png",
+      "sha256": "06bb1e82cedf96d649a4f3b92ebbcfa4cdec1f83587e24e02ab0ea09d22a4e0b"
     },
     {
-      "path": "data/outputs/audits/figures/配色审查/04_RdBu来源差异.svg",
-      "sha256": "dbd3899b922d9725faf40311be9c15b69d914cc12be9e186c2e882762ae52172"
+      "path": "data/outputs/audits/figures/批次出版社内对比/06_剂量反应.svg",
+      "sha256": "97fecde6ae8cc8d5ab12fe5ba64dd33ff3724ac9e95f9b8085bb0576e6e5a59e"
     },
     {
-      "path": "data/outputs/audits/figures/配色审查/05_Bloomberg月度指数.png",
-      "sha256": "0662f127ed3501fcbe2069bbab39d483064dc6cff46d391e0ac5f7c8e19e4e64"
+      "path": "data/outputs/audits/figures/批次出版社内对比/07_期刊构成分解.png",
+      "sha256": "0eb6334dbfab24757462b98844ffe2ca966c927e6ad990c141c02e50a72beb47"
     },
     {
-      "path": "data/outputs/audits/figures/配色审查/05_Bloomberg月度指数.svg",
-      "sha256": "59c11579a66097ed859ffa43ab7f958e819362d7395c2572783fc2fc01eb24fc"
-    },
-    {
-      "path": "data/outputs/audits/figures/配色审查/09_Morandi组间覆盖.png",
-      "sha256": "e1a4047e890175271ed1ca03b170c6c5ccfc605df48ea423b0cfcba9afbeb21c"
-    },
-    {
-      "path": "data/outputs/audits/figures/配色审查/09_Morandi组间覆盖.svg",
-      "sha256": "b08ecc1d2dca927614b935a47e80491cdb782db35884fa56be61c92c10cd9832"
-    },
-    {
-      "path": "data/outputs/audits/figures/配色审查/10_OkabeIto组间覆盖.png",
-      "sha256": "7e753d1c68ce0c77c7f2eeb3c3a73ca1b7ec22108db7cb1a92ac4c1de7fcdc6c"
-    },
-    {
-      "path": "data/outputs/audits/figures/配色审查/10_OkabeIto组间覆盖.svg",
-      "sha256": "c6918a59bcfa289d78f185a755bf3fc2f6d40350ff464fbdd82b8ed0ec14e29f"
-    },
-    {
-      "path": "data/outputs/audits/figures/风格测试/01_B色板组间覆盖.png",
-      "sha256": "269e771555aae3036061f3f40da7970d5d7895c3f5b02db9d2a115e2d2874aaa"
-    },
-    {
-      "path": "data/outputs/audits/figures/风格测试/01_B色板组间覆盖.svg",
-      "sha256": "ecacd1542d421fb97b5377983fd12c8c817cd2f1b07c6a0032f8798173fde488"
-    },
-    {
-      "path": "data/outputs/audits/figures/风格测试/02_C色板事件月度.png",
-      "sha256": "93b517f89682f44776bc36237a53cc8bf6c9bb838664d6510da270da7ed65f51"
-    },
-    {
-      "path": "data/outputs/audits/figures/风格测试/02_C色板事件月度.svg",
-      "sha256": "25f3dccf68065751684f0cb47ae7d16ced65cda4b9c272ead530ab52df59cb71"
+      "path": "data/outputs/audits/figures/批次出版社内对比/07_期刊构成分解.svg",
+      "sha256": "0cd2010bf4bac454265ce0ce66164d0f4c37b24f788b14ff89a30851484c2c12"
     },
     {
       "path": "data/outputs/audits/figures/规范曲线/01_主效应跨规格分布.png",
-      "sha256": "442fd63c04b52052d5c44cf48a334e27a9c72020f027b697031cd45ae22b10f9"
+      "sha256": "8d35182a00b28c7e0902c7e4dc1f8a7a39d3f9d585200613bc0bbc9cd466d638"
     },
     {
       "path": "data/outputs/audits/figures/规范曲线/01_主效应跨规格分布.svg",
-      "sha256": "ac5238965134275ff63cac004e24fd1023a51c0937b56c777118012ae0783132"
+      "sha256": "8b3695aa877d1de03c34866e206f90758e352de17448292f261d32643126906b"
     },
     {
       "path": "data/outputs/audits/figures/原因标签/01_原因标签共现结构.png",
-      "sha256": "0c5e827e1d014169ca82f4e470257773816fc456be164e30cfa5032243d12b4e"
+      "sha256": "de7628aab02cb4233c15965660dd9f21b44fc55626bb81cc8fe4189755144f54"
     },
     {
       "path": "data/outputs/audits/figures/原因标签/01_原因标签共现结构.svg",
-      "sha256": "1f8394a415e4ba8587c80f603b0cb9d49ccbe40f84b52ca803195e7e50cd013b"
+      "sha256": "c9950302cf5c3ca7c45491ee52946d6b92cdc980f784a048ca64d03abdbd2744"
     },
     {
       "path": "data/outputs/audits/figures/原因标签/02_原因标签批次剖面.png",
-      "sha256": "c6ec5d885bcd48c99c52fb341ac2104ed78932dfbee4443ac78e6cbc74947939"
+      "sha256": "f29f65ad2f40079ba8950b8e88f9573b9e9a91daf3df9b32a3e506765bbb050a"
     },
     {
       "path": "data/outputs/audits/figures/原因标签/02_原因标签批次剖面.svg",
-      "sha256": "5db4082b820e7ef348de6037c6e4e164c7d483b3f2fd9a7becf5d7a973f5fdef"
+      "sha256": "a32d3a20f1f2f2b35e7a48cd942fd767737ab3f54f4bb90cebdc324878518151"
     },
     {
       "path": "data/outputs/audits/tables/analysis_case_audit.csv",
@@ -355,6 +327,70 @@
     {
       "path": "data/outputs/audits/tables/batch_typology_year_composition.csv",
       "sha256": "e2ece4b179662538a784848a150ac9a368ccdc77af434727b0bdd19071683785"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_batch_definitions.csv",
+      "sha256": "623626a0bd34c7859e7c5d90a7a21b10a909133be6198e726e8df2eeef0d1d8c"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_batch_level.csv",
+      "sha256": "0639c556d6dfcd1285b136042ac4015e9b85912c1e4ad02abb9d17c448169c0e"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_batch_level_models.csv",
+      "sha256": "b6db4c632bc084bfff9c58fa9f2a64b09fdfd472e84b13623960a8b2f0d2007d"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_batch_type_summary.csv",
+      "sha256": "c578c3f3f66d39d40e16420df7cce59b4c8c3f316ac645d41a7a1a98a1bcc0c2"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_by_publisher.csv",
+      "sha256": "66c3da2099204b3b4504b0d378a02d080ec74f01a88ca971f22929b332b5d8c5"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_decision.csv",
+      "sha256": "c8ebea319917cd9abd8c111e20c18e4dddef320d234278bcd2287045d15fa7e5"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_dose_response.csv",
+      "sha256": "5ab15bb81dbad8b2f849aecb8f62fbbd56fd77bec432e271d9f60cca62b7a903"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_journal_decomposition.csv",
+      "sha256": "6c9edf47e5559d0cccc80ab9c7f1f1efdc822ab2d4b23bcc45360ba9fa3956f1"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_journal_overlap_counts.csv",
+      "sha256": "f92c8b7e9a4583e23502284e03aca04d12c961df58ea96c40dc204c1433e2abd"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_leave_one_publisher_out.csv",
+      "sha256": "a5f9c6b26a594027a185afe141446ce87d9d42a3358ae15808710fc5f5058918"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_logit.csv",
+      "sha256": "8222c0f911d8ceaf284e81a0dd151d3cbbe8a7c6c106f318efeb40a2cd4654fe"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_models.csv",
+      "sha256": "dfd9f63d5c0a356ad9d022a51c4cafd68407cc9eb4a01980167d94c4c22f86cf"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_secondary.csv",
+      "sha256": "231c578c5fcbed1405b82498bf135e5cccef80743e381c77bf9b17dfc90d3b32"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_support_status.csv",
+      "sha256": "cb57c52bb832a71ada095cd83f18c66a939112cfdc146e75f62dd0136ed2960c"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_support_summary.csv",
+      "sha256": "a5bb704fbd28b0cd58354f405998ea886bfce4d4ebc6a4db16b01a5bffdd1312"
+    },
+    {
+      "path": "data/outputs/audits/tables/batch_within_publisher_year_support.csv",
+      "sha256": "e065398a55e6dfbc950f20811652dd9ac517d19e6e023b8fd70a74cef96e54d1"
     },
     {
       "path": "data/outputs/audits/tables/control_institution_gap_by_family.csv",
@@ -1357,6 +1393,10 @@
       "sha256": "3553ea69050c6c688c0ef6d6e1c719b5c7d1b26bb9197c066007c5c6b71c481c"
     },
     {
+      "path": "data/outputs/audits/tables/reason_label_cooccurrence_with_cluster.csv",
+      "sha256": "d7f018a72dc11b17cb452cc30534454cc4e16255a33eac12963abe8f7b65faba"
+    },
+    {
       "path": "data/outputs/audits/tables/reason_label_structure_summary.csv",
       "sha256": "fe8c6cfd4c0d495ea328c82fcf6e3fd63cf7cbdc033e5c21a624e8887c1b34de"
     },
@@ -1465,8 +1505,12 @@
       "sha256": "ee55ea2f190fcf2d65328573877b60525dc239e1b7741890f8508b8ec35cd97e"
     },
     {
+      "path": "data/outputs/audits/tables/批次类型团队规模_分布_data.csv",
+      "sha256": "5fb1be6b560154b7434bcb1d347b6646216606a1aa8ab4050ed870c8f9fa1f74"
+    },
+    {
       "path": "data/outputs/audits/tables/批次类型撤稿时滞_data.csv",
-      "sha256": "23ce436994f0defbeaf71f8be0e9dbbdfcc5c716b21d18401990d2deb07b1284"
+      "sha256": "79a9463382cf86ef5d3f2f46f1b3cd769009af998026a3976a1b8b25c3b42b47"
     },
     {
       "path": "data/outputs/audits/tables/批次类型原因族构成_data.csv",
@@ -1474,11 +1518,39 @@
     },
     {
       "path": "data/outputs/audits/tables/批次类型时间构成_data.csv",
-      "sha256": "2ce22887ba5afa1c4012936527ca6ea62eb756e44ec5bda2b9084cf1c22fa75a"
+      "sha256": "15f8a3e5b6eb2388ac9af135e9aa18e7d319caf7e6373148db091ed9989b1546"
     },
     {
       "path": "data/outputs/audits/tables/批次规模分布_data.csv",
-      "sha256": "4f6484f9500e6b38e2fde1cd7b5195c2278833cdae435bdbf06286cbfbace0cb"
+      "sha256": "dd219292a0fec7569686582332d9380327a878c3eb1b8dafd094f2a2bc4bc902"
+    },
+    {
+      "path": "data/outputs/audits/tables/批次内出版社对比稳健性设定_data.csv",
+      "sha256": "3c29736bb4442a1b880e6753f64c3a67263848ecc258175b6743facb1d9dac76"
+    },
+    {
+      "path": "data/outputs/audits/tables/批次内出版社对比剂量反应_data.csv",
+      "sha256": "f4d2f9bd5b87bd64ddd9733e07b3f162f687fb5f9ceef0fff9b0299be1ac085e"
+    },
+    {
+      "path": "data/outputs/audits/tables/批次内出版社对比批次构成_data.csv",
+      "sha256": "1ba52f4b04e32bcbfb5268fa081a87c3157b118b1caa91537e8f82e1ee7fd57a"
+    },
+    {
+      "path": "data/outputs/audits/tables/批次内出版社对比主效应森林图_data.csv",
+      "sha256": "f3d0adeeaff208c1b5ab476b9090c635e15d82b750c20c24c7765be847a7841c"
+    },
+    {
+      "path": "data/outputs/audits/tables/批次内出版社对比期刊分解_data.csv",
+      "sha256": "58ee17b947e232618b5b3691194feb4d3eb915fce508f5c843eeeddd892aafbf"
+    },
+    {
+      "path": "data/outputs/audits/tables/批次内出版社对比支持图_data.csv",
+      "sha256": "b201c34d81dfe3a8e58f414d755086ae0effaca5fc6a4388eb687917dafff877"
+    },
+    {
+      "path": "data/outputs/audits/tables/批次内出版社对比定义留一法_data.csv",
+      "sha256": "c392b9877703ce8a38f1b378cf1e44a313b62c64f50009fad5821d70e98ab663"
     },
     {
       "path": "data/outputs/audits/tables/规范曲线_主效应分布_data.csv",
@@ -1503,6 +1575,22 @@
     {
       "path": "data/outputs/audits/tables/原因标签组合_批次类型_data.csv",
       "sha256": "d2d6fc90e6da075ef9379c760466d50c745accd860371b8cc2e3b42e523ebc64"
+    },
+    {
+      "path": "data/outputs/audits/figures/批次出版社内对比/03_稳健性设定.svg",
+      "sha256": "6690faf012746055e533b1bbc8391e3bf2befc0d19c000006517952148b1ce16"
+    },
+    {
+      "path": "data/outputs/audits/figures/批次类型学/01_批次规模分布.png",
+      "sha256": "bbaa67f74d97b3c323e84e2279cd4d8205137d97f7f63bd59fb6f9ec4518ef0b"
+    },
+    {
+      "path": "data/outputs/audits/figures/安慰剂/01_开放获取状态.svg",
+      "sha256": "4742e741b5b513cad521a2fb2b3bb545cd07f19edea8ab716bcb35140af369af"
+    },
+    {
+      "path": "data/outputs/audits/figures/批次类型学/05_批次类型团队规模.svg",
+      "sha256": "f8e3d5a17ec8d78f87287fe9da8b0d962b2300aad44a81f8e4f067c1c0d28c4f"
     }
   ]
 }

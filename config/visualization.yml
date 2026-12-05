@@ -1,4 +1,15 @@
 palettes:
+  D:
+    primary: "#DCA7EB"
+    secondary: "#A0D0D0"
+    tertiary: "#B7F5DE"
+    accent: "#EAE936"
+    uncertain: "#D5AABE"
+    blue: "#A7C0DF"
+    neutral: "#7F7A73"
+    missing: "#D6D2CB"
+    ink: "#24343A"
+    paper: "#FFFFFF"
   B:
     primary: "#2F8F9D"
     secondary: "#D96C62"
@@ -8,7 +19,7 @@ palettes:
     neutral: "#7D898D"
     missing: "#D6D2CB"
     ink: "#24343A"
-    paper: "#FBFAF7"
+    paper: "#FFFFFF"
   C:
     primary: "#6FA35B"
     secondary: "#DE765B"
@@ -18,7 +29,7 @@ palettes:
     neutral: "#7D8983"
     missing: "#D6D2CB"
     ink: "#253432"
-    paper: "#FBFAF7"
+    paper: "#FFFFFF"
 
 auxiliary_palettes:
   viridis:

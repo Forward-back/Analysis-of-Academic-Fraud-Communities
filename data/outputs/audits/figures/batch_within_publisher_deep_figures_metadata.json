@@ -1,0 +1,72 @@
+{
+  "contract_version": "1.0",
+  "generated_on": "2026-12-05",
+  "figures": [
+    {
+      "figure_id": "05_定义与留一法",
+      "palette": "D 柔彩（丁香紫/雾蓝/藕粉）",
+      "question": "批次类型与风险差的关联在替代批次定义和逐家剔除出版社后 是否保持方向？",
+      "denominator": "主设定 2,280 篇 / 611 批 / 10 层；替代定义与留一法样本见行标签。",
+      "source_tables": ["data/outputs/audits/tables/batch_within_publisher_batch_definitions.csv", "data/outputs/audits/tables/batch_within_publisher_leave_one_publisher_out.csv"],
+      "missing_rule": "定义敏感性使用同一支持规则重算；阈值 20 与 3 日窗口支持层少， 图中标为低支持。",
+      "script": "R/39_batch_within_publisher_deep_figures.R",
+      "table_fallback": "data/outputs/audits/tables/批次内出版社对比定义留一法_data.csv",
+      "data_sha256": "c392b9877703ce8a38f1b378cf1e44a313b62c64f50009fad5821d70e98ab663",
+      "alt_text": "分面点区间图：上块为四种批次定义，下块为全样本及六种出版社留一法； 三列为出版流程、图像完整性和剽窃/署名；行标签含论文数、批次数和支持层数； 点为风险差，线段为按批次聚类 95% 区间。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/05_定义与留一法.svg",
+          "sha256": "c277b098b9c5b59365749e5aa11dd5dc437da7a36f37021e563bc9b506676941"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/05_定义与留一法.png",
+          "sha256": "82a987a1ba979695e0d3a99e433a1da669aaac1161dc935504b6fd010beacac2"
+        }
+      }
+    },
+    {
+      "figure_id": "06_剂量反应",
+      "palette": "D 柔彩（丁香紫/雾蓝/藕粉）",
+      "question": "原因族风险差是否随批次论文数单调变化， 高规模档是否回落？",
+      "denominator": "主支持样本 3,539 篇、957 批、10 个出版社×通知年层； 各组论文数见图轴。",
+      "source_tables": ["data/outputs/audits/tables/batch_within_publisher_dose_response.csv", "data/outputs/audits/tables/batch_typology_paper_labels.csv", "data/outputs/audits/tables/batch_within_publisher_year_support.csv"],
+      "missing_rule": "单篇为参照；批次规模分组基于同社同日主口径； 团队、期刊和原发表年未调整。",
+      "script": "R/39_batch_within_publisher_deep_figures.R",
+      "table_fallback": "data/outputs/audits/tables/批次内出版社对比剂量反应_data.csv",
+      "data_sha256": "f4d2f9bd5b87bd64ddd9733e07b3f162f687fb5f9ceef0fff9b0299be1ac085e",
+      "alt_text": "单面板剂量反应折线图：横轴为单篇、2-4、5-9、10-19、20+ 五组， 纵轴为相对单篇的风险差；三族点线带按批次聚类 95% 区间； 10 篇以上区域浅色底纹，20+ 端点标数值。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/06_剂量反应.svg",
+          "sha256": "97fecde6ae8cc8d5ab12fe5ba64dd33ff3724ac9e95f9b8085bb0576e6e5a59e"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/06_剂量反应.png",
+          "sha256": "06bb1e82cedf96d649a4f3b92ebbcfa4cdec1f83587e24e02ab0ea09d22a4e0b"
+        }
+      }
+    },
+    {
+      "figure_id": "07_期刊构成分解",
+      "palette": "D 柔彩（雾蓝/丁香紫）",
+      "question": "主设定的风险差有多少来自样本限制、 多少来自期刊构成调整？",
+      "denominator": "全样本 2,280 篇 / 611 批 / 282 期刊； 重叠子集 1,858 篇 / 298 批 / 47 期刊。",
+      "source_tables": "data/outputs/audits/tables/batch_within_publisher_journal_decomposition.csv",
+      "missing_rule": "期刊重叠子集只保留同时含大规模与单篇论文的期刊； 衰减分解为估计量之差，不提供差值的独立区间。",
+      "script": "R/39_batch_within_publisher_deep_figures.R",
+      "table_fallback": "data/outputs/audits/tables/批次内出版社对比期刊分解_data.csv",
+      "data_sha256": "58ee17b947e232618b5b3691194feb4d3eb915fce508f5c843eeeddd892aafbf",
+      "alt_text": "水平堆叠条：三行结果类别，横轴为向零收缩幅度； 两段分别为样本限制和期刊调整；行末标总收缩量与保留比例； 脚注给主设定到期刊 FE 的原值和 95% 区间。",
+      "outputs": {
+        "svg": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/07_期刊构成分解.svg",
+          "sha256": "0cd2010bf4bac454265ce0ce66164d0f4c37b24f788b14ff89a30851484c2c12"
+        },
+        "desktop_png": {
+          "path": "data/outputs/audits/figures/批次出版社内对比/07_期刊构成分解.png",
+          "sha256": "0eb6334dbfab24757462b98844ffe2ca966c927e6ad990c141c02e50a72beb47"
+        }
+      }
+    }
+  ]
+}

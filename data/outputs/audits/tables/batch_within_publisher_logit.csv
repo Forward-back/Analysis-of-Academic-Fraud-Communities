@@ -1,0 +1,4 @@
+"scenario","model","family","term","estimate","ci_low","ci_high","p_value","n_papers","n_mega_papers","n_singleton_papers","n_batches","n_mega_batches","n_singleton_batches","n_publishers","n_strata","events_mega","events_singleton","status","separation_flag"
+"primary","logit_publisher_year_fe","family_image_integrity","mega",0.0742535662996099,0.0432535836815496,0.127471336220459,4.07143115070249e-21,2280,1745,535,611,76,535,6,10,148,156,"estimated",TRUE
+"primary","logit_publisher_year_fe","family_plagiarism_authorship","mega",0.153729074966378,0.0794915843080049,0.297297238390032,2.62578219033783e-08,2280,1745,535,611,76,535,6,10,154,156,"estimated",FALSE
+"primary","logit_publisher_year_fe","family_publication_process","mega",31.9268327997246,18.9623101971942,53.7551934348377,8.32625397531333e-39,2280,1745,535,611,76,535,6,10,1516,154,"estimated",TRUE

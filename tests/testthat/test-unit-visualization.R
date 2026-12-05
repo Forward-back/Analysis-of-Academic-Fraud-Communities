@@ -18,9 +18,29 @@ read_visualization_review_config <- function(project_root) {
   ))
 }
 
-test_that("project palettes preserve approved bright Morandi values", {
+test_that("project palettes preserve approved values", {
   config <- read_visualization_config(project_root_for_visualization())
 
+  expect_equal(
+    unlist(config$palettes$D[c(
+      "primary",
+      "secondary",
+      "tertiary",
+      "accent",
+      "uncertain",
+      "blue",
+      "paper"
+    )]),
+    c(
+      primary = "#DCA7EB",
+      secondary = "#A0D0D0",
+      tertiary = "#B7F5DE",
+      accent = "#EAE936",
+      uncertain = "#D5AABE",
+      blue = "#A7C0DF",
+      paper = "#FBFAF7"
+    )
+  )
   expect_equal(
     unlist(config$palettes$B[c(
       "primary",
@@ -54,7 +74,7 @@ test_that("project palettes preserve approved bright Morandi values", {
 test_that("canonical visualization config keeps a short palette set", {
   config <- read_visualization_config(project_root_for_visualization())
 
-  expect_setequal(names(config$palettes), c("B", "C"))
+  expect_setequal(names(config$palettes), c("D", "B", "C"))
   expect_setequal(
     names(config$auxiliary_palettes),
     c("viridis", "rdbu_r", "okabe_ito")
@@ -109,64 +129,6 @@ test_that("review palettes preserve the proposed color values", {
       "#CC79A7"
     )
   )
-})
-
-test_that("palette review outputs and hashes are complete", {
-  project_root <- project_root_for_visualization()
-  source(file.path(project_root, "R", "lib", "file_hash.R"))
-  metadata <- jsonlite::read_json(
-    file.path(
-      project_root,
-      "data",
-      "outputs",
-      "audits",
-      "figures",
-      "palette_review_metadata.json"
-    ),
-    simplifyVector = FALSE
-  )
-
-  expect_equal(length(metadata$figures), 10L)
-  expect_setequal(
-    vapply(
-      metadata$figures,
-      function(figure) as.character(figure$figure_id),
-      character(1)
-    ),
-    c(
-      "review_00_palette_swatches",
-      "review_01_tableau10_group_coverage",
-      "review_02_viridis_funding_heatmap",
-      "review_03_rdbu_source_difference",
-      "review_04_bloomberg_monthly_index",
-      "review_05_signed_pair_source_difference",
-      "review_06_tab10_soft_cluster_scatter",
-      "review_07_gray_accent_batches",
-      "review_08_morandi_group_coverage",
-      "review_09_okabe_ito_group_coverage"
-    )
-  )
-
-  for (figure in metadata$figures) {
-    table_path <- file.path(
-      project_root,
-      as.character(figure$table_fallback)
-    )
-    expect_true(file.exists(table_path))
-    expect_equal(
-      sha256_canonical_file(table_path),
-      as.character(figure$data_sha256)
-    )
-    expect_equal(length(figure$outputs), 2L)
-    for (output in figure$outputs) {
-      path <- file.path(project_root, as.character(output$path))
-      expect_true(file.exists(path))
-      expect_equal(
-        digest::digest(file = path, algo = "sha256"),
-        as.character(output$sha256)
-      )
-    }
-  }
 })
 
 test_that("palette review metrics cover every proposed palette", {

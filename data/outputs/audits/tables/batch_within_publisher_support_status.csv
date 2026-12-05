@@ -1,0 +1,14 @@
+"metric","value"
+"publisher_year_strata",755
+"eligible_primary_strata",10
+"eligible_sensitivity_strata",16
+"eligible_primary_publishers",6
+"eligible_primary_papers",2280
+"eligible_primary_mega_papers",1745
+"eligible_primary_singleton_papers",535
+"eligible_primary_mega_batches",76
+"eligible_primary_singleton_batches",535
+"primary_min_papers_per_type",20
+"primary_min_batches_per_type",5
+"sensitivity_min_papers_per_type",10
+"sensitivity_min_batches_per_type",3

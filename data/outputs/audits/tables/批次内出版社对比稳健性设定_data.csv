@@ -1,0 +1,25 @@
+"spec_key","spec_label","family","family_label","estimate","ci_low","ci_high","n_papers","n_batches"
+"primary","主设定","family_image_integrity","图像完整性",-22.0343580712839,-26.4828093430583,-17.5859067995096,2280,611
+"primary","主设定","family_plagiarism_authorship","剽窃/署名",-20.6284178330599,-28.7742760023905,-12.4825596637293,2280,611
+"primary","主设定","family_publication_process","出版流程",56.3266118982647,49.7862631685023,62.8669606280271,2280,611
+"primary_original_year_fe","发表年 FE","family_image_integrity","图像完整性",-15.7798572656085,-20.2184664840854,-11.3412480471316,2280,611
+"primary_original_year_fe","发表年 FE","family_plagiarism_authorship","剽窃/署名",-16.9938156140891,-24.2508448456427,-9.73678638253543,2280,611
+"primary_original_year_fe","发表年 FE","family_publication_process","出版流程",51.0844733733768,44.2493915083502,57.9195552384035,2280,611
+"exclude_2023","剔 2023","family_image_integrity","图像完整性",-19.9038804806976,-24.7056273956144,-15.1021335657807,1956,535
+"exclude_2023","剔 2023","family_plagiarism_authorship","剽窃/署名",-27.7170381933394,-32.0293055017495,-23.4047708849293,1956,535
+"exclude_2023","剔 2023","family_publication_process","出版流程",55.5209883073926,49.8389052164172,61.2030713983679,1956,535
+"exclude_2025","剔 2025","family_image_integrity","图像完整性",-16.8854299383109,-21.8969763231007,-11.8738835535212,1795,468
+"exclude_2025","剔 2025","family_plagiarism_authorship","剽窃/署名",-17.9908934317298,-28.0619254406195,-7.91986142284009,1795,468
+"exclude_2025","剔 2025","family_publication_process","出版流程",61.5543961658765,54.4049840473119,68.7038082844411,1795,468
+"relaxed_support","放宽门槛","family_image_integrity","图像完整性",-23.9493851876688,-28.0007308527305,-19.898039522607,11290,815
+"relaxed_support","放宽门槛","family_plagiarism_authorship","剽窃/署名",-20.979070245023,-27.5449154362111,-14.4132250538348,11290,815
+"relaxed_support","放宽门槛","family_publication_process","出版流程",59.3295608575435,53.7950528910305,64.8640688240565,11290,815
+"journal_overlap_fe","期刊 FE","family_image_integrity","图像完整性",-7.46074058971336,-12.9616982575558,-1.95978292187095,1858,298
+"journal_overlap_fe","期刊 FE","family_plagiarism_authorship","剽窃/署名",-13.1990225271659,-19.1413561868517,-7.25668886748013,1858,298
+"journal_overlap_fe","期刊 FE","family_publication_process","出版流程",16.4156161467963,7.392522351072,25.4387099425207,1858,298
+"include_small","含小规模","family_image_integrity","图像完整性",-22.2205191518428,-27.2916293255428,-17.1494089781428,3539,957
+"include_small","含小规模","family_plagiarism_authorship","剽窃/署名",-20.4554801205892,-29.6540785272225,-11.256881713956,3539,957
+"include_small","含小规模","family_publication_process","出版流程",56.9266084442461,49.9802333612571,63.872983527235,3539,957
+"batch_equal_weight","批次等权","family_image_integrity","图像完整性",-20.8765193853155,-27.2185649886284,-14.5344737820027,,611
+"batch_equal_weight","批次等权","family_plagiarism_authorship","剽窃/署名",-25.1308951977295,-31.1309667028453,-19.1308236926137,,611
+"batch_equal_weight","批次等权","family_publication_process","出版流程",52.7946220499711,45.3483907930005,60.2408533069416,,611

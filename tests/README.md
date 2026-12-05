@@ -7,6 +7,7 @@
   缺少原始数据时自动跳过。
 
 v2 原因映射额外验证 112 标签完整覆盖、多领域关系、上下文取值、分析族来源和零未映射。
+`test-report-consistency.R` 校验 HTML 报告资产引用、图片替代文本、data.js 关键数值与冻结表一致。
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/run_unit_tests.ps1
