@@ -1,6 +1,6 @@
 {
   "contract_version": "1.0",
-  "generated_on": "2026-12-05",
+  "generated_on": "2026-12-06",
   "figures": [
     {
       "figure_id": "01_批次规模分布",
@@ -82,11 +82,11 @@
       "outputs": {
         "svg": {
           "path": "data/outputs/audits/figures/批次类型学/04_批次类型撤稿时滞.svg",
-          "sha256": "8f539658c497f6b10743d04df45f0ef85dfb3d418d5ece836f1579b70b021788"
+          "sha256": "0a776c319f7161d2d8f22d3ef8f60fca0693c10bba0d60a1b8cbde78b2aed4b1"
         },
         "desktop_png": {
           "path": "data/outputs/audits/figures/批次类型学/04_批次类型撤稿时滞.png",
-          "sha256": "2f6cda165735e9773c3596880c0fdfbd68b40d7097407419283d645214d89baf"
+          "sha256": "cfcc06c3dfd042b4dba4593afb095d27715897e3dead1ac4dcd1823566acbd79"
         }
       }
     },

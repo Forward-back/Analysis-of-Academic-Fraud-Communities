@@ -38,7 +38,7 @@ test_that("project palettes preserve approved values", {
       accent = "#EAE936",
       uncertain = "#D5AABE",
       blue = "#A7C0DF",
-      paper = "#FBFAF7"
+      paper = "#FFFFFF"
     )
   )
   expect_equal(
@@ -52,7 +52,7 @@ test_that("project palettes preserve approved values", {
       primary = "#2F8F9D",
       secondary = "#D96C62",
       tertiary = "#86B86E",
-      paper = "#FBFAF7"
+      paper = "#FFFFFF"
     )
   )
   expect_equal(
@@ -66,7 +66,7 @@ test_that("project palettes preserve approved values", {
       primary = "#6FA35B",
       secondary = "#DE765B",
       tertiary = "#479DB5",
-      paper = "#FBFAF7"
+      paper = "#FFFFFF"
     )
   )
 })

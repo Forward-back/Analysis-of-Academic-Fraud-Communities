@@ -1061,6 +1061,8 @@ write_csv_utf8(
   )]),
   lag_data_path
 )
+# Fixed seed keeps jitter positions stable across reruns.
+set.seed(20261206)
 message("building lag_plot <-"); lag_plot <- ggplot() +
   geom_polygon(
     data = lag_polygons,

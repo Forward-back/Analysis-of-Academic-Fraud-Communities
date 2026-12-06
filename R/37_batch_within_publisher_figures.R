@@ -1678,6 +1678,8 @@ make_rain_panel <- function(
   points[, y := data.table::fifelse(
     batch_group == "大规模", 2, 1
   ) - 0.18]
+  # Fixed seed keeps jitter positions stable across reruns.
+  set.seed(20261206)
   ggplot() +
     geom_polygon(
       data = polygons,
