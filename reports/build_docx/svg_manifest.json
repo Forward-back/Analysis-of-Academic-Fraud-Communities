@@ -1,0 +1,184 @@
+[
+ {
+  "i": 1,
+  "src": "data/outputs/audits/figures\\2023事件\\01_月度与治理时间线.svg",
+  "dst": "reports/build_docx/svg\\fig01.svg",
+  "w": 481.0,
+  "h": 297.0
+ },
+ {
+  "i": 2,
+  "src": "data/outputs/audits/figures\\作者位序\\01_作者位序机构位势.svg",
+  "dst": "reports/build_docx/svg\\fig02.svg",
+  "w": 481.0,
+  "h": 269.0
+ },
+ {
+  "i": 3,
+  "src": "data/outputs/audits/figures\\原因标签\\01_原因标签共现结构.svg",
+  "dst": "reports/build_docx/svg\\fig03.svg",
+  "w": 481.0,
+  "h": 368.0
+ },
+ {
+  "i": 4,
+  "src": "data/outputs/audits/figures\\原因标签\\02_原因标签批次剖面.svg",
+  "dst": "reports/build_docx/svg\\fig04.svg",
+  "w": 481.0,
+  "h": 311.0
+ },
+ {
+  "i": 5,
+  "src": "data/outputs/audits/figures\\安慰剂\\01_开放获取状态.svg",
+  "dst": "reports/build_docx/svg\\fig05.svg",
+  "w": 481.0,
+  "h": 240.0
+ },
+ {
+  "i": 6,
+  "src": "data/outputs/audits/figures\\安慰剂\\02_引用量分布.svg",
+  "dst": "reports/build_docx/svg\\fig06.svg",
+  "w": 481.0,
+  "h": 269.0
+ },
+ {
+  "i": 7,
+  "src": "data/outputs/audits/figures\\批次出版社内对比\\01_支持门槛.svg",
+  "dst": "reports/build_docx/svg\\fig07.svg",
+  "w": 481.0,
+  "h": 317.0
+ },
+ {
+  "i": 8,
+  "src": "data/outputs/audits/figures\\批次出版社内对比\\02_主效应森林图.svg",
+  "dst": "reports/build_docx/svg\\fig08.svg",
+  "w": 481.0,
+  "h": 294.0
+ },
+ {
+  "i": 9,
+  "src": "data/outputs/audits/figures\\批次出版社内对比\\03_稳健性设定.svg",
+  "dst": "reports/build_docx/svg\\fig09.svg",
+  "w": 481.0,
+  "h": 283.0
+ },
+ {
+  "i": 10,
+  "src": "data/outputs/audits/figures\\批次出版社内对比\\04_批次构成.svg",
+  "dst": "reports/build_docx/svg\\fig10.svg",
+  "w": 481.0,
+  "h": 297.0
+ },
+ {
+  "i": 11,
+  "src": "data/outputs/audits/figures\\批次出版社内对比\\05_定义与留一法.svg",
+  "dst": "reports/build_docx/svg\\fig11.svg",
+  "w": 481.0,
+  "h": 362.0
+ },
+ {
+  "i": 12,
+  "src": "data/outputs/audits/figures\\批次出版社内对比\\06_剂量反应.svg",
+  "dst": "reports/build_docx/svg\\fig12.svg",
+  "w": 481.0,
+  "h": 283.0
+ },
+ {
+  "i": 13,
+  "src": "data/outputs/audits/figures\\批次出版社内对比\\07_期刊构成分解.svg",
+  "dst": "reports/build_docx/svg\\fig13.svg",
+  "w": 481.0,
+  "h": 255.0
+ },
+ {
+  "i": 14,
+  "src": "data/outputs/audits/figures\\批次类型学\\01_批次规模分布.svg",
+  "dst": "reports/build_docx/svg\\fig14.svg",
+  "w": 467.0,
+  "h": 269.0
+ },
+ {
+  "i": 15,
+  "src": "data/outputs/audits/figures\\批次类型学\\02_批次类型时间构成.svg",
+  "dst": "reports/build_docx/svg\\fig15.svg",
+  "w": 467.0,
+  "h": 283.0
+ },
+ {
+  "i": 16,
+  "src": "data/outputs/audits/figures\\批次类型学\\03_批次类型原因族构成.svg",
+  "dst": "reports/build_docx/svg\\fig16.svg",
+  "w": 467.0,
+  "h": 255.0
+ },
+ {
+  "i": 17,
+  "src": "data/outputs/audits/figures\\批次类型学\\04_批次类型撤稿时滞.svg",
+  "dst": "reports/build_docx/svg\\fig17.svg",
+  "w": 467.0,
+  "h": 255.0
+ },
+ {
+  "i": 18,
+  "src": "data/outputs/audits/figures\\批次类型学\\05_批次类型团队规模.svg",
+  "dst": "reports/build_docx/svg\\fig18.svg",
+  "w": 467.0,
+  "h": 255.0
+ },
+ {
+  "i": 19,
+  "src": "data/outputs/audits/figures\\样本选择\\01_零对照与原因族.svg",
+  "dst": "reports/build_docx/svg\\fig19.svg",
+  "w": 481.0,
+  "h": 255.0
+ },
+ {
+  "i": 20,
+  "src": "data/outputs/audits/figures\\网络审计\\01_撤稿与对照网络.svg",
+  "dst": "reports/build_docx/svg\\fig20.svg",
+  "w": 481.0,
+  "h": 283.0
+ },
+ {
+  "i": 21,
+  "src": "data/outputs/audits/figures\\规范曲线\\01_主效应跨规格分布.svg",
+  "dst": "reports/build_docx/svg\\fig21.svg",
+  "w": 467.0,
+  "h": 340.0
+ },
+ {
+  "i": 22,
+  "src": "data/outputs/audits/figures\\规范曲线\\02_跨层级合作规范曲线.svg",
+  "dst": "reports/build_docx/svg\\fig22.svg",
+  "w": 467.0,
+  "h": 269.0
+ },
+ {
+  "i": 23,
+  "src": "data/outputs/audits/figures\\资助审计\\01_同源资助覆盖对比.svg",
+  "dst": "reports/build_docx/svg\\fig23.svg",
+  "w": 481.0,
+  "h": 269.0
+ },
+ {
+  "i": 24,
+  "src": "data/outputs/audits/figures\\资助审计\\02_资助来源一致性.svg",
+  "dst": "reports/build_docx/svg\\fig24.svg",
+  "w": 481.0,
+  "h": 240.0
+ },
+ {
+  "i": 25,
+  "src": "data/outputs/audits/figures\\资助审计\\03_官方核验状态.svg",
+  "dst": "reports/build_docx/svg\\fig25.svg",
+  "w": 481.0,
+  "h": 226.0
+ },
+ {
+  "i": 26,
+  "src": "data/outputs/audits/figures\\资助审计\\04_全样本资助记录覆盖.svg",
+  "dst": "reports/build_docx/svg\\fig26.svg",
+  "w": 481.0,
+  "h": 255.0
+ }
+]

@@ -19,7 +19,7 @@
   --d-ink: #24343A;
   --serif: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "STSong", "Iowan Old Style", Palatino, Georgia, serif;
   --mono: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", "PingFang SC", monospace;
-  --railw: 420px;
+  --railw: 460px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }

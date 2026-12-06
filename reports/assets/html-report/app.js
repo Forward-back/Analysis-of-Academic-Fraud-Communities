@@ -152,7 +152,7 @@
   let dashCtx = null, dashW = 0, dashH = 0, dashRaf = 0, dashT = 0;
   let dashStateKey = "summary";
   let dashNodes = [];
-  const dashPalette = { summary: "#1f6f78", methods: "#7b4f8a", event: "#7b4f8a", network: "#1f6f78", batch: "#A7C0DF", within: "#DCA7EB", coda: "#7b4f8a", extra: "#A0D0D0", limits: "#D5AABE", close: "#1f6f78", data: "#1f6f78" };
+  const dashPalette = { summary: "#1f6f78", methods: "#7b4f8a", event: "#7b4f8a", network: "#1f6f78", batch: "#A7C0DF", within: "#DCA7EB", paper: "#D5AABE", coda: "#7b4f8a", extra: "#A0D0D0", limits: "#D5AABE", close: "#1f6f78", data: "#1f6f78", appendix: "#1f6f78", credits: "#7b4f8a" };
 
   function resetDash() {
     if (!dashCanvas) return;
@@ -163,12 +163,16 @@
     dashCanvas.height = Math.round(dashH * dpr);
     dashCtx = dashCanvas.getContext("2d");
     dashCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    dashNodes = Array.from({ length: 78 }, (_, i) => ({
-      x: 22 + (i % 13) * ((dashW - 44) / 12),
-      y: 150 + Math.floor(i / 13) * ((dashH - 330) / 5) + (Math.random() - 0.5) * 28,
-      r: 1.1 + Math.random() * 1.8,
-      ph: Math.random() * Math.PI * 2
-    }));
+    dashNodes = Array.from({ length: 110 }, (_, i) => {
+      const col = i % 11;
+      const row = Math.floor(i / 11);
+      return {
+        x: 22 + col * ((dashW - 44) / 10) + Math.sin(i * 1.7) * 7,
+        y: 170 + row * ((dashH - 330) / 9) + Math.cos(i * 2.3) * 9,
+        r: 0.8 + (i % 5) * 0.22,
+        ph: i * 0.63
+      };
+    });
   }
   function drawDash(ts) {
     if (!dashCtx) return;
@@ -177,86 +181,367 @@
     ctx.clearRect(0, 0, dashW, dashH);
     const accent = dashPalette[dashStateKey] || "#1f6f78";
     const t = reduced ? 0 : dashT / 1000;
-    ctx.lineWidth = 0.6;
+    ctx.lineWidth = 0.5;
     for (let i = 0; i < dashNodes.length; i++) {
       const a = dashNodes[i];
       for (let j = i + 1; j < dashNodes.length; j++) {
         const b = dashNodes[j];
         const d = Math.hypot(a.x - b.x, a.y - b.y);
-        if (d < 72) {
-          ctx.strokeStyle = "rgba(31,111,120," + (0.055 * (1 - d / 72)).toFixed(3) + ")";
+        if (d < 58) {
+          ctx.strokeStyle = "rgba(31,111,120," + (0.028 * (1 - d / 58)).toFixed(3) + ")";
           ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
         }
       }
       ctx.beginPath();
-      ctx.fillStyle = accent + "66";
-      ctx.arc(a.x, a.y + Math.sin(t + a.ph) * 2, a.r, 0, Math.PI * 2);
+      ctx.fillStyle = accent + "3d";
+      ctx.arc(a.x, a.y + Math.sin(t * 0.6 + a.ph) * 1.6, a.r, 0, Math.PI * 2);
       ctx.fill();
-    }
-    const n = dashNodes[Math.floor((t * 8) % dashNodes.length)];
-    if (n) {
-      ctx.beginPath(); ctx.strokeStyle = accent + "88"; ctx.lineWidth = 1;
-      ctx.arc(n.x, n.y, 8 + 2 * Math.sin(t * 2), 0, Math.PI * 2); ctx.stroke();
     }
   }
   function loopDash(ts) {
-    if (!dashRail || !dashRail.classList.contains("on")) { dashRaf = 0; return; }
+    if (!dashCtx || !dashRail || !dashRail.classList.contains("on")) { dashRaf = 0; return; }
     drawDash(ts);
     if (!reduced) dashRaf = requestAnimationFrame(loopDash);
   }
   function startDash() {
+    if (!dashCtx) return;
     if (reduced) { drawDash(0); return; }
     if (!dashRaf) dashRaf = requestAnimationFrame(loopDash);
   }
 
   /* ---------------- dashboard HTML ---------------- */
-  function miniSvg(series, accent) {
-    if (!series || !series.length) return "";
-    const w = 340, h = 92, pad = 8;
-    const xs = series.map(d => Number(d[0])), ys = series.map(d => Number(d[1]));
-    const xmin = Math.min(...xs), xmax = Math.max(...xs);
-    const ymin = Math.min(0, ...ys), ymax = Math.max(...ys);
-    const X = v => pad + (v - xmin) / ((xmax - xmin) || 1) * (w - pad * 2);
-    const Y = v => pad + (1 - (v - ymin) / ((ymax - ymin) || 1)) * (h - pad * 2);
-    const pts = series.map(d => X(Number(d[0])) + "," + Y(Number(d[1]))).join(" ");
-    const zero = ys.some(v => v < 0) ? `<line x1="${pad}" y1="${Y(0)}" x2="${w - pad}" y2="${Y(0)}" stroke="#dbe2e8" stroke-width="1"/>` : "";
-    const dots = series.map(d => `<circle cx="${X(Number(d[0]))}" cy="${Y(Number(d[1]))}" r="2.2" fill="${accent}"/>`).join("");
-    return `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="迷你趋势图">${zero}<polyline points="${pts}" fill="none" stroke="${accent}" stroke-width="1.6"/>${dots}</svg>`;
+  const MOD = window.MODULE_DATA || {};
+  const DASH_FONT = "Menlo, Consolas, monospace";
+  const DASH_C = {
+    ink: "#0d1f2a", inkMd: "#435666", inkLo: "#5f7080",
+    line: "#dbe2e8", lineLo: "#edf1f5",
+    accent: "#1f6f78", accent2: "#7b4f8a", neg: "#b0445a",
+    blue: "#A7C0DF", pink: "#DCA7EB", mint: "#A0D0D0"
+  };
+
+  function dashText(x, y, text, size, fill, anchor, family) {
+    return `<text x="${x}" y="${y}" text-anchor="${anchor || "start"}" font-size="${(size * 1.22).toFixed(1)}" fill="${fill}" font-family="${family || DASH_FONT}">${escapeHtml(text)}</text>`;
   }
-  function renderDash(key) {
+
+  function dashSvg(w, h, label, body) {
+    return `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${escapeHtml(label)}">${body}</svg>`;
+  }
+
+  function anchorTrend(a) {
+    const rows = (a.series === "yearTotals" ? (D.yearTotals || []).map(row => ({ m: String(row.y), p: row.p })) : (D.monthly2023 || [])).slice();
+    if (rows.length < 2) return "";
+    const W = 400, H = 380, L = 8, R = 8, T = 26, B = 44;
+    const vals = rows.map(row => Number(row.p));
+    const max = Math.max(...vals) * 1.12 || 1;
+    const base = H - B;
+    const X = i => L + (i / (rows.length - 1)) * (W - L - R);
+    const Y = v => base - (v / max) * (H - T - B);
+    let body = "";
+    [0, 0.5, 1].forEach(k => {
+      const y = Y(max * k);
+      body += `<line x1="${L}" y1="${y.toFixed(1)}" x2="${W - R}" y2="${y.toFixed(1)}" stroke="${DASH_C.lineLo}" stroke-width="1"/>`;
+    });
+    const step = 6;
+    for (let x = L; x <= W - R + 0.01; x += step) {
+      const t = (x - L) / (W - L - R) * (rows.length - 1);
+      const i0 = Math.floor(t);
+      const i1 = Math.min(rows.length - 1, i0 + 1);
+      const k = t - i0;
+      const v = vals[i0] + (vals[i1] - vals[i0]) * k;
+      const y = Y(v);
+      for (let gy = base; gy >= y - 0.01; gy -= step) {
+        body += `<circle cx="${x.toFixed(1)}" cy="${gy.toFixed(1)}" r="1.05" fill="${DASH_C.accent}" opacity=".34"/>`;
+      }
+    }
+    const path = vals.map((v, i) => `${i ? "L" : "M"}${X(i).toFixed(1)} ${Y(v).toFixed(1)}`).join("");
+    body += `<path d="${path}" fill="none" stroke="${DASH_C.ink}" stroke-width="1.35" stroke-dasharray="3.5 2.5" stroke-linejoin="round"/>`;
+    const peakIndex = vals.indexOf(Math.max(...vals));
+    const px = X(peakIndex), py = Y(vals[peakIndex]);
+    body += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="3.2" fill="${DASH_C.accent}" stroke="#fff" stroke-width="1.3"/>`;
+    body += dashText(px > W - 90 ? px - 7 : px + 7, py - 8, `${rows[peakIndex].m} ${fmt(vals[peakIndex])}`, 9, DASH_C.inkMd, px > W - 90 ? "end" : "start");
+    [0, Math.floor((rows.length - 1) / 2), rows.length - 1].forEach((i, idx) => {
+      const anchor = idx === 0 ? "start" : idx === 2 ? "end" : "middle";
+      body += dashText(X(i), H - 12, rows[i].m, 9, DASH_C.inkLo, anchor);
+    });
+    return dashSvg(W, H, a.title + "迷你图", body);
+  }
+
+  function anchorBars(a) {
+    const items = (a.items || []).slice();
+    if (!items.length) return "";
+    const W = 400, L = 82, R = 122, T = 14;
+    const H = 400;
+    const rowH = (H - T - 12) / items.length;
+    const max = Math.max(...items.map(item => Math.max(0, Number(item.value) || 0))) || 1;
+    let body = "";
+    items.forEach((item, i) => {
+      const y = T + (i + 0.5) * rowH;
+      const value = Math.max(0, Number(item.value) || 0);
+      const barW = Math.max(2, value / max * (W - L - R));
+      body += `<line x1="${L}" y1="${y + 28}" x2="${W - R}" y2="${y + 28}" stroke="${DASH_C.lineLo}" stroke-width="1"/>`;
+      body += `<rect x="${L}" y="${y + 12}" width="${(W - L - R).toFixed(1)}" height="16" fill="${DASH_C.lineLo}"/>`;
+      body += `<rect x="${L}" y="${y + 12}" width="${barW.toFixed(1)}" height="16" fill="${i === 0 ? DASH_C.accent : i === 1 ? DASH_C.accent2 : DASH_C.mint}" opacity=".72"/>`;
+      body += dashText(L - 8, y + 27, item.label, 10.5, DASH_C.ink, "end", "Noto Serif CJK SC, Songti SC, serif");
+      body += dashText(W - 4, y + 27, item.display || fmt(value), 9.5, DASH_C.inkMd, "end");
+    });
+    return dashSvg(W, H, a.title + "条形图", body);
+  }
+
+  function anchorFunnel(a) {
+    return anchorBars(a);
+  }
+
+  function anchorCI(a) {
+    const items = (a.items || []).slice();
+    if (!items.length) return "";
+    const W = 400, H = 360, L = 92, R = 66, T = 34;
+    const lo = Math.min(0, ...items.map(item => Number(item.lo)));
+    const hi = Math.max(0, ...items.map(item => Number(item.hi)));
+    const pad = (hi - lo) * 0.15 || 1;
+    const min = lo - pad, max = hi + pad;
+    const X = v => L + (v - min) / (max - min) * (W - L - R);
+    let body = "";
+    [0].concat(items.map(item => item.est)).forEach(v => {
+      body += `<line x1="${X(v).toFixed(1)}" y1="${T - 6}" x2="${X(v).toFixed(1)}" y2="${H - 28}" stroke="${v === 0 ? DASH_C.inkLo : DASH_C.lineLo}" stroke-width="${v === 0 ? 1 : 0.8}" stroke-dasharray="${v === 0 ? "0" : "3 3"}"/>`;
+    });
+    items.forEach((item, i) => {
+      const y = T + 44 + i * ((H - T - 100) / Math.max(1, items.length - 1));
+      body += dashText(L - 8, y + 4, item.label, 10.5, DASH_C.ink, "end", "Noto Serif CJK SC, Songti SC, serif");
+      body += `<line x1="${X(item.lo).toFixed(1)}" y1="${y}" x2="${X(item.hi).toFixed(1)}" y2="${y}" stroke="${item.color || DASH_C.accent}" stroke-width="2" opacity=".7"/>`;
+      body += `<circle cx="${X(item.est).toFixed(1)}" cy="${y}" r="3.6" fill="${item.color || DASH_C.accent}" stroke="#fff" stroke-width="1.2"/>`;
+      body += dashText(W - 4, y + 4, `${item.est > 0 ? "+" : ""}${Number(item.est).toFixed(1)}`, 9.5, DASH_C.inkMd, "end");
+    });
+    const zero = dashText(X(0), H - 8, "0", 9, DASH_C.inkLo, "middle");
+    body += zero;
+    return dashSvg(W, H, a.title + "区间图", body);
+  }
+
+  function anchorNetwork(a) {
+    const n = D.network || { raw: [8.13, 170.73], per1000: [15.71, 16.25] };
+    const raw = n.raw || [8.13, 170.73];
+    const norm = n.per1000 || [15.71, 16.25];
+    const W = 400, H = 380;
+    const L = 92, R = 58;
+    let body = "";
+    body += dashText(L, 16, "观察 / 零模型（对数）", 9.5, DASH_C.inkLo);
+    const rawMin = 1, rawMax = 220;
+    const RX = v => L + Math.log10(Math.max(1, v)) / Math.log10(rawMax) * (W - L - R);
+    [1, 10, 100].forEach(v => {
+      body += `<line x1="${RX(v).toFixed(1)}" y1="26" x2="${RX(v).toFixed(1)}" y2="146" stroke="${DASH_C.lineLo}" stroke-width="1"/>`;
+      body += dashText(RX(v), 160, fmt(v) + "×", 8.5, DASH_C.inkLo, "middle");
+    });
+    ["撤稿网络", "非撤稿对照"].forEach((label, i) => {
+      const y = 58 + i * 42;
+      const v = Number(raw[i]);
+      body += dashText(L - 8, y + 3, label, 10, DASH_C.ink, "end", "Noto Serif CJK SC, Songti SC, serif");
+      body += `<line x1="${RX(1).toFixed(1)}" y1="${y}" x2="${RX(v).toFixed(1)}" y2="${y}" stroke="${DASH_C.line}" stroke-width="1.2"/>`;
+      body += `<circle cx="${RX(v).toFixed(1)}" cy="${y}" r="3.8" fill="${i === 0 ? DASH_C.accent : DASH_C.blue}" stroke="${DASH_C.ink}" stroke-width=".45"/>`;
+      body += dashText(RX(v) + 7, y - 7, v.toFixed(2) + "×", 9.5, DASH_C.inkMd, "start");
+    });
+    body += dashText(L, 214, "每千作者对超额", 9.5, DASH_C.inkLo);
+    const NX = v => L + Math.max(0, Number(v)) / 20 * (W - L - R);
+    [0, 5, 10, 15, 20].forEach(v => {
+      body += `<line x1="${NX(v).toFixed(1)}" y1="226" x2="${NX(v).toFixed(1)}" y2="340" stroke="${DASH_C.lineLo}" stroke-width="1"/>`;
+      body += dashText(NX(v), 356, fmt(v), 8.5, DASH_C.inkLo, "middle");
+    });
+    ["撤稿网络", "非撤稿对照"].forEach((label, i) => {
+      const y = 246 + i * 38;
+      const v = Number(norm[i]);
+      body += dashText(L - 8, y + 3, label, 10, DASH_C.ink, "end", "Noto Serif CJK SC, Songti SC, serif");
+      body += `<line x1="${NX(0).toFixed(1)}" y1="${y}" x2="${NX(v).toFixed(1)}" y2="${y}" stroke="${DASH_C.line}" stroke-width="1.2"/>`;
+      body += `<circle cx="${NX(v).toFixed(1)}" cy="${y}" r="3.8" fill="${i === 0 ? DASH_C.accent : DASH_C.blue}" stroke="${DASH_C.ink}" stroke-width=".45"/>`;
+      body += dashText(NX(v) + 7, y - 7, v.toFixed(2), 9.5, DASH_C.inkMd, "start");
+    });
+    return dashSvg(W, H, a.title + "对比图", body);
+  }
+
+  function anchorLayers(a) {
+    let items = a.items || [];
+    if (a.source === "decisions") {
+      items = (MOD.decisions || []).map(item => ({
+        label: item.id, value: item.verdict,
+        note: item.level === "main" ? "主" : item.level === "secondary" ? "次" : "边界"
+      }));
+    } else if (a.source === "triggers") {
+      items = (MOD.triggers || []).map(item => ({
+        label: item.id, value: item.current,
+        note: item.status === "watch" ? "关注" : "正常"
+      }));
+    }
+    items = items.slice(0, 6);
+    if (!items.length) return "";
+    return `<div class="da-layers${items.length <= 3 ? " few" : ""}">` + items.map((item, i) =>
+      `<div class="da-layer">` +
+      `<span class="dl-no">${String(i + 1).padStart(2, "0")}</span>` +
+      `<span class="dl-label">${escapeHtml(item.label)}</span>` +
+      `<span class="dl-value">${escapeHtml(item.value)}</span>` +
+      `<span class="dl-note">${escapeHtml(item.note || "")}</span>` +
+      `</div>`
+    ).join("") + `</div>`;
+  }
+
+  function anchorGridItems(a) {
+    if (a.source === "decisions") {
+      return ((MOD.decisions || []).slice(0, 6).map(item => ({
+        label: item.id, value: item.verdict,
+        note: item.level === "main" ? "主" : item.level === "secondary" ? "次" : "边界",
+        tone: item.verdict === "支持" ? "pos" : item.verdict === "负结果成立" ? "neg" : "on"
+      })));
+    }
+    if (a.source === "triggers") {
+      return ((MOD.triggers || []).slice(0, 6).map(item => ({
+        label: item.id, value: item.current,
+        note: item.status === "watch" ? "关注" : "正常",
+        tone: item.status === "watch" ? "on" : "pos"
+      })));
+    }
+    if (a.source === "evidence") {
+      return ((MOD.evidence || []).slice(0, 16).map(item => ({
+        label: item.id, value: item.label, note: "", tone: "on"
+      })));
+    }
+    return (a.items || []).slice();
+  }
+
+  function anchorGrid(a) {
+    const items = anchorGridItems(a);
+    if (!items.length) return "";
+    const cols = a.cols || 3;
+    const rows = Math.ceil(items.length / cols);
+    const gap = 3;
+    const W = 400;
+    const cellW = (W - gap * (cols - 1)) / cols;
+    const cellH = items.length > 8 ? (cols >= 4 ? 84 : 62) : 150;
+    const H = rows * cellH + (rows - 1) * gap;
+    let body = "";
+    items.forEach((item, i) => {
+      const col = i % cols;
+      const row = Math.floor(i / cols);
+      const x = col * (cellW + gap);
+      const y = row * (cellH + gap);
+      const fill = item.tone === "pos" ? "rgba(31,111,120,.1)" : item.tone === "neg" ? "rgba(176,68,90,.1)" : "rgba(123,79,138,.1)";
+      body += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${cellW.toFixed(1)}" height="${cellH}" rx="2" fill="${fill}" stroke="${DASH_C.lineLo}" stroke-width="1"/>`;
+      body += dashText(x + 6, y + (items.length > 8 ? 14 : 18), item.label, 9, DASH_C.inkMd, "start", "Noto Serif CJK SC, Songti SC, serif");
+      if (item.value) {
+        const maxChars = items.length > 8 ? 9 : 12;
+        const first = item.value.length > maxChars ? item.value.slice(0, maxChars) : item.value;
+        const rest = item.value.length > maxChars ? item.value.slice(maxChars) : "";
+        body += dashText(x + 6, y + (items.length > 8 ? 34 : 42), first, items.length > 8 ? 9 : 10, DASH_C.ink, "start", "Noto Serif CJK SC, Songti SC, serif");
+        if (rest) body += dashText(x + 6, y + (items.length > 8 ? 46 : 56), rest.slice(0, maxChars), items.length > 8 ? 9 : 10, DASH_C.ink, "start", "Noto Serif CJK SC, Songti SC, serif");
+      }
+    });
+    return dashSvg(W, H, a.title + "矩阵", body);
+  }
+
+  function anchorPaperGrid(a) {
+    const effects = ((MOD.paperLayer || {}).effects || []);
+    if (effects.length !== 12) return "";
+    const outcomes = ["跨层级", "跨省", "国际", "正距离"];
+    const families = ["出版流程", "图像完整性", "剽窃/署名"];
+    const W = 400, H = 400, left = 68, top = 44;
+    const cellW = (W - left - 4) / 4;
+    const cellH = 100;
+    let body = "";
+    outcomes.forEach((label, i) => {
+      body += dashText(left + i * cellW + cellW / 2, 14, label, 9, DASH_C.inkLo, "middle", "Noto Serif CJK SC, Songti SC, serif");
+    });
+    families.forEach((family, row) => {
+      body += dashText(left - 8, top + row * cellH + 27, family, 9.5, DASH_C.ink, "end", "Noto Serif CJK SC, Songti SC, serif");
+      outcomes.forEach((outcome, col) => {
+        const item = effects.find(effect => effect.familyLabel === family && effect.outcomeLabel.indexOf(outcome.slice(0, 2)) >= 0) || effects[row * 4 + col];
+        const x = left + col * cellW;
+        const y = top + row * cellH;
+        const fill = item.or > 1 ? "rgba(123,79,138,.16)" : "rgba(31,111,120,.13)";
+        body += `<rect x="${x.toFixed(1)}" y="${y}" width="${(cellW - 4).toFixed(1)}" height="${cellH - 4}" rx="2" fill="${fill}" stroke="${DASH_C.lineLo}" stroke-width="1"/>`;
+        body += dashText(x + (cellW - 4) / 2, y + cellH / 2 - 2, Number(item.or).toFixed(2), 12, DASH_C.ink, "middle");
+        body += dashText(x + (cellW - 4) / 2, y + cellH / 2 + 14, item.lo.toFixed(2) + "–" + item.hi.toFixed(2), 8, DASH_C.inkLo, "middle");
+      });
+    });
+    return dashSvg(W, H, a.title + "矩阵", body);
+  }
+
+  function renderAnchor(st) {
+    const a = st.anchor;
+    if (!a) return "";
+    let body = "";
+    if (a.kind === "layers") body = anchorLayers(a);
+    else if (a.kind === "trend") body = anchorTrend(a);
+    else if (a.kind === "ci") body = anchorCI(a);
+    else if (a.kind === "network") body = anchorNetwork(a);
+    else if (a.kind === "grid" && a.source === "paper_effects") body = anchorPaperGrid(a);
+    else if (a.kind === "grid") body = anchorGrid(a);
+    else if (a.kind === "funnel") body = anchorFunnel(a);
+    else body = anchorBars(a);
+    return `<div class="dash-anchor">
+      <div class="da-head"><span>${escapeHtml(a.title || "")}</span><span>${escapeHtml(a.unit || "")}</span></div>
+      <div class="da-body">${body}</div>
+      <div class="da-big"><span class="v">${escapeHtml(a.big || "")}</span><span class="c">${escapeHtml(a.bigLabel || "")}</span></div>
+      ${a.read ? `<div class="da-read">${escapeHtml(a.read)}</div>` : ""}
+    </div>`;
+  }
+
+  function renderMetrics(st) {
+    const metrics = (st.metrics || []).slice(0, 4);
+    if (!metrics.length) return "";
+    return `<div class="dash-metrics" role="list">` + metrics.map(item =>
+      `<div class="dash-metric" role="listitem"><span class="v">${escapeHtml(item.v)}</span><span class="l">${escapeHtml(item.l)}</span></div>`
+    ).join("") + `</div>`;
+  }
+
+  function renderGlyphs(st) {
+    const glyphs = (st.glyphs || []).slice(0, 8);
+    if (!glyphs.length) return "";
+    const toneClass = tone => ["pos", "neg", "on", "muted"].includes(tone) ? tone : "on";
+    return `<div class="dash-glyphs" role="list" aria-label="本节符号">` + glyphs.map(item =>
+      `<span class="dg-item ${toneClass(item.tone)}" role="listitem"><span class="dg-sym">${escapeHtml(item.sym)}</span><span class="dg-label">${escapeHtml(item.label)}</span></span>`
+    ).join("") + `</div>`;
+  }
+
+  function renderQA(st) {
+    if (!st.question && !st.answer) return "";
+    return `<div class="dash-qa">
+      ${st.question ? `<p class="dq-q"><span>Q</span>${escapeHtml(st.question)}</p>` : ""}
+      ${st.answer ? `<p class="dq-a"><span>A</span>${escapeHtml(st.answer)}</p>` : ""}
+    </div>`;
+  }
+
+  function renderDash(key, sectionId) {
     dashStateKey = key;
     const st = DASH[key];
     if (!st) return;
-    const accent = dashPalette[key] || "#1f6f78";
-    const mini = st.mini;
-    const last = st.big != null ? st.big : (mini && mini.series && mini.series.length ? mini.series[mini.series.length - 1][1] : "");
-    const stages = Array.from({ length: 6 }, (_, i) => {
-      const wins = { summary: 0, data: 0, methods: 1, event: 2, batch: 3, within: 4, network: 5, extra: 5, limits: 5, close: 5, coda: 5, appendix: 5 };
-      return `<span class="${i === (wins[key] || 0) ? "on" : ""}"></span>`;
-    }).join("");
-    const metrics = (st.metrics || []).map(m => `<div class="dash-metric"><div class="v">${m.v}</div><div class="l">${m.l}</div></div>`).join("");
-    const badgeHtml = st.badge ? `<div class="dash-badge">${st.badge}</div>` : "";
-    const metricsHtml = metrics ? `<div class="dash-metrics">${metrics}</div>` : "";
-    const srcHtml = st.source ? `<button class="dash-src" type="button">来源与口径 · ${st.source}</button>` : "";
-    const miniHtml = mini ? `
-        <div class="dash-mini">
-          <div class="dash-mini-title">${mini.title || ""}${mini.unit ? "（" + mini.unit + "）" : ""}</div>
-          <div class="dash-mini-big">${typeof last === "number" ? fmt(last) : last}</div>
-          ${miniSvg(mini.series, accent)}
-          <div class="dash-mini-read">${mini.note || ""} · 当前章节</div>
-        </div>` : "";
+    const groupIndex = Math.max(0, railGroups.findIndex(g => g.ids.includes(sectionId)));
+    const progress = railGroups.length > 1 ? (groupIndex / (railGroups.length - 1)) * 100 : 0;
+    const evidence = (st.evidence || []).map(id =>
+      `<a class="dash-ev" href="#ev-${id}">${id}</a>`
+    ).join("");
+    const evidenceHtml = evidence ? `<div class="dash-evidence"><span>证据</span>${evidence}</div>` : "";
     $("#dash-html").innerHTML = `
       <div class="dash-top">
-        ${badgeHtml}
-        <div class="dash-title">${st.title}</div>
-        <div class="dash-stage">${st.stage}</div>
-        <div class="dash-stages" role="list">${stages}</div>
+        <div class="dash-eyebrow"><span>${escapeHtml(st.index || "")}</span><span>${escapeHtml(st.chapter || "")}</span></div>
+        <div class="dash-progress"><span style="width:${progress.toFixed(1)}%"></span></div>
+        <div class="dash-headline">
+          <span class="dash-role-chip">${escapeHtml(st.role || "")}</span>
+          <span class="dash-verdict ${escapeHtml(st.tone || "")}">${escapeHtml(st.verdict || "")}</span>
+        </div>
+        <div class="dash-title">${escapeHtml(st.title || "")}</div>
+        <div class="dash-stage">${escapeHtml(st.stage || "")}</div>
       </div>
-      <div class="dash-spacer" aria-hidden="true"></div>
-      <div class="dash-bottom">${miniHtml}${metricsHtml}${srcHtml}
+      ${renderAnchor(st)}
+      ${renderQA(st)}
+      <div class="dash-bottom">
+        ${renderMetrics(st)}
+        ${renderGlyphs(st)}
+        <div class="dash-denom"><span>分母</span><b>${escapeHtml(st.denom || "")}</b></div>
+        ${evidenceHtml}
+        ${st.source ? `<button class="dash-src" type="button">来源与口径 · ${escapeHtml(st.source)}</button>` : ""}
+        <div class="dash-freeze">数据冻结 2026-12-05 · 个人研究项目</div>
       </div>`;
     const b = $("#dash-html .dash-src");
-    if (b) b.addEventListener("click", () => openDrill(st.badge + " · " + st.title, st.source, "面板指标来自冻结审计表；以报告正文与表后备为准。"));
+    if (b) b.addEventListener("click", () => openDrill(
+      (st.verdict || st.title) + " · " + st.title,
+      "<p>" + escapeHtml(st.question) + "</p><p>" + escapeHtml(st.answer) + "</p><p class=\"drill-note\">边界：" + escapeHtml(st.boundary) + "</p>",
+      "来源：" + st.source
+    ));
     if (reduced) drawDash(0);
   }
 
@@ -540,7 +825,8 @@
     { label: "批次", ids: ["sec-batch"], badge: "6,794" },
     { label: "社内", ids: ["sec-within"], badge: "2,280" },
     { label: "网络", ids: ["sec-network"], badge: "8.1×" },
-    { label: "边界", ids: ["sec-limits", "sec-close", "sec-coda", "sec-extra", "sec-appendix", "sec-credits"], badge: "边界" }
+    { label: "论文", ids: ["sec-paper"], badge: "55.7%" },
+    { label: "判断", ids: ["sec-judgment", "sec-close", "sec-coda", "sec-extra", "sec-appendix", "sec-credits"], badge: "E01–E16" }
   ];
   const track = $("#era-track");
   railGroups.forEach((g, i) => {
@@ -562,7 +848,7 @@
     $$(".era-seg", track).forEach((s, i) => s.classList.toggle("on", i === group));
     if (badgeEl) badgeEl.textContent = railGroups[group].badge;
     const key = SECTION_TO_DASH[id];
-    if (key) renderDash(key);
+    if (key) renderDash(key, id);
   }
   const sections = $$("main section[id]");
   if ("IntersectionObserver" in window) {
@@ -604,14 +890,47 @@
   }
 
   /* ---------------- bootstrap ---------------- */
+  window.ReportKit = {
+    svg, fmt, escapeHtml, showTip, hideTip, openDrill, openFigure, scrollToId,
+    reduced,
+    colors: {
+      ink: "#24343A",
+      inkMid: "#435666",
+      inkLo: "#5f7080",
+      line: "#dbe2e8",
+      lineLo: "#edf1f5",
+      accent: "#1f6f78",
+      accent2: "#7b4f8a",
+      neg: "#b0445a",
+      pink: "#DCA7EB",
+      teal: "#A0D0D0",
+      blue: "#A7C0DF",
+      rose: "#D5AABE",
+      yellow: "#EAE936"
+    }
+  };
+  function initModules() {
+    const modules = window.ReportCharts || {};
+    Object.keys(modules).forEach(name => {
+      const mod = modules[name];
+      if (!mod || typeof mod.init !== "function") return;
+      try {
+        mod.init(window.MODULE_DATA || {}, window.ReportKit);
+      } catch (err) {
+        if (window.console && console.error) console.error("report module failed:", name, err);
+      }
+    });
+  }
+
   function boot() {
     initLeafScenes();
     resetDash(); startDash();
-    renderDash("summary");
+    renderDash("summary", "sec-summary");
     renderEventChart();
     renderBatchSizeChart();
     renderNetworkChart("raw");
     renderSupport();
+    initModules();
     if (reduced) {
       if (eraRail) eraRail.classList.add("on");
       if (dashRail) dashRail.classList.add("on");

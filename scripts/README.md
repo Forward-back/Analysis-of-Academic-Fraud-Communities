@@ -51,6 +51,7 @@
 | `run_p0_closure.R` | P0 收口六项：Firth、族分层零模型、资助身份、overlap、主表冻结 |
 | `run_crossref_denominators.R` / `.ps1` | 2023 高频期刊 Crossref 年度分母 |
 | `run_event_2023.R` | 2023 本地事件构成拆解 |
+| `build_report_modules.R` | 从冻结表生成报告交互模块 `module-data.js` |
 | `run_event_2023_external_evidence.R` | 外部治理来源、声明、时间线和反事实边界 |
 | `run_funding_sample_coverage.R` | 资助样本冻结、OpenAlex 覆盖和项目复用 |
 | `run_fetch_openalex_funders.R` | OpenAlex 资助机构名称解析 |

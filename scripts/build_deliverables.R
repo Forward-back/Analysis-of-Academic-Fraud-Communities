@@ -147,3 +147,8 @@ for (path in c(app_source, report_source)) {
 
 copy_generated_tree(app_source, app_destination, "application data")
 copy_generated_tree(report_source, report_destination, "report figures")
+
+module_builder <- file.path(project_root, "scripts", "build_report_modules.R")
+if (file.exists(module_builder)) {
+  source(module_builder, local = new.env())
+}

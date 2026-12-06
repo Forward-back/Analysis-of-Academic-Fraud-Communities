@@ -289,99 +289,466 @@ window.FIGURES = {
 
 window.DASH_STATES = {
   summary: {
-    badge: "24,974",
-    big: "24,974",
-    title: "中国大陆撤稿论文",
-    stage: "总样本",
-    metrics: [{ v: "6,794", l: "同社同日批次" }, { v: "2023", l: "治理事件" }],
-    mini: { title: "年度撤稿论文", unit: "篇", series: REPORT_DATA.yearTotals.map(x => [x.y, x.p]), note: "2012–2025" },
-    source: "P0/P1 冻结样本；2026-12"
+    index: "01 / 08", chapter: "结论", role: "总览",
+    title: "中国大陆撤稿论文", stage: "2012–2025 · 个人研究项目",
+    question: "2023 年的峰值，是出版社治理事件，还是普遍不端率上升？",
+    answer: "峰值由同社同日批次到达；网络结构不给撤稿特异信号；两条线可以并存。",
+    boundary: "因果、责任排名、国家不端率，超出这组数据能回答的范围。",
+    verdict: "双主线成立", tone: "support",
+    denom: "24,974 篇 · 6,794 批",
+    evidence: ["E01", "E02", "E11"],
+    source: "P0/P1 冻结样本"
   },
   data: {
-    badge: "22,198",
-    big: "22,198",
-    title: "有匹配对照的案例",
-    stage: "样本流",
-    metrics: [{ v: "44,287", l: "非撤稿对照" }, { v: "2,776", l: "零对照" }],
-    mini: { title: "年度记录", unit: "篇", series: REPORT_DATA.yearTotals.map(x => [x.y, x.p]), note: "主分析样本" },
-    source: "P0/P1 样本审计；2026-12"
+    index: "01 / 08", chapter: "结论", role: "描述层",
+    title: "从通知到主样本", stage: "四组分母",
+    question: "这些数字，各自回答什么问题？",
+    answer: "论文层、网络层、批次层、社内层各有自己的分母，不能相加，也不能互相替代。",
+    boundary: "主样本只代表 OpenAlex 确认的大陆撤稿论文，不是全球撤稿总量。",
+    verdict: "分母分层", tone: "conditional",
+    denom: "24,974 / 22,198 / 14,827",
+    evidence: ["E01", "E15"],
+    source: "analysis_sample_registry.csv"
   },
   methods: {
-    badge: "3 层",
-    big: "755",
-    title: "出版社×年支持层",
-    stage: "论文 · 网络 · 出版社×年",
-    metrics: [{ v: "10", l: "主支持层" }, { v: "2,280", l: "主样本论文" }],
-    mini: { title: "支持层筛选", unit: "层", series: [[0, 755], [1, 59], [2, 25], [3, 10]], note: "755 到 10 层" },
-    source: "ADR 0012；方法规范"
+    index: "02 / 08", chapter: "方法", role: "方法层",
+    title: "支持层筛选", stage: "出版社 × 通知年",
+    question: "怎样把批次差异，与出版社、年份拆开？",
+    answer: "在同一出版社、同一通知年内部比较；门槛先冻结，再估计。",
+    boundary: "只有 10 个支持层进入主样本，外推范围有限。",
+    verdict: "方法门槛", tone: "conditional",
+    denom: "755 → 10 层 · 2,280 篇",
+    evidence: ["E07", "E08"],
+    source: "batch_within_publisher_year_support.csv"
   },
   event: {
-    badge: "10,028",
-    big: "10,028",
-    title: "2023 年撤稿论文",
-    stage: "出版社批次治理",
-    metrics: [{ v: "80.1%", l: "Hindawi" }, { v: "84.2%", l: "来自大规模批次" }],
-    mini: { title: "2023 月度通知", unit: "篇", series: REPORT_DATA.monthly2023.map((x, i) => [i + 1, x.p]), note: "1–12 月" },
-    source: "P3 本地事件表；外部证据表"
-  },
-  network: {
-    badge: "8.1×",
-    big: "8.13×",
-    title: "撤稿网络跨年重复",
-    stage: "特异性检验",
-    metrics: [{ v: "170.7×", l: "非撤稿对照" }, { v: "15.7 vs 16.3", l: "每千作者对超额" }],
-    mini: { title: "观察 / 零模型", unit: "倍", series: [[0, 8.13], [1, 170.73]], note: "撤稿 vs 对照" },
-    source: "网络完整子集；H3 判定"
+    index: "03 / 08", chapter: "2023 事件", role: "描述层",
+    title: "2023 年撤稿论文", stage: "出版社批次治理",
+    question: "2023 的峰值，是怎样到达的？",
+    answer: "8,441 篇来自大规模批次；Hindawi 占 8,036 篇；原论文多在 2021–2022 年发表。",
+    boundary: "公开治理事件与本地通知同期，但同期不等于因果。",
+    verdict: "描述层成立", tone: "support",
+    denom: "10,028 篇 · 8,441 大规模",
+    evidence: ["E02", "E03", "E04"],
+    source: "event_2023_*.csv"
   },
   batch: {
-    badge: "59.0%",
-    big: "14,742",
-    title: "论文来自大规模批次",
-    stage: "批次类型学",
-    metrics: [{ v: "206", l: "大规模批次" }, { v: "59.0%", l: "论文占比" }],
-    mini: { title: "批次类型论文占比", unit: "%", series: [[0, 59.0], [1, 21.4], [2, 19.6]], note: "大/小/单篇" },
+    index: "04 / 08", chapter: "批次类型", role: "描述层",
+    title: "批次类型学", stage: "两种到达机制",
+    question: "批次类型，到底区分了什么？",
+    answer: "大规模批次接近出版社清理；单篇通知更接近图像与剽窃问题。",
+    boundary: "批次与出版社高度共线，梯度不能读成批次因果。",
+    verdict: "机制差异", tone: "support",
+    denom: "14,742 / 5,332 / 4,900 篇",
+    evidence: ["E05", "E06"],
     source: "batch_typology_type_summary.csv"
   },
   within: {
-    badge: "2,280",
-    big: "2,280",
-    title: "出版社内主样本",
-    stage: "出版社×通知年",
-    metrics: [{ v: "611", l: "批次" }, { v: "10", l: "支持层" }],
-    mini: { title: "三族风险差", unit: "pp", series: [[0, 56.3], [1, -22.0], [2, -20.6]], note: "出版/图像/剽窃" },
-    source: "ADR 0012；主模型与稳健性"
+    index: "05 / 08", chapter: "社内比较", role: "条件关联层",
+    title: "出版社内比较", stage: "控制出版社与年份",
+    question: "控制出版社与年份后，批次差异还在吗？",
+    answer: "还在，三族方向一致：出版流程 +56.3、图像 −22.0、剽窃/署名 −20.6 个百分点。",
+    boundary: "期刊 FE 让量级缩小；图像族对 3 日窗口不稳健。",
+    verdict: "条件关联", tone: "conditional",
+    denom: "2,280 篇 · 611 批 · 10 层",
+    evidence: ["E07", "E08", "E09", "E10"],
+    source: "batch_within_publisher_models.csv"
   },
-  coda: {
-    title: "打假语录：追问的边界",
-    stage: "尾声",
-    metrics: []
+  network: {
+    index: "06 / 08", chapter: "网络证伪", role: "证伪层",
+    title: "网络证伪", stage: "H3 不成立",
+    question: "撤稿网络的重复合作，真的特异吗？",
+    answer: "不特异：撤稿 8.13×，对照 170.73×；按规模归一，15.71 对 16.25。",
+    boundary: "网络只覆盖 59.4% 主样本，偏向小团队。",
+    verdict: "负结果成立", tone: "negative",
+    denom: "14,827 / 44,287 篇",
+    evidence: ["E11", "E12"],
+    source: "control_network_comparison.csv"
   },
-  extra: {
-    badge: "112",
-    big: "112",
-    title: "原始原因标签",
-    stage: "标签 / 位序 / 资助",
-    metrics: [{ v: "25", l: "审计簇" }, { v: "250", l: "资助审计样本" }],
-    source: "原因标签、作者位序、资助审计"
+  paper: {
+    index: "07 / 08", chapter: "论文层", role: "条件关联层",
+    title: "论文层", stage: "探索性",
+    question: "H1 与 H2，还剩下什么？",
+    answer: "H1 方向相反；国际合作是较稳定的差异；12 个机构/地理结局都只作探索。",
+    boundary: "完整率 55.7%，低于 70% 冻结门槛。",
+    verdict: "弱信号", tone: "weak",
+    denom: "12,373 / 22,198 · 219 规格",
+    evidence: ["E13", "E14"],
+    source: "primary_effects_frozen.csv"
   },
   limits: {
-    badge: "11.1%",
-    big: "2,776",
-    title: "零对照案例",
-    stage: "样本选择边界",
-    metrics: [{ v: "13.1%", l: "出版流程族" }, { v: "57.4%", l: "零对照在 2023" }],
-    mini: { title: "零对照占比", unit: "%", series: [[0, 11.1], [1, 13.1], [2, 0.7], [3, 3.3]], note: "总/出版/图像/剽窃" },
-    source: "zero_control_mechanism_by_family.csv"
+    index: "08 / 08", chapter: "判断", role: "规范层",
+    title: "判定矩阵", stage: "成立、条件成立与不回答",
+    question: "哪些话可以写，哪些不能写？",
+    answer: "三条主判断、两条次判断、一条不回答；每条都写明失效条件。",
+    boundary: "因果、排名与国家不端率，不在回答范围。",
+    verdict: "判定矩阵", tone: "conditional",
+    denom: "6 条判断 · 6 个触发器",
+    evidence: ["E15", "E07", "E10"],
+    source: "零对照、稳健性与判定矩阵"
   },
   close: {
-    badge: "条件关联",
-    big: "3/3",
-    title: "三族条件关联",
-    stage: "解释边界",
-    metrics: [{ v: "3/3", l: "族方向一致" }, { v: "4/6", l: "社级区间不含 0" }],
+    index: "08 / 08", chapter: "监测", role: "监测层",
+    title: "监测与行动", stage: "六个触发器",
+    question: "看到什么，就该改判？",
+    answer: "看六个读数：大规模份额、支持层数、出版流程 CI、图像 3 日、网络超额、零对照。",
+    boundary: "监测不生成出版社或作者排名。",
+    verdict: "触发器", tone: "watch",
+    denom: "4 项监测 · 2 条分诊路径",
+    evidence: ["E07", "E08", "E09", "E12"],
     source: "报告结论与 ADR 0012"
+  },
+  coda: {
+    index: "尾声", chapter: "尾声", role: "收束",
+    title: "打假语录", stage: "追问的边界",
+    question: "如果结论只能记一句，记什么？",
+    answer: "强证据是 2023 批次治理与网络负结果；社内批次差异是条件关联。",
+    boundary: "语录只作尾声，不参与分析。",
+    verdict: "收束", tone: "neutral",
+    denom: "—",
+    evidence: [],
+    source: "语录归档"
+  },
+  extra: {
+    index: "附录 A", chapter: "补充证据", role: "补充层",
+    title: "补充证据", stage: "标签 / 位序 / 资助",
+    question: "补充证据还能说明什么？",
+    answer: "标签、作者位序、资助与安慰剂，只描述出版社生态差异。",
+    boundary: "无资助记录，不等于没有资助。",
+    verdict: "描述补充", tone: "weak",
+    denom: "25 簇 · 250 篇",
+    evidence: ["E16", "E12"],
+    source: "原因标签、作者位序、资助与安慰剂"
+  },
+  appendix: {
+    index: "附录 B", chapter: "图目录", role: "复现层",
+    title: "证据登记", stage: "E01–E16",
+    question: "数字怎样回到证据？",
+    answer: "E01–E16 把正文判断、冻结表、脚本与哈希连在一起。",
+    boundary: "哈希按文件字节计算，冻结表变化必须同步。",
+    verdict: "可复核", tone: "support",
+    denom: "16 组证据",
+    evidence: ["E01", "E05", "E13", "E16"],
+    source: "module-data.js"
+  },
+  credits: {
+    index: "附录 C", chapter: "定位", role: "定位",
+    title: "研究定位", stage: "引用与 AI 使用",
+    question: "这项研究，站在哪里？",
+    answer: "撤稿记录做描述，出版社治理校准事件，合作网络做证伪；三支证据不合并成因果模型。",
+    boundary: "定位为出版治理审计，不做系统综述或不端认定。",
+    verdict: "定位", tone: "neutral",
+    denom: "3 支证据",
+    evidence: [],
+    source: "研究定位与 AI 使用说明"
   }
 };
+
+/* Right-rail v2: section-specific data anchors, metric deck and symbol strip.
+   Values reuse the frozen report numbers; no new estimates are introduced here. */
+Object.assign(window.DASH_STATES.summary, {
+  anchor: {
+    kind: "trend", series: "yearTotals", title: "年度撤稿", unit: "篇/年",
+    big: "24,974", bigLabel: "主分析论文",
+    read: "点阵高度=年度撤稿量；2023 年为峰值。"
+  },
+  metrics: [
+    { v: "24,974", l: "主分析样本" },
+    { v: "10,028", l: "2023 撤稿论文" },
+    { v: "14,742", l: "大规模批次论文" },
+    { v: "2,280", l: "社内主样本" }
+  ],
+  glyphs: [
+    { sym: "01", label: "描述", tone: "pos" },
+    { sym: "02", label: "条件关联", tone: "on" },
+    { sym: "03", label: "证伪", tone: "muted" },
+    { sym: "04", label: "规范", tone: "muted" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.data, {
+  anchor: {
+    kind: "bars", title: "五组分母", unit: "篇",
+    big: "24,974", bigLabel: "主分析论文",
+    read: "条形长度为样本量；各层分母不可相加。",
+    items: [
+      { label: "主样本", value: 24974, display: "24,974" },
+      { label: "匹配案例", value: 22198, display: "22,198" },
+      { label: "网络子集", value: 14827, display: "14,827" },
+      { label: "同社同日", value: 6794, display: "6,794 批" },
+      { label: "社内主样本", value: 2280, display: "2,280" }
+    ]
+  },
+  metrics: [
+    { v: "24,974", l: "主分析样本" },
+    { v: "22,198", l: "匹配案例" },
+    { v: "14,827", l: "网络完整子集" },
+    { v: "6,794", l: "同社同日批次" }
+  ],
+  glyphs: [
+    { sym: "01", label: "主样本", tone: "on" },
+    { sym: "02", label: "匹配", tone: "on" },
+    { sym: "03", label: "网络", tone: "on" },
+    { sym: "04", label: "批次", tone: "on" },
+    { sym: "05", label: "社内", tone: "on" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.methods, {
+  anchor: {
+    kind: "funnel", title: "支持门槛", unit: "层",
+    big: "10 层", bigLabel: "主样本支持层",
+    read: "755 → 59 → 25 → 10；敏感性 16 层不替换主样本。",
+    items: [
+      { label: "全部层", value: 755, display: "755" },
+      { label: "两类齐全", value: 59, display: "59" },
+      { label: "论文达标", value: 25, display: "25" },
+      { label: "主样本", value: 10, display: "10" }
+    ]
+  },
+  metrics: [
+    { v: "755", l: "初始出版社×年层" },
+    { v: "10", l: "主支持层" },
+    { v: "2,280", l: "主样本论文" },
+    { v: "611", l: "主样本批次" }
+  ],
+  glyphs: [
+    { sym: "1", label: "两类齐全", tone: "on" },
+    { sym: "2", label: "论文达标", tone: "on" },
+    { sym: "3", label: "批次达标", tone: "on" },
+    { sym: "4", label: "冻结门槛", tone: "muted" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.event, {
+  anchor: {
+    kind: "trend", title: "月度撤稿", unit: "篇/月",
+    big: "10,028", bigLabel: "2023 年撤稿论文",
+    read: "点阵高度=月度撤稿量；虚线=趋势；标注=峰值。"
+  },
+  metrics: [
+    { v: "8,441", l: "大规模批次" },
+    { v: "8,036", l: "Hindawi" },
+    { v: "85.9%", l: "原论文 2021–22" },
+    { v: "673", l: "图像完整性族" }
+  ],
+  glyphs: [
+    { sym: "+", label: "出版流程", tone: "pos" },
+    { sym: "−", label: "图像完整性", tone: "neg" },
+    { sym: "−", label: "剽窃/署名", tone: "neg" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.batch, {
+  anchor: {
+    kind: "bars", title: "三类批次", unit: "篇",
+    big: "59.0%", bigLabel: "大规模批次论文占比",
+    read: "条形为论文数；右侧标注为批次数。",
+    items: [
+      { label: "大规模批次", value: 14742, display: "14,742 篇 · 206 批" },
+      { label: "小规模批次", value: 5332, display: "5,332 篇 · 1,688 批" },
+      { label: "单篇通知", value: 4900, display: "4,900 篇 · 4,900 批" }
+    ]
+  },
+  metrics: [
+    { v: "6,794", l: "同社同日批次" },
+    { v: "59.0%", l: "大规模论文占比" },
+    { v: "72.1%", l: "单篇批次数占比" },
+    { v: "1.4 年", l: "大规模中位时滞" }
+  ],
+  glyphs: [
+    { sym: "+", label: "出版流程", tone: "pos" },
+    { sym: "−", label: "图像完整性", tone: "neg" },
+    { sym: "−", label: "剽窃/署名", tone: "neg" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.within, {
+  anchor: {
+    kind: "ci", title: "社内风险差", unit: "百分点",
+    big: "+56.3", bigLabel: "出版流程风险差",
+    read: "点为合并估计，线为 95% CI；零线=0。",
+    items: [
+      { label: "出版流程", est: 56.3, lo: 49.8, hi: 62.9, color: "#1f6f78" },
+      { label: "图像完整性", est: -22.0, lo: -26.5, hi: -17.6, color: "#7b4f8a" },
+      { label: "剽窃/署名", est: -20.6, lo: -28.8, hi: -12.5, color: "#b0445a" }
+    ]
+  },
+  metrics: [
+    { v: "+56.3", l: "出版流程" },
+    { v: "−22.0", l: "图像完整性" },
+    { v: "−20.6", l: "剽窃/署名" },
+    { v: "10", l: "支持层" }
+  ],
+  glyphs: [
+    { sym: "+", label: "出版流程", tone: "pos" },
+    { sym: "−", label: "图像完整性", tone: "neg" },
+    { sym: "−", label: "剽窃/署名", tone: "neg" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.network, {
+  anchor: {
+    kind: "network", title: "跨年重复合作", unit: "倍数 / 每千作者对",
+    big: "8.13× / 170.73×", bigLabel: "撤稿 / 非撤稿对照",
+    read: "左：观察/零模型（对数刻度）；右：每千作者对超额。"
+  },
+  metrics: [
+    { v: "8.13×", l: "撤稿网络" },
+    { v: "170.73×", l: "非撤稿对照" },
+    { v: "15.71 / 16.25", l: "每千作者对超额" },
+    { v: "59.4%", l: "网络完整覆盖率" }
+  ],
+  glyphs: [
+    { sym: "●", label: "撤稿 8.13×", tone: "pos" },
+    { sym: "○", label: "对照 170.73×", tone: "muted" },
+    { sym: "≈", label: "归一后接近", tone: "on" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.paper, {
+  anchor: {
+    kind: "grid", source: "paper_effects", cols: 4, title: "论文层 OR", unit: "OR",
+    big: "12 个", bigLabel: "探索性机构/地理结局",
+    read: "单元格为 OR；<1 青，>1 粉；CI 见主图。"
+  },
+  metrics: [
+    { v: "12", l: "探索性结局" },
+    { v: "55.7%", l: "机构/地理完整率" },
+    { v: "1.71", l: "国际合作 OR" },
+    { v: "219", l: "冻结规格" }
+  ],
+  glyphs: [
+    { sym: "+", label: "出版流程", tone: "pos" },
+    { sym: "−", label: "图像完整性", tone: "neg" },
+    { sym: "−", label: "剽窃/署名", tone: "neg" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.limits, {
+  anchor: {
+    kind: "layers", source: "decisions", title: "判定矩阵", unit: "条",
+    big: "6 条", bigLabel: "3 主 / 2 次 / 1 边界",
+    read: "每行一条判定；失效条件见正文卡片。"
+  },
+  metrics: [
+    { v: "6", l: "判断" },
+    { v: "3", l: "主判断" },
+    { v: "2", l: "次判断" },
+    { v: "6", l: "触发器" }
+  ],
+  glyphs: [
+    { sym: "●", label: "支持", tone: "pos" },
+    { sym: "◐", label: "条件关联", tone: "on" },
+    { sym: "○", label: "弱 / 不回答", tone: "muted" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.close, {
+  anchor: {
+    kind: "layers", source: "triggers", title: "监测触发器", unit: "个",
+    big: "6 个", bigLabel: "当前读数",
+    read: "每行一个触发器；阈值与含义见正文。"
+  },
+  metrics: [
+    { v: "6", l: "触发器" },
+    { v: "4", l: "监测读数" },
+    { v: "2", l: "分诊路径" },
+    { v: "0", l: "出版社排名" }
+  ],
+  glyphs: [
+    { sym: "●", label: "正常", tone: "pos" },
+    { sym: "◐", label: "关注", tone: "on" },
+    { sym: "○", label: "不生成排名", tone: "muted" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.extra, {
+  anchor: {
+    kind: "layers", title: "补充证据", unit: "组",
+    big: "3 组", bigLabel: "标签 · 位序 · 资助",
+    read: "只作描述，不参与主模型裁决。",
+    items: [
+      { label: "原因标签", value: "3 主题块", note: "共现" },
+      { label: "作者位序", value: "3 位置", note: "结构" },
+      { label: "资助覆盖", value: "250 篇", note: "审计簇" }
+    ]
+  },
+  metrics: [
+    { v: "3", l: "标签主题块" },
+    { v: "25", l: "审计簇" },
+    { v: "250", l: "资助审计篇数" },
+    { v: "25", l: "高频复用编号" }
+  ],
+  glyphs: [
+    { sym: "01", label: "标签共现", tone: "on" },
+    { sym: "02", label: "作者位序", tone: "on" },
+    { sym: "03", label: "资助覆盖", tone: "on" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.appendix, {
+  anchor: {
+    kind: "grid", source: "evidence", cols: 3, title: "证据编号", unit: "组",
+    big: "16 组", bigLabel: "E01–E16",
+    read: "编号对应冻结表、脚本与哈希。"
+  },
+  metrics: [
+    { v: "16", l: "证据编号" },
+    { v: "16", l: "冻结表哈希" },
+    { v: "0", l: "外部依赖" },
+    { v: "2026-12-05", l: "数据冻结" }
+  ],
+  glyphs: []
+});
+
+Object.assign(window.DASH_STATES.credits, {
+  anchor: {
+    kind: "layers", title: "三支证据", unit: "支",
+    big: "3 支", bigLabel: "撤稿记录 · 出版社治理 · 合作网络",
+    read: "三支证据不合并成单一因果模型。",
+    items: [
+      { label: "撤稿记录", value: "描述", note: "通知原因" },
+      { label: "出版社治理", value: "校准", note: "2023 事件" },
+      { label: "合作网络", value: "证伪", note: "零模型" }
+    ]
+  },
+  metrics: [
+    { v: "3", l: "证据支流" },
+    { v: "4", l: "定位引用" },
+    { v: "2", l: "研究定位" },
+    { v: "1", l: "AI 使用声明" }
+  ],
+  glyphs: [
+    { sym: "01", label: "撤稿记录", tone: "on" },
+    { sym: "02", label: "出版社治理", tone: "on" },
+    { sym: "03", label: "合作网络", tone: "on" }
+  ]
+});
+
+Object.assign(window.DASH_STATES.coda, {
+  anchor: {
+    kind: "layers", title: "收束", unit: "条",
+    big: "2 + 1", bigLabel: "强证据 + 条件关联",
+    read: "收束句，不是新结果。",
+    items: [
+      { label: "2023 批次治理", value: "强证据", note: "描述" },
+      { label: "网络负结果", value: "强证据", note: "证伪" },
+      { label: "社内批次差异", value: "条件关联", note: "条件" }
+    ]
+  },
+  metrics: [
+    { v: "2", l: "强证据" },
+    { v: "1", l: "条件关联" },
+    { v: "0", l: "因果结论" },
+    { v: "0", l: "责任排名" }
+  ],
+  glyphs: [
+    { sym: "●", label: "2023 事件", tone: "pos" },
+    { sym: "●", label: "网络负结果", tone: "pos" },
+    { sym: "◐", label: "社内关联", tone: "on" }
+  ]
+});
 
 window.SECTION_TO_DASH = {
   "sec-summary": "summary",
@@ -391,10 +758,11 @@ window.SECTION_TO_DASH = {
   "sec-batch": "batch",
   "sec-within": "within",
   "sec-network": "network",
+  "sec-paper": "paper",
   "sec-coda": "coda",
   "sec-extra": "extra",
-  "sec-limits": "limits",
+  "sec-judgment": "limits",
   "sec-close": "close",
-  "sec-appendix": "close",
-  "sec-credits": "close"
+  "sec-appendix": "appendix",
+  "sec-credits": "credits"
 };

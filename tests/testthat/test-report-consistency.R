@@ -119,3 +119,137 @@ test_that("every rendered figure has drill metadata", {
   }, logical(1))]
   expect_equal(missing, character(0))
 })
+
+test_that("module data matches frozen tables", {
+  project_root <- project_root_for_report()
+  js <- read_text(file.path(
+    project_root, "reports", "assets", "html-report", "module-data.js"
+  ))
+  json_text <- sub("(?s)^.*?window\\.MODULE_DATA\\s*=\\s*", "", js, perl = TRUE)
+  json_text <- sub(";\\s*$", "", json_text, perl = TRUE)
+  module <- jsonlite::fromJSON(json_text, simplifyVector = FALSE)
+
+  pipeline <- module$sampleFlow$pipeline
+  pipeline_values <- vapply(pipeline, function(x) x$value, numeric(1))
+  registry <- read.csv(
+    file.path(project_root, "data", "outputs", "audits", "tables", "analysis_sample_registry.csv"),
+    check.names = FALSE
+  )
+  expect_equal(
+    pipeline_values[match("main_sample", vapply(pipeline, function(x) x$id, character(1)))],
+    registry$cases[registry$sample_name == "descriptive_full"]
+  )
+  branch_ids <- vapply(module$sampleFlow$branches, function(x) x$id, character(1))
+  branch_values <- vapply(module$sampleFlow$branches, function(x) x$value, numeric(1))
+  expect_equal(branch_values[branch_ids == "matched"],
+    registry$cases[registry$sample_name == "matched_any_control"])
+  expect_equal(branch_values[branch_ids == "zero_control"], 2776)
+  expect_equal(branch_values[branch_ids == "network"],
+    registry$cases[registry$sample_name == "network_complete"])
+  expect_equal(branch_values[branch_ids == "batches"], 6794)
+  expect_equal(branch_values[branch_ids == "within"], 2280)
+
+  monthly_values <- vapply(module$event2023$monthly, function(x) x$papers, numeric(1))
+  monthly_csv <- read.csv(
+    file.path(project_root, "data", "outputs", "audits", "tables", "event_2023_monthly.csv"),
+    check.names = FALSE
+  )
+  expect_equal(monthly_values, monthly_csv$papers)
+  expect_equal(length(module$event2023$dailyBatches), nrow(read.csv(
+    file.path(project_root, "data", "outputs", "audits", "tables", "event_2023_same_day_batches.csv"),
+    check.names = FALSE
+  )))
+
+  scenarios <- module$thresholdLab$scenarios
+  scenario_values <- vapply(scenarios, function(x) x$megaPapers, numeric(1))
+  sensitivity <- read.csv(
+    file.path(project_root, "data", "outputs", "audits", "tables", "batch_typology_sensitivity.csv"),
+    check.names = FALSE
+  )
+  expect_equal(scenario_values, sensitivity$mega_papers)
+
+  strata <- module$support$strata
+  expect_equal(length(strata), 755)
+  stages <- vapply(module$support$stages, function(x) x$n, numeric(1))
+  support <- read.csv(
+    file.path(project_root, "data", "outputs", "audits", "tables", "batch_within_publisher_year_support.csv"),
+    check.names = FALSE
+  )
+  has_both <- support[support$has_mega == "TRUE" & support$has_singleton == "TRUE", ]
+  papers_ok <- has_both[has_both$papers_mega >= 20 & has_both$papers_singleton >= 20, ]
+  primary_ok <- papers_ok[papers_ok$batches_mega >= 5 & papers_ok$batches_singleton >= 5, ]
+  relaxed_ok <- has_both[has_both$papers_mega >= 10 & has_both$papers_singleton >= 10 &
+    has_both$batches_mega >= 3 & has_both$batches_singleton >= 3, ]
+  expect_equal(
+    stages,
+    c(nrow(support), nrow(has_both), nrow(papers_ok), nrow(primary_ok), nrow(relaxed_ok))
+  )
+  expect_equal(length(module$support$models), 3)
+  expect_equal(length(module$support$byPublisher), 18)
+
+  effects <- module$paperLayer$effects
+  expect_equal(length(effects), 12)
+  frozen <- read.csv(
+    file.path(project_root, "data", "outputs", "final", "tables", "primary_effects_frozen.csv"),
+    check.names = FALSE
+  )
+  expect_equal(
+    vapply(effects, function(x) x$or, numeric(1)),
+    round(frozen$primary_or, 3)
+  )
+  expect_equal(length(module$paperLayer$specs), 219)
+  expect_equal(length(module$network$clusters), 25)
+  expect_equal(length(module$evidence), 16)
+  evidence_hashes <- vapply(module$evidence, function(item) {
+    digest::digest(
+      file = file.path(project_root, item$table),
+      algo = "sha256",
+      serialize = FALSE
+    )
+  }, character(1))
+  expect_equal(
+    evidence_hashes,
+    vapply(module$evidence, function(item) item$tableHash, character(1))
+  )
+})
+
+test_that("report SVG images reserve intrinsic dimensions", {
+  project_root <- project_root_for_report()
+  html <- read_text(file.path(project_root, "reports", "final-report.html"))
+  img_tags <- regmatches(html, gregexpr("<img\\b[^>]*>", html, perl = TRUE))[[1]]
+  svg_tags <- img_tags[grepl("\\.svg", img_tags)]
+  expect_true(length(svg_tags) > 0)
+  expect_equal(
+    svg_tags[!grepl("\\bwidth=", svg_tags) | !grepl("\\bheight=", svg_tags)],
+    character(0)
+  )
+})
+
+test_that("dashboard states define chapters, questions and evidence", {
+  project_root <- project_root_for_report()
+  js <- read_text(file.path(project_root, "reports", "assets", "html-report", "data.js"))
+  dash_block <- extract_block(js, "(?s)window\\.DASH_STATES = \\{.*?\\n\\};")
+  expect_true(nchar(dash_block) > 0)
+  question_count <- length(regmatches(dash_block, gregexpr("question: \"", dash_block))[[1]])
+  expect_true(question_count >= 13)
+  expect_true(grepl('chapter: "结论"', dash_block))
+  expect_true(grepl('chapter: "判断"', dash_block))
+  expect_true(grepl('index: "08 / 08"', dash_block))
+  expect_true(grepl("evidence:", dash_block))
+  expect_false(grepl("next:", dash_block))
+})
+
+test_that("module scripts and containers are registered", {
+  project_root <- project_root_for_report()
+  html <- read_text(file.path(project_root, "reports", "final-report.html"))
+  module_ids <- regmatches(html, gregexpr('data-module="([^"]+)"', html, perl = TRUE))[[1]]
+  module_ids <- unique(sub('^data-module="', "", module_ids))
+  module_ids <- sub('"$', "", module_ids)
+  expect_true(length(module_ids) >= 6)
+  scripts <- regmatches(html, gregexpr('src="assets/html-report/charts/[^"]+"', html, perl = TRUE))[[1]]
+  scripts <- sub('^src="', "", scripts)
+  scripts <- sub('"$', "", scripts)
+  expect_true(length(scripts) >= 6)
+  missing <- scripts[!file.exists(file.path(project_root, "reports", scripts))]
+  expect_equal(missing, character(0))
+})
