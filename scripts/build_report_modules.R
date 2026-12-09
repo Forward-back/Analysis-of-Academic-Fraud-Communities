@@ -13,9 +13,19 @@ read_table <- function(name, dir = audit_dir) {
   utils::read.csv(file.path(dir, name), check.names = FALSE, stringsAsFactors = FALSE)
 }
 
+normalize_lf <- function(bytes) {
+  if (length(bytes) < 2L) return(bytes)
+  crlf <- bytes[-length(bytes)] == as.raw(0x0D) & bytes[-1L] == as.raw(0x0A)
+  drop <- logical(length(bytes))
+  drop[which(crlf)] <- TRUE
+  bytes[!drop]
+}
+
 sha256 <- function(path) {
   if (!file.exists(path)) return(NA_character_)
-  digest::digest(file = path, algo = "sha256", serialize = FALSE)
+  # .gitattributes fixes text files to LF; normalize so Windows checkouts hash the same.
+  bytes <- readBin(path, what = "raw", n = file.info(path)$size)
+  digest::digest(normalize_lf(bytes), algo = "sha256", serialize = FALSE)
 }
 
 family_labels <- c(

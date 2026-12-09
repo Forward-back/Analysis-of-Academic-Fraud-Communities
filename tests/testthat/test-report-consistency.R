@@ -6,6 +6,19 @@ read_text <- function(path) {
   paste(readLines(path, warn = FALSE, encoding = "UTF-8"), collapse = "\n")
 }
 
+normalize_lf <- function(bytes) {
+  if (length(bytes) < 2L) return(bytes)
+  crlf <- bytes[-length(bytes)] == as.raw(0x0D) & bytes[-1L] == as.raw(0x0A)
+  drop <- logical(length(bytes))
+  drop[which(crlf)] <- TRUE
+  bytes[!drop]
+}
+
+sha256_lf <- function(path) {
+  bytes <- readBin(path, what = "raw", n = file.info(path)$size)
+  digest::digest(normalize_lf(bytes), algo = "sha256", serialize = FALSE)
+}
+
 extract_block <- function(text, start_pattern) {
   match <- regexpr(start_pattern, text, perl = TRUE)
   if (match[1] < 0) return("")
@@ -201,11 +214,7 @@ test_that("module data matches frozen tables", {
   expect_equal(length(module$network$clusters), 25)
   expect_equal(length(module$evidence), 16)
   evidence_hashes <- vapply(module$evidence, function(item) {
-    digest::digest(
-      file = file.path(project_root, item$table),
-      algo = "sha256",
-      serialize = FALSE
-    )
+    sha256_lf(file.path(project_root, item$table))
   }, character(1))
   expect_equal(
     evidence_hashes,

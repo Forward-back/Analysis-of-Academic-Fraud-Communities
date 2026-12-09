@@ -2,7 +2,7 @@
    Do not edit by hand. Run the script after changing frozen outputs. */
 window.MODULE_DATA =
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-09",
   "sampleFlow": {
     "pipeline": [
       {
@@ -20008,7 +20008,7 @@ window.MODULE_DATA =
       "label": "主分析样本与零对照",
       "table": "data/outputs/audits/tables/analysis_sample_registry.csv",
       "script": "R/08a_freeze_analysis_samples.R",
-      "tableHash": "d3747a425f4857cf14f6737213c4ac78810bc98063caa75cd1138ee29ce1c355",
+      "tableHash": "6613ccf7a54439dee4fef84ecb85b7ce8a4c1df7331cd9fd3431e0eaadbb9662",
       "scriptHash": "73d280f5e6258b3abd1343e3115af4bf49e973c86f3f1fc1169efe5c85ca1103"
     },
     {
@@ -20016,7 +20016,7 @@ window.MODULE_DATA =
       "label": "2023 月度通知",
       "table": "data/outputs/audits/tables/event_2023_monthly.csv",
       "script": "R/13_event_2023.R",
-      "tableHash": "a79058c8677962220e472cbd60832d365166b44eb3ac45a255ea3e1d65dec5f8",
+      "tableHash": "02365c28f33eeecd7a8f6290c238cf9cee14ed1e0c0f0ced6097094fcc35a85b",
       "scriptHash": "6b05221926c9176176b34b52a8a5367d2c689458e0100e1f5411de3f2c38f715"
     },
     {
@@ -20024,7 +20024,7 @@ window.MODULE_DATA =
       "label": "2023 同日批次",
       "table": "data/outputs/audits/tables/event_2023_same_day_batches.csv",
       "script": "R/13_event_2023.R",
-      "tableHash": "650006f20bcfc2b83127075acd744b9979da4d8e894c193f75dd723be05183b8",
+      "tableHash": "bf052102e40d8420b7b9b4f53ade49c8e3b47d5d8439456318ba023b155d4673",
       "scriptHash": "6b05221926c9176176b34b52a8a5367d2c689458e0100e1f5411de3f2c38f715"
     },
     {
@@ -20040,23 +20040,23 @@ window.MODULE_DATA =
       "label": "批次类型汇总与阈值敏感性",
       "table": "data/outputs/audits/tables/batch_typology_type_summary.csv",
       "script": "R/29_batch_typology.R",
-      "tableHash": "bf39f52a110a9d1adcdce0382b78c89e1d3d8c760eccaf6f188026ba466eb2e5",
-      "scriptHash": "3c904ff1919f13e4bdf16ec2f33549664d4dc58bc1b47be8137fa361ce61f4e6"
+      "tableHash": "ca6e02ad52f5165b3661c258bd6f5d016dcbba467327e076570c32372dfb70ff",
+      "scriptHash": "5fca3ce9cd1a1bc0bb70925d2ae26f4ffc4d92604c0813a103b17ae9ec1111fd"
     },
     {
       "id": "E06",
       "label": "批次原因族构成",
       "table": "data/outputs/audits/tables/batch_typology_family_composition.csv",
       "script": "R/29_batch_typology.R",
-      "tableHash": "b2861e9df7ff708953de0c72922cb0f8d220c51b9fb91df04728438640d61ced",
-      "scriptHash": "3c904ff1919f13e4bdf16ec2f33549664d4dc58bc1b47be8137fa361ce61f4e6"
+      "tableHash": "01264cece46a0dbf8babd859b9e8298b1549a0d1bfa8f6da1990b629cdbd4033",
+      "scriptHash": "5fca3ce9cd1a1bc0bb70925d2ae26f4ffc4d92604c0813a103b17ae9ec1111fd"
     },
     {
       "id": "E07",
       "label": "出版社×年支持层",
       "table": "data/outputs/audits/tables/batch_within_publisher_year_support.csv",
       "script": "R/35_batch_within_publisher_support.R",
-      "tableHash": "5c3b88ad29005f7f9bbb705132199094dbca1936c16e970dba43928304abb1d6",
+      "tableHash": "e065398a55e6dfbc950f20811652dd9ac517d19e6e023b8fd70a74cef96e54d1",
       "scriptHash": "3d687828cc3a00462afc70dfc65dd79de2e0dc117af2fa93347d4e2cad6261c3"
     },
     {
@@ -20064,7 +20064,7 @@ window.MODULE_DATA =
       "label": "社内主模型",
       "table": "data/outputs/audits/tables/batch_within_publisher_models.csv",
       "script": "R/36_batch_within_publisher_models.R",
-      "tableHash": "e78e465493b079a1d5aa44e894d4b24ccbce0a86b2a10a81a942c8170f5dc4da",
+      "tableHash": "dfd9f63d5c0a356ad9d022a51c4cafd68407cc9eb4a01980167d94c4c22f86cf",
       "scriptHash": "7ac915d9508cf5a8621d333adc0a04e712e3d94889bb4b4f3f7e067ffd6630ee"
     },
     {
@@ -20072,7 +20072,7 @@ window.MODULE_DATA =
       "label": "出版社级模型",
       "table": "data/outputs/audits/tables/batch_within_publisher_by_publisher.csv",
       "script": "R/36_batch_within_publisher_models.R",
-      "tableHash": "b99e5db666bcf6faf51963933b3df2125bc3784c5d3209d6d1b49421a2e4be3f",
+      "tableHash": "66c3da2099204b3b4504b0d378a02d080ec74f01a88ca971f22929b332b5d8c5",
       "scriptHash": "7ac915d9508cf5a8621d333adc0a04e712e3d94889bb4b4f3f7e067ffd6630ee"
     },
     {
@@ -20080,7 +20080,7 @@ window.MODULE_DATA =
       "label": "期刊构成分解",
       "table": "data/outputs/audits/tables/batch_within_publisher_journal_decomposition.csv",
       "script": "R/38_batch_within_publisher_deep_models.R",
-      "tableHash": "2dfd350da40920b7b2289e3c234c9bd10ee4ef776990f9a26671e5daa7fe2865",
+      "tableHash": "6c9edf47e5559d0cccc80ab9c7f1f1efdc822ab2d4b23bcc45360ba9fa3956f1",
       "scriptHash": "b11d9868bb7dab165c9a9a5d5a9dd050db25a53c38b432fff7fe26044dbaf67d"
     },
     {
@@ -20096,7 +20096,7 @@ window.MODULE_DATA =
       "label": "25 个审计簇",
       "table": "data/outputs/audits/tables/audit_clusters_final_25.csv",
       "script": "R/12b_select_audit_clusters.R",
-      "tableHash": "5efc9f5b6aa927b8d410c1089e6f1a849e5beaee41e3cbfab145251ad8386150",
+      "tableHash": "7792a9829ef14e6385631faf4f3484b863236c9d95b581da52fac1c3cdf81692",
       "scriptHash": "7925338d13624f82ca73024a5c5928c6d368b3833ff2d79a8f52c3e8d7699a28"
     },
     {
@@ -20104,7 +20104,7 @@ window.MODULE_DATA =
       "label": "论文层冻结主表",
       "table": "data/outputs/final/tables/primary_effects_frozen.csv",
       "script": "R/25_freeze_primary_effects.R",
-      "tableHash": "8b6173132ca8d00aaef84a9d9b688bb91281538b210907a38ef0cb03b7bd11c1",
+      "tableHash": "419c59a7cd50e1edce1f7f8fbfc876c393bbdbacbb52851f43ac6e1f17c5a6c4",
       "scriptHash": "d59031942bdbecb85c7ccbec67daa24b3e7e63644531baaff4d6b838b6a96d38"
     },
     {
@@ -20112,8 +20112,8 @@ window.MODULE_DATA =
       "label": "规范曲线",
       "table": "data/outputs/audits/tables/specification_curve_specs.csv",
       "script": "R/30_specification_curve.R",
-      "tableHash": "5bb11bfa361442ed2de20ab614e14972a3e8855d73f0b27ffb038d77bd18cc80",
-      "scriptHash": "fdec9e9770c32f9670c345e514bf1899f1e9bfa2c08fa28ffa8d21a2871efaa0"
+      "tableHash": "55344e67ce1b7ec41d5a05a3afe8c90765e4ec7f0305ea7fca183a1dadeae029",
+      "scriptHash": "6e41d924339473fa553793fc3fab4e48717d3b8dfea77677ac746bebcd33b2f0"
     },
     {
       "id": "E15",
