@@ -394,7 +394,7 @@ window.DASH_STATES = {
     answer: "看六个读数：大规模份额、支持层数、出版流程 CI、图像 3 日、网络超额、零对照。",
     boundary: "监测不生成出版社或作者排名。",
     verdict: "触发器", tone: "watch",
-    denom: "4 项监测 · 2 条分诊路径",
+    denom: "4 项监测 · 2 条批次路径",
     evidence: ["E07", "E08", "E09", "E12"],
     source: "报告结论与 ADR 0012"
   },
@@ -653,7 +653,7 @@ Object.assign(window.DASH_STATES.close, {
   metrics: [
     { v: "6", l: "触发器" },
     { v: "4", l: "监测读数" },
-    { v: "2", l: "分诊路径" },
+    { v: "2", l: "批次路径" },
     { v: "0", l: "出版社排名" }
   ],
   glyphs: [
