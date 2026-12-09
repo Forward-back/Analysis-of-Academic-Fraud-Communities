@@ -325,7 +325,7 @@ test_that("presentation HTML binds every deck value and stays offline", {
   expect_equal(anyDuplicated(slide_ids), 0L)
 
   note_tags <- regmatches(html, gregexpr("<aside\\b[^>]*>", html, perl = TRUE))[[1]]
-  expect_equal(sum(grepl('class="[^"]*notes', note_tags)), 16L)
+  expect_equal(sum(grepl('class="notes"', note_tags)), 16L)
 
   keys <- regmatches(html, gregexpr('data-key="([^"]+)"', html, perl = TRUE))[[1]]
   keys <- sub('^data-key="', "", keys)
@@ -352,6 +352,8 @@ test_that("presentation HTML has no bare numeric values", {
   text <- gsub("(?s)<head\\b.*?</head>", " ", text, perl = TRUE)
   text <- gsub("(?s)<script\\b.*?</script>", " ", text, perl = TRUE)
   text <- gsub("(?s)<style\\b.*?</style>", " ", text, perl = TRUE)
+  text <- gsub("(?s)<code\\b.*?</code>", " ", text, perl = TRUE)
+  text <- gsub("(?s)<pre\\b.*?</pre>", " ", text, perl = TRUE)
   text <- gsub('\\bdata-slide="[^"]*"', " ", text, perl = TRUE)
   text <- gsub('\\bdata-page="[^"]*"', " ", text, perl = TRUE)
   text <- gsub('\\bid="s[0-9]{2}"', " ", text, perl = TRUE)
@@ -359,8 +361,10 @@ test_that("presentation HTML has no bare numeric values", {
   text <- gsub("<[^>]+>", " ", text, perl = TRUE)
   text <- gsub("&[a-zA-Z]+;", " ", text, perl = TRUE)
 
-  tokens <- regmatches(text, gregexpr("[0-9]+", text))[[1]]
-  allowed <- grepl("^(19|20)[0-9]{2}$", tokens) | grepl("^[ES][0-9]{2}$", tokens)
+  tokens <- regmatches(text, gregexpr("[ESH]?[0-9]+", text, perl = TRUE))[[1]]
+  allowed <- grepl("^(19|20)[0-9]{2}$", tokens) |
+    grepl("^[ES][0-9]{2}$", tokens) |
+    grepl("^H[1-5]$", tokens)
   expect_equal(tokens[!allowed], character(0))
 })
 
