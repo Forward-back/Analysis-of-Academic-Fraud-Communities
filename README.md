@@ -108,6 +108,7 @@ $env:OPENALEX_API_KEY = "..."
 ```text
 .
 ├─ README.md
+├─ AGENTS.md        # Agent 路由入口：按任务指路 + 快测/全测命令
 ├─ CONTEXT.md
 ├─ CONTRIBUTING.md
 ├─ .github/         # PR 模板与 GitHub 协作配置
