@@ -2,7 +2,7 @@
 
 > 数据口径：所有数字来自 `reports/assets/presentation/deck-data.json`，由 `scripts/build_deck_data.R` 从冻结表生成。文案中的 `{{key}}` 对应 HTML 的 `data-key`，不得手写数字。
 > 叙事来源：`reports/final-report.md`（冻结版，commit 62d524c）。演示层只抽取结论、关键数字与图表，不复制全文。
-> 用语约束：只写治理资源投入与流程补强；不使用“按到达通道配置”“分诊”“预警”等表述。
+> 用语约束：只写治理资源投入与流程补强；不写事前判断、个案分流或风险评分。
 
 ## meta
 
