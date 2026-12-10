@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>中国大陆撤稿研究 · 原因、网络与批次治理</title>
-<meta name="description" content="中国大陆撤稿论文的原因标签、合作网络、2023 事件与出版社内批次治理：一份可复核的交互式研究报告。">
+<title>撤稿数据到底度量了什么？· 中国大陆撤稿论文的到达机制与治理线索</title>
+<meta name="description" content="中国大陆撤稿论文的到达机制与治理线索：原因标签、同社同日批次、非撤稿对照网络与 2023 治理事件的一份可复核长报告。">
 <link rel="stylesheet" href="assets/html-report/style.css">
 <link rel="stylesheet" href="assets/html-report/modules.css">
 </head>
@@ -13,25 +13,178 @@
 <a class="skip-link" href="#article">跳到正文</a>
 
 <header id="cover">
-  <div id="cover-leaves" class="leaf-stage cover-leaf-stage" aria-hidden="true"></div>
   <div class="cover-inner">
-    <div class="cover-kicker">研究审计 · 24,974 篇 · 6,794 个批次</div>
-    <h1 class="cover-title"><span class="t-ink">中国大陆撤稿研究</span><br><span class="t-accent">原因、网络与批次治理</span></h1>
-    <div class="cover-sub">同一批撤稿，四种解释：原因标签、出版社批次、合作网络、2023 事件。</div>
-    <p class="cover-question">2023 年的撤稿峰值，是出版社治理事件，还是普遍不端率上升？在同一出版社、同一年份内部，批次类型还能保留多少信息？网络结构能否提供独立于出版社的信号？</p>
-    <p class="cover-lede">我把 24,974 篇中国大陆撤稿论文拆成四层证据：通知原因标签、同社同日批次、非撤稿对照网络，以及 2023 年出版社清理事件；随后在出版社与通知年内部重估批次类型差异，并逐项写明每条结论的适用范围。</p>
-    <div class="cover-chips" aria-label="报告快捷入口">
-      <button class="chip" type="button" data-goto="sec-summary">四个结论</button>
-      <button class="chip" type="button" data-goto="sec-event">2023 事件</button>
-      <button class="chip" type="button" data-goto="sec-batch">批次类型</button>
-      <button class="chip" type="button" data-goto="sec-within">出版社内对比</button>
-      <button class="chip" type="button" data-goto="sec-network">网络负结果</button>
-      <button class="chip" type="button" data-goto="sec-paper">论文层负结果</button>
-      <button class="chip" type="button" data-goto="sec-judgment">判断矩阵</button>
+
+    <div class="rule-mark"></div>
+    <div class="kicker">管理动作 · 五块建议</div>
+    <h1>撤稿数据到底<span class="t-blue">度量了什么？</span></h1>
+    <p class="sub">中国大陆撤稿论文的到达机制与治理线索</p>
+    <p class="lede">报告不提供排名表；数据链最后落到五块能执行、也能复核的管理动作。</p>
+    <div class="meta">24,974 篇主样本 · 44,287 篇对照 · 数据冻结 2026-12-05</div>
+
+    <aside class="cover-side" aria-label="五块管理动作">
+      <div class="cs-title">五块动作</div>
+      <button class="cs-item" type="button" data-detail-target="#cover-metric"><span class="cs-no">01</span><span class="cs-body"><b>换度量</b><span class="cs-sub">流程指标替代排名</span></span></button>
+      <button class="cs-item" type="button" data-detail-target="#cover-invest"><span class="cs-no">02</span><span class="cs-body"><b>投入</b><span class="cs-sub">审计 · 工具 · 特刊</span></span></button>
+      <button class="cs-item" type="button" data-detail-target="#cover-org"><span class="cs-no">03</span><span class="cs-body"><b>组织</b><span class="cs-sub">专岗 · 看板 · 三轴</span></span></button>
+      <button class="cs-item" type="button" data-detail-target="#cover-dont"><span class="cs-no">04</span><span class="cs-body"><b>不做</b><span class="cs-sub">三类风险评分</span></span></button>
+      <button class="cs-item" type="button" data-detail-target="#cover-boundary"><span class="cs-no">05</span><span class="cs-body"><b>边界</b><span class="cs-sub">五条限制入制度</span></span></button>
+    </aside>
+
+    <div class="canvas">
+      <div class="canvas-label">管理动作 · 从度量到边界</div>
+      <div class="map">
+
+        <div class="node goal" id="cover-goal" data-detail-title="治理目标" data-detail="让撤稿数据可用、可复核、不越界。报告只做回溯性治理，不做事前预测或分诊。" data-detail-source="§10 边界">
+          <svg class="g-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+            <circle cx="10" cy="10" r="7"/><circle cx="10" cy="10" r="2.4"/>
+            <path d="M10 1.5v3M10 15.5v3M1.5 10h3M15.5 10h3"/>
+          </svg>
+          <div class="g-copy">
+            <div class="g-title">治理目标</div>
+            <div class="g-sub">可用 · 可复核 · 不越界</div>
+          </div>
+        </div>
+
+        <!-- 01 换度量 -->
+        <div class="column c1">
+          <div class="head metric" id="cover-metric" data-detail-title="换度量" data-detail="停用对外撤稿总数与排名，改用批次化占比、分通道时滞、原因族构成与零对照比例。对应 §10.1。" data-detail-source="§10.1">
+            <span class="h-badge"><svg class="h-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+              <path d="M3 17V11M8 17V7M13 17V4M18 17V9"/>
+              <path d="M2 17h17"/>
+            </svg></span>
+            <div class="h-title">换度量</div>
+            <div class="h-sub">停用排名，改用流程指标</div>
+            <div class="h-metric"><b>4</b><span>项指标</span></div>
+          </div>
+          <div class="chip metric" data-detail-target="#cover-metric" style="top:86px;"><i></i>批次化占比 59.0%</div>
+          <div class="chip metric" data-detail-target="#cover-metric" style="top:128px;"><i></i>分通道时滞 508 / 885 / 652 天</div>
+          <div class="chip metric" data-detail-target="#cover-metric" style="top:170px;"><i></i>原因族构成 · 零对照 2,776 篇</div>
+        </div>
+
+        <!-- 02 投入 -->
+        <div class="column c2">
+          <div class="head invest" id="cover-invest" data-detail-title="投入" data-detail="主动组合审计、行业公共检测工具、特刊与客座编辑治理；先试点，再评估。对应 §10.2。" data-detail-source="§10.2">
+            <span class="h-badge"><svg class="h-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+              <circle cx="9" cy="9" r="5.5"/><path d="M13 13l4 4"/><path d="M7 9h4M9 7v4"/>
+            </svg></span>
+            <div class="h-title">投入</div>
+            <div class="h-sub">三笔投入，先试点再评估</div>
+            <div class="h-metric"><b>3</b><span>笔投入</span></div>
+          </div>
+          <div class="chip invest" data-detail-target="#cover-invest" style="top:86px;"><i></i>主动组合审计</div>
+          <div class="chip invest" data-detail-target="#cover-invest" style="top:128px;"><i></i>行业公共检测工具</div>
+          <div class="chip invest" data-detail-target="#cover-invest" style="top:170px;"><i></i>特刊与客座编辑治理</div>
+        </div>
+
+        <!-- 03 组织 -->
+        <div class="column c3">
+          <div class="head org" id="cover-org" data-detail-title="组织" data-detail="小型诚信分析岗、季度看板、三轴标准化；写不清职责与数据源就不设岗。对应 §10.4。" data-detail-source="§10.4">
+            <span class="h-badge"><svg class="h-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+              <circle cx="10" cy="4" r="2.4"/><circle cx="4" cy="16" r="2.4"/><circle cx="16" cy="16" r="2.4"/>
+              <path d="M10 6.4v4.2M4 13.6v-1.4h12v1.4"/>
+            </svg></span>
+            <div class="h-title">组织</div>
+            <div class="h-sub">小岗位 + 季度看板</div>
+            <div class="h-metric"><b>3</b><span>件动作</span></div>
+          </div>
+          <div class="chip org" data-detail-target="#cover-org" style="top:86px;"><i></i>小型诚信分析岗</div>
+          <div class="chip org" data-detail-target="#cover-org" style="top:128px;"><i></i>季度看板</div>
+          <div class="chip org" data-detail-target="#cover-org" style="top:170px;"><i></i>三轴标准化</div>
+        </div>
+
+        <!-- 使用条件 -->
+        <div class="conditions">
+          <div class="conditions-label">使用条件 · 写进制度</div>
+
+          <div class="cluster left">
+            <div class="cluster-head risk" id="cover-dont" data-detail-title="不做" data-detail="个人/团队风险评分、合作网络自动筛查、资助记录风险指标；没有证据支持。对应 §10.3。" data-detail-source="§10.3">
+              <svg class="h-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+                <circle cx="10" cy="10" r="7"/><path d="M5 15L15 5"/>
+              </svg>
+              <div class="h-title">不做</div>
+              <div class="h-sub">三类风险评分，没有证据支持</div>
+              <div class="h-metric"><b>0</b><span>条证据</span></div>
+            </div>
+            <div class="cond-chip risk" data-detail-target="#cover-dont" style="left:16px;"><i></i>个人 / 团队评分</div>
+            <div class="cond-chip risk" data-detail-target="#cover-dont" style="left:198px;"><i></i>网络自动筛查</div>
+            <div class="cond-chip risk" data-detail-target="#cover-dont" style="left:380px;"><i></i>资助风险指标</div>
+          </div>
+
+          <div class="cluster right">
+            <div class="cluster-head boundary" id="cover-boundary" data-detail-title="边界" data-detail="观察性关联、批次与出版社共线、子集外推有限；五条限制写进制度，不生成责任名单。对应 §10.5。" data-detail-source="§10.5">
+              <svg class="h-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2.2 2.2" aria-hidden="true">
+                <rect x="3" y="3" width="14" height="14" rx="2"/>
+              </svg>
+              <div class="h-title">边界</div>
+              <div class="h-sub">五条限制写进制度</div>
+              <div class="h-metric"><b>5</b><span>条限制</span></div>
+            </div>
+            <div class="cond-chip boundary" data-detail-target="#cover-boundary" style="left:16px;"><i></i>观察性关联</div>
+            <div class="cond-chip boundary" data-detail-target="#cover-boundary" style="left:198px;"><i></i>共线与外推</div>
+            <div class="cond-chip boundary" data-detail-target="#cover-boundary" style="left:380px;"><i></i>不生成责任名单</div>
+          </div>
+        </div>
+
+        <!-- wires -->
+        <div class="wires" aria-hidden="true">
+          <svg viewBox="0 0 1188 500" preserveAspectRatio="none" focusable="false">
+            <g fill="none" stroke="#8B99A7" stroke-width=".9" stroke-linecap="round">
+              <!-- goal bus -->
+              <path d="M594 56 V76"/>
+              <path d="M190 76 H998"/>
+              <path d="M190 76 V90"/>
+              <path d="M594 76 V90"/>
+              <path d="M998 76 V90"/>
+              <!-- column trees -->
+              <path d="M30 172 V283"/>
+              <path d="M30 199 H44"/>
+              <path d="M30 241 H44"/>
+              <path d="M30 283 H44"/>
+              <path d="M434 172 V283"/>
+              <path d="M434 199 H448"/>
+              <path d="M434 241 H448"/>
+              <path d="M434 283 H448"/>
+              <path d="M838 172 V283"/>
+              <path d="M838 199 H852"/>
+              <path d="M838 241 H852"/>
+              <path d="M838 283 H852"/>
+              <!-- columns to conditions -->
+              <path d="M190 318 V332 H998 V318"/>
+              <path d="M594 332 V344"/>
+              <!-- conditions trees -->
+              <path d="M290 408 V416"/>
+              <path d="M106 416 H470"/>
+              <path d="M106 416 V424"/>
+              <path d="M290 416 V424"/>
+              <path d="M470 416 V424"/>
+              <path d="M898 408 V416"/>
+              <path d="M714 416 H1078"/>
+              <path d="M714 416 V424"/>
+              <path d="M898 416 V424"/>
+              <path d="M1078 416 V424"/>
+            </g>
+            <g fill="#8B99A7">
+              <path d="M186 90 L190 96 L194 90 Z"/>
+              <path d="M590 90 L594 96 L598 90 Z"/>
+              <path d="M994 90 L998 96 L1002 90 Z"/>
+              <path d="M590 344 L594 350 L598 344 Z"/>
+            </g>
+          </svg>
+        </div>
+      </div>
     </div>
-    <div class="cover-anchor">数据：OpenAlex / Crossref / Retraction Watch 冻结样本；所有图读取冻结表，每张图附来源、分母、缺失规则与替代文本。</div>
+
+    <div class="legend">
+      <span class="item"><i class="sw blue"></i>换度量</span>
+      <span class="item"><i class="sw green"></i>投入</span>
+      <span class="item"><i class="sw lilac"></i>组织</span>
+      <span class="item"><i class="sw pink"></i>不做</span>
+      <span class="item"><i class="sw paper"></i>边界</span>
+      <span class="spacer"></span>
+      <span>数据冻结 2026-12-05 · 本地静态版</span>
+    </div>
   </div>
-  <div class="scroll-hint"><span class="line"></span><span>SCROLL</span></div>
 </header>
 
 <nav id="era-rail" aria-label="分析阶段">
@@ -39,249 +192,942 @@
   <div class="era-track" id="era-track"></div>
 </nav>
 
-<aside id="dash-rail" aria-label="数据面板">
+<aside id="dash-rail" aria-label="页边批注">
   <div id="dash-html"></div>
 </aside>
 
 <main id="article">
 
+<!-- ========================= 1 业务情境与问题定义 ========================= -->
 <section class="band" id="sec-summary">
+  <header class="band-head tone-blue">
+    <div class="band-inner">
+      <div class="sec-no">§1 · 业务情境与问题定义</div>
+      <h2>撤稿数据到底度量了什么？</h2>
+      <p class="dek">撤稿通知常被读成一纸结论，其实它也是一条治理记录：谁在哪个环节发现问题、以多大范围处理、在什么时间公开。报告先定义问题、字段与数据链，再给答案。</p>
+    </div>
+  </header>
+
   <div class="prose reveal">
-    <div class="sec-no">§1 · 执行摘要</div>
-    <h2>四个结论，先给答案</h2>
-    <p class="dek">2023 年的峰值，最像一次出版社批次治理；社内批次差异只能读成条件关联；网络特异性是一个负结果；因果解释超出证据。</p>
-    <p>24,974 篇撤稿论文中，10,028 篇集中在 2023 年。这份报告先回答峰值由谁、以什么节奏发出；再看同社同年的批次差异是否仍然存在，合作网络是否提供了独立信号。四组证据各有自己的分母，不能相加，也不能互相替代。</p>
-    <p>下面按“描述、条件关联、证伪、规范”四组证据展开；每节先给分母，再给结果，最后写明这条结论在哪里失效。</p>
+    <p>撤稿数据最常见的用法，是数一数哪个国家、哪个机构撤得多。这种用法有两个问题：一是到达时间受出版社流程支配，二是原因高度异质。对出版社而言，更可操作的问题是“哪一类失效、在哪个环节、以什么规模发生”；单纯比较谁撤得多，帮助有限。</p>
+    <div class="problem-grid" aria-label="问题定义">
+      <div class="problem-card">
+        <span>要回答</span>
+        <b>哪一类失效、在哪个环节、以什么规模到达？</b>
+      </div>
+      <div class="problem-card">
+        <span>怎么做</span>
+        <b>把通知读成治理事件，用四层证据交叉验证。</b>
+      </div>
+      <div class="problem-card">
+        <span>不做什么</span>
+        <b>不排名、不把撤稿等同主观造假、不做事前预测或分诊。</b>
+      </div>
+    </div>
+    <p>本报告把撤稿通知当作治理事件来读，记录谁发起、哪个流程失效、处理范围多大、何时公开。这四项信息合起来，构成一篇论文的“到达机制”；到达机制不同，能用的核查方式也不同。</p>
   </div>
+
   <div class="wide reveal">
-    <div class="evidence-stack" aria-label="四层证据栈">
-      <a class="es-layer" href="#sec-event">
-        <div class="es-no">层 1 · 描述</div>
-        <h3>2023 事件</h3>
-        <p>峰值如何到达：同日同社批次、出版社构成与原论文年份。</p>
-        <div class="es-q">回答：<b>峰值由谁、以什么节奏发出</b></div>
-      </a>
-      <a class="es-layer" href="#sec-within">
-        <div class="es-no">层 2 · 条件关联</div>
-        <h3>批次与社内</h3>
-        <p>控制出版社与通知年后，批次类型是否仍保留方向一致的差异。</p>
-        <div class="es-q">回答：<b>出版社×年内部还剩多少信息</b></div>
-      </a>
-      <a class="es-layer" href="#sec-network">
-        <div class="es-no">层 3 · 证伪</div>
-        <h3>网络负结果</h3>
-        <p>跨年重复合作是否撤稿特异：与 44,287 篇非撤稿对照同口径比较。</p>
-        <div class="es-q">回答：<b>网络能否独立提供撤稿信号</b></div>
-      </a>
-      <a class="es-layer" href="#sec-judgment">
-        <div class="es-no">层 4 · 规范</div>
-        <h3>判定与触发器</h3>
-        <p>哪些结论成立、哪些只是条件关联、看到什么就改判。</p>
-        <div class="es-q">回答：<b>结论的失效条件是什么</b></div>
-      </a>
+    <h3>五个递进问题</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>编号</th><th>问题</th><th>对应节</th></tr></thead>
+        <tbody>
+          <tr><td class="num">RQ1</td><td>时间与来源结构是否存在异常峰值</td><td>§4</td></tr>
+          <tr><td class="num">RQ2</td><td>合作结构、团队规模、发表年份与原因族是什么关系</td><td>§5、§7</td></tr>
+          <tr><td class="num">RQ3</td><td>撤稿网络是否具有超出一般科研合作的重复度</td><td>§6</td></tr>
+          <tr><td class="num">RQ4</td><td>撤稿是否以批次到达，批次类型与原因族如何对应</td><td>§5、§8</td></tr>
+          <tr><td class="num">RQ5</td><td>资助记录能否作为审计线索</td><td>附录 A</td></tr>
+        </tbody>
+      </table>
     </div>
+    <p class="table-note">五个问题对应五组分析，结果可以推翻预期。结论按“描述—关联—条件关联—线索”四级表述，越往后主张越弱，适用边界也越窄。</p>
   </div>
+
   <div class="wide reveal">
-    <div class="kpi-grid">
-      <div class="kpi accent"><div class="v">24,974</div><div class="l">中国大陆撤稿论文<br>主分析样本</div></div>
-      <div class="kpi"><div class="v">10,028</div><div class="l">2023 年撤稿论文<br>占全样本 40.2%</div></div>
-      <div class="kpi plum"><div class="v">8.1×</div><div class="l">跨年重复合作 / 零模型<br>对照 170.7×</div></div>
-      <div class="kpi"><div class="v">2,280</div><div class="l">出版社内主样本<br>611 批 / 10 层</div></div>
-    </div>
-    <div class="finding-grid">
-      <div class="finding"><div class="no">01 · 2023</div><h3>出版社批次治理事件</h3><p>10,028 篇中 84.2% 来自大规模批次，Hindawi 占 80.1%，原论文发表于 2021–2022 年的占 85.9%；时间线与出版社关刊、去索引、追加撤回一致。</p></div>
-      <div class="finding"><div class="no">02 · 批次</div><h3>出版社内仍保留条件关联</h3><p>出版流程 +56.3 个百分点、图像完整性 −22.0、剽窃/署名 −20.6；方向在剔除年份、放宽门槛与原发表年固定效应下保持，但期刊 FE 使量级明显缩小。</p></div>
-      <div class="finding"><div class="no">03 · 网络</div><h3>撤稿网络并不特异</h3><p>撤稿网络跨年重复合作是零模型的 8.1 倍，但非撤稿对照是 170.7 倍；按规模归一后二者接近，跨年重复合作是普通合作网络的共性。</p></div>
-      <div class="finding"><div class="no">04 · 边界</div><h3>条件关联，非排名</h3><p>批次类型与出版社高度共线，Hindawi 2023 不在主样本，图像完整性在 3 日窗口下翻为 +2.6；因果与出版社风险排名超出证据。</p></div>
+    <div class="mmap" id="design-map">
+      <div class="mmap-label">研究设计 · 从字段到模型</div>
+
+      <div class="mmap-band tone-mint">
+        <div class="mmap-band-title"><b>01 · 数据源</b><span>四条线</span></div>
+        <div class="mmap-nodes four">
+          <div class="mmap-node"><b>Retraction Watch</b><span>通知 / 日期 / 原因 / DOI</span></div>
+          <div class="mmap-node"><b>OpenAlex</b><span>作者 / 机构 / 国家 / 资助</span></div>
+          <div class="mmap-node"><b>Crossref</b><span>DOI / 出版元数据 / 资助</span></div>
+          <div class="mmap-node"><b>外部治理证据</b><span>公告 / 声明 / 财报 / 报道</span></div>
+        </div>
+      </div>
+
+      <div class="mmap-arrow"><span>清洗 · 主键 · 编码</span></div>
+
+      <div class="mmap-band tone-blue">
+        <div class="mmap-band-title"><b>02 · 关键字段</b><span>字段能解决什么</span></div>
+        <div class="mmap-nodes four">
+          <div class="mmap-node"><b>DOI</b><span>主键 / 折叠通知 / 对照匹配</span></div>
+          <div class="mmap-node"><b>撤稿日期</b><span>到达时点 / 同社同日批次</span></div>
+          <div class="mmap-node"><b>原因文本</b><span>三轴编码 / 原因族</span></div>
+          <div class="mmap-node"><b>作者·机构·国家</b><span>网络 / 国家确认 / 合作结构</span></div>
+          <div class="mmap-node"><b>发表年</b><span>撤稿时滞 / 2021–2022 集中</span></div>
+          <div class="mmap-node"><b>期刊·出版社</b><span>匹配层 / 批次 / 出版社×年 FE</span></div>
+          <div class="mmap-node"><b>资助</b><span>资助覆盖 / 项目编号 / 审计线索</span></div>
+          <div class="mmap-node"><b>引用 / OA</b><span>安慰剂 / 方向性检查</span></div>
+        </div>
+      </div>
+
+      <div class="mmap-arrow"><span>按分析单位派生</span></div>
+
+      <div class="mmap-band tone-pink">
+        <div class="mmap-band-title"><b>03 · 核心数据集</b><span>分母不同，不能相加</span></div>
+        <div class="mmap-nodes five">
+          <div class="mmap-node"><b>主样本</b><span>24,974 篇</span></div>
+          <div class="mmap-node"><b>匹配对照</b><span>44,287 篇</span></div>
+          <div class="mmap-node"><b>网络子集</b><span>14,827 篇</span></div>
+          <div class="mmap-node"><b>同社同日批次</b><span>6,794 批</span></div>
+          <div class="mmap-node"><b>社内主样本</b><span>2,280 篇</span></div>
+        </div>
+      </div>
+
+      <div class="mmap-arrow"><span>按问题选模型</span></div>
+
+      <div class="mmap-band tone-cobalt">
+        <div class="mmap-band-title"><b>04 · 模型与证据</b><span>五个问题，五种检验</span></div>
+        <div class="mmap-nodes five">
+          <div class="mmap-node"><b>批次类型学</b><span>2023 峰值 / 三类批次</span></div>
+          <div class="mmap-node"><b>条件 logistic</b><span>论文属性 / H1–H4</span></div>
+          <div class="mmap-node"><b>出版社×年</b><span>LPM + FE / 批次条件关联</span></div>
+          <div class="mmap-node"><b>网络零模型</b><span>重复合作超额</span></div>
+          <div class="mmap-node"><b>规范曲线</b><span>219 规格敏感性</span></div>
+        </div>
+      </div>
     </div>
   </div>
+
+  <div class="wide reveal">
+    <h3>字段：每个字段解决什么问题</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>字段</th><th>来源</th><th>能解决什么</th><th>用在哪里</th></tr></thead>
+        <tbody>
+          <tr><td>DOI</td><td>Retraction Watch / Crossref</td><td>主键；把多次通知折叠为论文；匹配对照</td><td>主样本、对照、网络</td></tr>
+          <tr><td>撤稿日期</td><td>Retraction Watch</td><td>到达时点；同社同日批次；2023 峰值</td><td>§4、§5、§8</td></tr>
+          <tr><td>原因文本</td><td>Retraction Watch</td><td>三轴编码与原因族；区分出版流程、图像、剽窃</td><td>§5、§8、§9</td></tr>
+          <tr><td>作者·机构·国家</td><td>OpenAlex</td><td>国家双源确认；合作结构与网络；机构距离</td><td>§6、§7</td></tr>
+          <tr><td>发表年</td><td>OpenAlex</td><td>撤稿时滞；2021–2022 集中；发表年固定效应</td><td>§4、§7、§9</td></tr>
+          <tr><td>期刊·出版社</td><td>Crossref / OpenAlex</td><td>匹配层；同社同日批次；出版社×年固定效应</td><td>§7、§8</td></tr>
+          <tr><td>资助</td><td>OpenAlex / Crossref</td><td>资助覆盖与项目编号；审计线索</td><td>附录 A</td></tr>
+          <tr><td>引用 / OA</td><td>OpenAlex</td><td>安慰剂与方向性检查</td><td>附录 A</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">字段选择遵循四条原则：能定位论文、能还原到达时点、能编码原因、能构造对照或网络。缺少哪一类，相应结论就只能降级表述。</p>
+  </div>
+
+  <div class="wide reveal">
+    <h3>模型：谁回答哪个问题</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>模型</th><th>回答的问题</th><th>分析单位</th><th>关键设定</th><th>对应节</th></tr></thead>
+        <tbody>
+          <tr><td>描述统计 + 批次类型学</td><td>2023 峰值如何构成；三类批次画像</td><td>论文 / 批次</td><td>同社同日；阈值 5 / 10 / 20 与 3 日窗口</td><td>§4–§5</td></tr>
+          <tr><td>条件 logistic</td><td>论文属性能否区分撤稿与对照（H1 / H2 / H4）</td><td>匹配层</td><td>条件 logistic；期刊聚类；12,373 / 22,198</td><td>§7</td></tr>
+          <tr><td>线性概率模型（LPM）</td><td>社内批次类型与原因族的条件关联</td><td>出版社×年层</td><td>出版社×年 FE；批次聚类；2,280 / 611 / 10</td><td>§8</td></tr>
+          <tr><td>网络零模型</td><td>跨年重复合作是否超出随机与对照</td><td>作者对</td><td>保持作者数 / 年度论文数；重连 200 次</td><td>§6</td></tr>
+          <tr><td>规范曲线</td><td>结论是否依赖建模选择</td><td>规格</td><td>219 个规格；因变量 / 匹配 / FE / 样本 / 聚类</td><td>§7</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">模型按问题选择，够用即可；每个模型的分母和失效条件写在对应章节。</p>
+  </div>
+
+  <div class="wide reveal">
+    <div class="finding-cards" aria-label="两条发现与一条规矩">
+      <article class="finding-card">
+        <div class="fc-no">发现一</div>
+        <h3>2023 峰值是出版社批次治理事件</h3>
+        <p>2023 年的 10,028 篇峰值由出版社批次化处理驱动，不能当作不端率的读数。峰值中 8,441 篇（84.2%）来自同社同日的大规模批次，其中 Hindawi 占 8,036 篇（80.1%）；85.93% 的原论文发表于 2021—2022 年。Clarivate 去索引、Wiley 追加撤回、Hindawi 关刊等外部治理动作，发生在本地通知峰值之前或同期。84.2% 只作构成描述，不作为因果证据。</p>
+        <a class="fc-link" href="#sec-event">进入 §4 · 2023 事件 →</a>
+      </article>
+      <article class="finding-card">
+        <div class="fc-no">发现二</div>
+        <h3>跨年重复合作不是撤稿特异信号</h3>
+        <p>跨年重复合作不是撤稿特异信号，H3 未获支持。撤稿网络的跨年重复合作是零模型的 8.13 倍，非撤稿对照网络是 170.73 倍。两个网络的年份锚不同，原始倍数不能直接比较。按每千作者对归一后，撤稿网络 15.71、对照网络 16.25，点估计接近，方向略偏对照网络更高，未做差值检验。判定用“未获支持”，不是“证伪”。</p>
+        <a class="fc-link" href="#sec-network">进入 §6 · 网络负结果 →</a>
+      </article>
+      <article class="finding-card">
+        <div class="fc-no">一条规矩</div>
+        <h3>批次结构不能事前预警或分诊</h3>
+        <p>批次结构只能说明撤稿怎么来的，不能事前预警或分诊。控制出版社×通知年后，主模型仍保留条件关联（出版流程 +56.3、图像 −22.0、剽窃/署名 −20.6 个百分点；2,280 篇/611 批/10 层），但批次是事后变量，原因标签来自出版社通知，报告也没有做判别力、校准与样本外验证。因此不做事前预测，不做个人或团队风险评分，也不把批次当预警信号。</p>
+        <a class="fc-link" href="#sec-within">进入 §8 · 规矩 →</a>
+      </article>
+    </div>
+  </div>
+
   <div class="prose reveal">
-    <p>下面把效应放回它能够成立的分母：先看 2023 事件，再看批次与社内差异，随后用网络做证伪，最后写判定边界。</p>
-    <aside class="analyst-note"><p>阅读纪律：先看分母，再看区间；先问“和谁比”，再问结论适用于哪个子集。报告中的“原因族”，是通知原因的多标签归类，学术不端认定需要另行程序。</p></aside>
+    <aside class="analyst-note"><p>先看分母，再看区间；先问“和谁比”，再问结论适用于哪个子集。报告中的“原因族”是通知原因的多标签归类；学术不端认定需要另行程序。</p></aside>
   </div>
 </section>
 
 <section class="band" id="sec-data">
+  <header class="band-head tone-pink">
+    <div class="band-inner">
+      <div class="sec-no">§2 · 数据资产与可用性</div>
+      <h2>数据资产：字段、样本与分母</h2>
+      <p class="dek">四条数据线、八个关键字段、五个核心数据集。每个数字回答不同问题，不能相加。</p>
+    </div>
+  </header>
+
   <div class="prose reveal">
-    <div class="sec-no">§2 · 数据与样本</div>
-    <h2>先把分母说清</h2>
-    <p class="dek">24,974 篇主分析论文、22,198 篇有匹配对照、14,827 篇网络完整子集、6,794 个同社同日批次、2,280 篇出版社内主样本；五组数字，回答五个不同问题。</p>
-    <p>主样本取自 OpenAlex 中国大陆撤稿论文，经过 DOI 与标题规范化、原因族映射和匹配层构建；网络分析限定在作者标识完整的子集，批次类型学使用全部主分析论文，出版社内对比再经过支持门槛筛选，只剩 2,280 篇。</p>
+    <p>数据来自四条线。Retraction Watch 提供撤稿通知、日期、原因文本与被撤 DOI；OpenAlex 补齐作者、机构、国家、主题、资助与引用；Crossref 交叉验证 DOI 与出版元数据；出版社公告、索引机构声明、财报与独立报道用于把 2023 年事件放回治理时间线。前三条用于统计，第四条只用于解释和对照，不参与建模。</p>
+    <p>样本口径逐层收口：原始通知 73,597 条，撤稿主事件 68,155 条，核心窗口 52,638 条，唯一 DOI 49,294 个。按作者国家筛出中国大陆候选 26,526 个，OpenAlex 精确匹配率 99.89%，国家确认率 94.27%；排除标题冲突 4 篇后，主分析论文为 24,974 篇。</p>
   </div>
+
   <div class="wide reveal">
-    <div id="sample-flow" data-module="sampleFlow"></div>
+    <div class="mmap" id="flow-data">
+      <div class="mmap-label">样本流 · 从通知到五个分析集</div>
+      <div class="mmap-band tone-mint band-chain">
+        <div class="mmap-band-title"><b>01 · 清洗</b><span>主键 · 逐层收口</span></div>
+        <div class="mmap-chain">
+          <div class="mmap-node"><b>原始通知</b><span>73,597</span></div>
+          <span class="chain-arrow">→</span>
+          <div class="mmap-node"><b>撤稿主事件</b><span>68,155</span></div>
+          <span class="chain-arrow">→</span>
+          <div class="mmap-node"><b>核心窗口</b><span>52,638</span></div>
+          <span class="chain-arrow">→</span>
+          <div class="mmap-node"><b>唯一 DOI</b><span>49,294</span></div>
+          <span class="chain-arrow">→</span>
+          <div class="mmap-node"><b>国家确认</b><span>24,974</span></div>
+        </div>
+      </div>
+      <div class="mmap-arrow"><span>按分析单位分支</span></div>
+      <div class="mmap-band tone-pink">
+        <div class="mmap-band-title"><b>02 · 核心数据集</b><span>分母不同，不能相加</span></div>
+        <div class="mmap-nodes five">
+          <div class="mmap-node"><b>主样本</b><span>24,974 篇</span></div>
+          <div class="mmap-node"><b>匹配对照</b><span>44,287 篇</span></div>
+          <div class="mmap-node"><b>网络子集</b><span>14,827 篇</span></div>
+          <div class="mmap-node"><b>同社同日批次</b><span>6,794 批</span></div>
+          <div class="mmap-node"><b>社内主样本</b><span>2,280 篇</span></div>
+        </div>
+      </div>
+      <div class="mmap-side"><b>零对照 2,776 篇</b><span>不进入论文层模型；其中 2023 年撤稿占 57.42%。</span></div>
+    </div>
   </div>
+
   <div class="wide reveal">
+    <h3>四条数据线：各自提供什么字段</h3>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>分析层</th><th>样本</th><th>用途</th><th>适用边界</th></tr></thead>
+        <thead><tr><th>数据线</th><th>提供的字段</th><th>能解决什么</th><th>在报告中的角色</th></tr></thead>
         <tbody>
-          <tr><td>主分析样本</td><td class="num">24,974 篇</td><td>原因标签、批次类型学</td><td>中国大陆主分析样本</td></tr>
-          <tr><td>匹配对照</td><td class="num">22,198 案例 / 44,287 对照</td><td>论文层结构比较</td><td>零对照 2,776 篇不进入模型</td></tr>
-          <tr><td>网络完整子集</td><td class="num">14,827 篇</td><td>合作网络与零模型</td><td>偏向小团队、低估图像族</td></tr>
-          <tr><td>同社同日批次</td><td class="num">6,794 批</td><td>批次类型学</td><td>会低估出版社全球真实批次</td></tr>
-          <tr><td>出版社内主样本</td><td class="num">2,280 篇 / 611 批</td><td>出版社×年固定效应</td><td>只覆盖 10 个支持层</td></tr>
+          <tr><td>Retraction Watch</td><td>通知、日期、原因文本、被撤 DOI</td><td>主样本与到达时点</td><td>主样本、批次、原因族</td></tr>
+          <tr><td>OpenAlex</td><td>作者、机构、国家、主题、资助、引用</td><td>网络、国家确认、论文层</td><td>网络、论文层、附录</td></tr>
+          <tr><td>Crossref</td><td>DOI、出版元数据、资助</td><td>校验 DOI 与出版信息</td><td>对照、匹配</td></tr>
+          <tr><td>外部治理证据</td><td>公告、声明、财报、报道</td><td>2023 治理时间线</td><td>只作解释，不参与建模</td></tr>
         </tbody>
       </table>
     </div>
   </div>
 
   <div class="wide reveal">
+    <h3>核心数据集：五个分母 + 一个子集</h3>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>可用性指标</th><th>数值</th><th>对解释的影响</th></tr></thead>
+        <thead><tr><th>数据集</th><th>N</th><th>关键字段</th><th>用途</th><th>边界</th></tr></thead>
         <tbody>
-          <tr><td>核心窗口有效 DOI 覆盖</td><td class="num">93.95%</td><td>论文层匹配依赖 DOI 与标题规范化</td></tr>
-          <tr><td>匹配对照覆盖</td><td class="num">22,198 / 24,974（88.9%）</td><td>零对照 2,776 篇不进入论文层模型</td></tr>
-          <tr><td>网络完整子集</td><td class="num">14,827（59.4%）</td><td>偏向小团队，低估图像完整性族</td></tr>
-          <tr><td>核心窗口未进入分析族或参照</td><td class="num">6.3%（3,304 / 52,638）</td><td>主样本内未归族为 4.1%（1,012 / 24,974），不强行归族</td></tr>
-          <tr><td>资助审计样本</td><td class="num">250（审计簇）</td><td>覆盖结论只描述审计簇</td></tr>
+          <tr><td>主样本</td><td class="num">24,974</td><td>DOI、日期、原因、国家</td><td>原因族、批次类型学</td><td>OpenAlex 确认的大陆撤稿论文</td></tr>
+          <tr><td>匹配对照</td><td class="num">22,198 / 44,287</td><td>年、期刊、类型、主题</td><td>论文层比较</td><td>零对照 2,776 不进入</td></tr>
+          <tr><td>机构地理完整</td><td class="num">12,373（55.7%）</td><td>机构、距离</td><td>条件 logistic</td><td>低于 70% 门槛，探索性</td></tr>
+          <tr><td>网络完整子集</td><td class="num">14,827（59.37%）</td><td>作者、机构、国家</td><td>零模型、审计簇</td><td>偏向小团队、低估图像族</td></tr>
+          <tr><td>同社同日批次</td><td class="num">6,794 批</td><td>出版社、日期、论文</td><td>批次类型学</td><td>行政处理单位的近似</td></tr>
+          <tr><td>社内主样本</td><td class="num">2,280 / 611 / 10</td><td>出版社×年、批次类型</td><td>LPM + FE</td><td>6 家出版社、10 个支持层</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="table-note">表 1 核心数据集。机构地理完整是主样本中机构字段完整、并配有对照的 12,373 篇案例，用于论文层 logistic；它是匹配集的子集，不单独算一个核心数据集。五个分母不能相加，也不能互相替代。</p>
   </div>
-  <div class="prose reveal">
-    <p>这些分母不是同一条漏斗上的损耗，而是不同问题的最小充分集：论文层需要对照，零对照因此被排除；网络层需要作者标识，完整子集因此偏向小团队；出版社层需要同社同日通知，批次因此会低估出版社跨样本的真实规模。缺失会改变结论的方向和强度，所以我在每个结果旁都保留了它的分母。</p>
-    <p>原因族由 112 个原始原因标签归并而来，允许同文多标签；主推断族是出版流程、图像完整性、剽窃/署名，数据完整性、研究伦理、材料/方法与错误控制保留为探索族或参照。原因族是多标签归类，学术不端认定需要另行程序。</p>
-    <p>零对照值得单独看：2,776 篇案例没有可用匹配对照，其中 1,594 篇撤稿于 2023 年；出版流程族的零对照率是 13.1%，图像完整性族只有 0.7%——缺失明显偏向流程族，不随机，论文层结果因此只适用于获得对照的案例。</p>    <p>匹配设计也决定了“可比较”的范围：22,198 个案例得到对照，但匹配层依赖学科、年份、出版社与来源字段，没有进入匹配的案例会形成选择性缺失；论文层结果只能读成“可匹配案例中的结构差异”，并限定在对应子集。</p>
 
+  <div class="wide reveal">
+    <h3>可用性检查：三组偏差</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>组别</th><th>检查项</th><th>数值</th><th>对解释的影响</th></tr></thead>
+        <tbody>
+          <tr><td class="grp" rowspan="2">网络选择</td><td>进入者 / 未进入者作者数均值</td><td class="num">3.55 / 5.43（标准化差异 -0.64）</td><td>网络子集偏向小团队</td></tr>
+          <tr><td>进入者 / 未进入者图像族占比</td><td class="num">10.5% / 17.3%</td><td>图像族在网络结论中被低估</td></tr>
+          <tr><td class="grp" rowspan="3">匹配前提</td><td>倾向得分共同支持区</td><td class="num">88.26%</td><td>正性条件不满足，匹配只作调整后比较</td></tr>
+          <tr><td>重叠样本有效样本量 / 极端权重</td><td class="num">37.71% / 45.91%</td><td>有效信息明显缩水</td></tr>
+          <tr><td>与案例共享作者的对照</td><td class="num">17,978 篇（40.59%）</td><td>对照并非完全独立</td></tr>
+          <tr><td class="grp">年份构成</td><td>2023 年样本占主样本</td><td class="num">40.15%</td><td>跨年比较容易被单年拖动</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">表 2 可用性检查。三组偏差决定表述强度：匹配样本只作调整后的比较，不作因果识别。</p>
+  </div>
+
+  <div class="wide reveal">
+    <details class="interactive-details">
+      <summary>交互明细：逐层查看排除规则与分母</summary>
+      <div id="sample-flow" data-module="sampleFlow"></div>
+      <p class="table-note">来源：analysis_sample_registry.csv；build_report_modules.R。这些分支的数字不能相加，它们回答的是不同问题。</p>
+    </details>
   </div>
 </section>
 
-
 <section class="band" id="sec-methods">
+  <header class="band-head tone-green">
+    <div class="band-inner">
+      <div class="sec-no">§3 · 数据治理与预处理</div>
+      <h2>治理：字段如何变成可比较的数据集</h2>
+      <p class="dek">三道坎、三轴编码、五种分析单位。每一步的排除和损失都有记录，可以复核。</p>
+    </div>
+  </header>
+
   <div class="prose reveal">
-    <div class="sec-no">§3 · 方法与判定</div>
-    <h2>先定问题，再定模型</h2>
-    <p class="dek">三个分析单位、三条假设、一条支持门槛；模型只回答“在什么条件下仍保留关联”，不回答“谁导致撤稿”。</p>
-    <p>研究设计沿三个单位展开。论文层比较撤稿案例与匹配非撤稿对照，用来看机构、地理与团队结构；网络层以作者为节点、合作论文为边，用团队构成零模型比较重复合作；出版社层把同一出版社、同一撤稿通知日的论文归为一个批次，再在出版社×通知年内部比较大规模批次与单篇通知。三个单位的缺失机制不同，我按各自机制分别处理。</p>
-    <p>原因标签先按“问题领域、证据状态、处理背景”三轴编码，再归并为 8 个原因族；主推断族是出版流程、图像完整性、剽窃/署名。原因族允许多标签，学术不端认定需要另行程序。</p>
-    <p>主模型是线性概率模型——说白一点，就是在同一出版社×年内比较两组的标签比例差异。结局为三个原因族各自的二值标记，暴露为“大规模批次 vs 单篇通知”，固定效应为出版社×撤稿通知年，标准误按批次聚类；估计量是风险差，也就是两组标签率的百分点差值。这是控制出版社与通知年后的条件关联，也就是同一层内部仍然存在的统计差异，不是因果效应；模型未调整团队、期刊或论文质量。</p>
-    <p>支持门槛在估计前冻结：同一出版社×通知年层内，大规模与单篇论文各至少 20 篇、各至少 5 个批次，出版社未知排除；放宽门槛（各 10 篇、各 3 批）只作敏感性。Hindawi 2023 只有 17 篇单篇通知，未达门槛，因此不在主样本。</p>
+    <p>第一道坎是“一条通知不等于一篇论文”。同一篇论文可能收到多次通知，一次通知也可能涉及多篇论文。处理办法是以 DOI 为主键，把通知折叠为论文级事件，保留最早撤稿日期作为到达时点；缺失 DOI 的记录不做猜测性合并，直接排除并记录在案。</p>
+    <p>第二道坎是国家归属。Retraction Watch 的作者国家字段既有缺失，也存在一条记录多个取值的情况；OpenAlex 的机构国家字段更完整，但依赖机构解析。本报告用两个来源互相确认：任一来源命中中国机构即纳入候选，再用 OpenAlex 的国家字段复核；冲突或无法解释的记录标记为待核，不进入主样本。</p>
+    <p>第三道坎是撤稿原因。原始原因是自由文本，同一个意思有几十种写法。本报告建立三轴编码：撤稿动作、流程环节、责任主体；编码对照表定版为 v2，覆盖 112 个原始标签，审计时保留出现至少 100 篇的 55 个标签。</p>
+    <div class="rule-callout"><p><strong>硬规则：</strong>遇到未登记的标签就停下来，先补登记表，再继续编码。这条规则会牺牲一点灵活性，但能保证原因族口径在全流程一致；轴名以本报告冻结版为准，不混用旧工作区的“问题领域、证据状态、处理背景”。</p></div>
   </div>
+
   <div class="wide reveal">
+    <div class="mmap" id="flow-preprocess">
+      <div class="mmap-label">预处理 · 三道坎与三个出口</div>
+      <div class="mmap-band tone-blue band-chain">
+        <div class="mmap-band-title"><b>01 · 三道坎</b><span>过了才进主样本</span></div>
+        <div class="mmap-chain">
+          <div class="mmap-node"><b>原始通知</b><span>73,597</span></div>
+          <span class="chain-arrow">→</span>
+          <div class="mmap-node"><b>DOI 主键</b><span>49,294</span></div>
+          <span class="chain-arrow">→</span>
+          <div class="mmap-node"><b>国家双源</b><span>24,974</span></div>
+          <span class="chain-arrow">→</span>
+          <div class="mmap-node"><b>三轴编码</b><span>112 → 55</span></div>
+        </div>
+      </div>
+      <div class="mmap-arrow"><span>按分析单位分流</span></div>
+      <div class="mmap-band tone-pink">
+        <div class="mmap-band-title"><b>02 · 三个出口</b><span>对照 / 网络 / 批次</span></div>
+        <div class="mmap-nodes three">
+          <div class="mmap-node"><b>匹配对照</b><span>44,287 篇 / 22,198 案例</span></div>
+          <div class="mmap-node"><b>网络子集</b><span>14,827 篇 / 59.37%</span></div>
+          <div class="mmap-node"><b>同社同日批次</b><span>6,794 批 / 24,974 篇</span></div>
+        </div>
+      </div>
+      <div class="mmap-side risk"><b>停止规则</b><span>未登记原因标签 → 先补登记表，再继续；不做猜测性归并。</span></div>
+    </div>
+  </div>
+
+  <div class="wide reveal">
+    <h3>字段工程：规则与缺失处理</h3>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>假设</th><th>预期</th><th>判定</th><th>证据边界</th></tr></thead>
+        <thead><tr><th>字段</th><th>处理规则</th><th>用途</th><th>缺失或冲突</th></tr></thead>
         <tbody>
-          <tr><td>H1 · 合作结构</td><td>出版流程族更可能出现跨层级、跨省合作</td><td><strong>不支持</strong></td><td>主模型方向相反；匹配层方向不完全一致，不写成“保护作用”</td></tr>
-          <tr><td>H2 · 图像地方化</td><td>图像完整性族更地方化</td><td><strong>弱且不稳健</strong></td><td>正距离与跨省方向弱，国际合作反向；只作探索性观察</td></tr>
-          <tr><td>H3 · 网络特异性</td><td>跨年重复合作是撤稿网络特异结构</td><td><strong>不成立</strong></td><td>对照网络倍数更高；按作者对规模归一后两网络接近</td></tr>
+          <tr><td>DOI</td><td>折叠通知，保留最早撤稿日期</td><td>主键、对照匹配</td><td>缺失直接排除</td></tr>
+          <tr><td>国家</td><td>任一来源命中中国机构 + OpenAlex 复核</td><td>主样本</td><td>冲突标待核</td></tr>
+          <tr><td>机构·作者</td><td>作者标识、机构、国家完整才进网络</td><td>网络子集</td><td>缺失不进网络</td></tr>
+          <tr><td>原因</td><td>三轴编码 v2；保留 ≥100 篇的 55 个标签</td><td>原因族</td><td>未登记停止补表</td></tr>
+          <tr><td>发表年</td><td>OpenAlex 出版年</td><td>时滞、发表年 FE</td><td>缺失标记，不猜测</td></tr>
+          <tr><td>批次</td><td>同社同日；阈值 5 / 10 / 20 与 3 日窗口</td><td>批次类型学</td><td>阈值做敏感性</td></tr>
+          <tr><td>对照</td><td>年、期刊、类型、主题逐层匹配</td><td>论文层比较</td><td>零对照 2,776</td></tr>
+          <tr><td>网络</td><td>作者标识完整，投影为作者对</td><td>零模型、审计簇</td><td>14,827 / 59.37%</td></tr>
         </tbody>
       </table>
     </div>
   </div>
-  <div class="prose reveal">
-    <p>稳健性分四类：替代批次定义、出版社留一法、批次规模剂量反应、期刊重叠子集加期刊固定效应；前三类检验结论是否依赖某个阈值或某一家出版社，第四类检验梯度有多少来自期刊构成。所有敏感性都报告，不按显著性挑选，主规则不因结果方向改变。</p>
-    <p>判定规则同样预先写定：若三个原因族方向一致、至少四个出版社的区间不含 0，且至少两个出版社单独估计同向，我才写“出版社与通知年之外保留条件关联”；若梯度主要来自单一出版社，或加入期刊固定效应后消失，就降级为出版社到达机制差异。报告不使用因果语言，也不生成出版社风险排名。</p>    <p>可复核性依赖三条约定：第一，所有图的数值都从冻结表读取，不在 HTML 里重算；第二，每个图至少记录分母、缺失规则、来源表、脚本与哈希；第三，稳健性与主结果放在同一套判定规则下，不按显著性挑选。读者可以通过图上的“来源与口径”看到这些信息，也可以回到 <code>data/outputs/audits/</code> 复核原始表。</p>
 
+  <div class="wide reveal">
+    <h3>分析单位与模型</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>分析单位</th><th>模型</th><th>样本</th><th>关键设定</th><th>对应节</th></tr></thead>
+        <tbody>
+          <tr><td>论文层</td><td>条件 logistic</td><td class="num">12,373 / 22,198</td><td>匹配集；期刊聚类</td><td>§7</td></tr>
+          <tr><td>出版社×年层</td><td>线性概率模型（LPM）</td><td class="num">2,280 / 611 / 10</td><td>出版社×年 FE；批次聚类</td><td>§8</td></tr>
+          <tr><td>作者对</td><td>网络零模型</td><td class="num">14,827 / 44,287</td><td>保持作者数 / 年度论文数</td><td>§6</td></tr>
+          <tr><td>批次</td><td>批次类型学</td><td class="num">6,794</td><td>同社同日；阈值敏感性</td><td>§5</td></tr>
+          <tr><td>规格</td><td>规范曲线</td><td class="num">219</td><td>因变量 / 匹配 / FE / 样本 / 聚类</td><td>§7</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="wide reveal">
+    <h3>三轴编码</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>编码轴</th><th>回答的问题</th><th>在本报告中的用途</th></tr></thead>
+        <tbody>
+          <tr><td>撤稿动作</td><td>这次处理是撤回、更正还是表达关注</td><td>区分撤稿主事件与其他通知</td></tr>
+          <tr><td>流程环节</td><td>失效发生在投稿、评议、出版还是发表后</td><td>形成出版流程等主推断族</td></tr>
+          <tr><td>责任主体</td><td>通知把责任指向作者、编辑还是出版社流程</td><td>解释通知文本的归责方式</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">表 3 三轴编码。轴名以冻结版为准，不混用旧工作区的“问题领域、证据状态、处理背景”。</p>
+  </div>
+
+  <div class="prose reveal">
+    <p>对照匹配采用递进策略：先按年、期刊、文献类型精确匹配；不足时放宽主题层级；仍不足时用年、领域、出版社补充匹配。网络子集的要求更严：作者标识、机构、国家三项完整才纳入，最终 14,827 篇。批次按同一出版社、同一撤稿日期归并：10 篇及以上为大规模批次，2—9 篇为小规模批次，单篇通知单独一类。按这个定义，24,974 篇论文归入 6,794 个批次。</p>
+  </div>
+
+  <div class="wide reveal">
+    <h3>批次定义与阈值敏感性</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>批次口径</th><th>大规模阈值</th><th>大规模批次数</th><th>覆盖论文（占比）</th><th>出版流程族占比</th></tr></thead>
+        <tbody>
+          <tr><td>同日（主口径）</td><td class="num">10 篇及以上</td><td class="num">206</td><td class="num">14,742（59.0%）</td><td class="num">79.3%</td></tr>
+          <tr><td>同日</td><td class="num">5 篇及以上</td><td class="num">497</td><td class="num">16,607（66.5%）</td><td class="num">76.8%</td></tr>
+          <tr><td>同日</td><td class="num">20 篇及以上</td><td class="num">93</td><td class="num">13,232（53.0%）</td><td class="num">81.3%</td></tr>
+          <tr><td>3 日窗口</td><td class="num">10 篇及以上</td><td class="num">240</td><td class="num">16,437（65.8%）</td><td class="num">77.0%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">表 4 批次定义与阈值敏感性。四组口径下，出版流程族占比始终在 77%—81%，方向不变、量级稳定。</p>
   </div>
 </section>
 
 <section class="band" id="sec-event">
-  <div class="prose reveal">
-    <div class="sec-no">§4 · 2023 事件</div>
-    <h2>2023：出版社批次治理事件</h2>
-    <p class="dek">10,028 篇撤稿中，8,441 篇来自大规模批次，Hindawi 占 8,036 篇；2023 年大规模批次的图像完整性族仅 1/8,441（约 0.01%）。</p>
-    <p>现有证据支持“出版社清理事件”的解释，国家不端率上升的解释缺少支持（<a class="ev-link" href="#ev-E02">E02</a>、<a class="ev-link" href="#ev-E03">E03</a>）；2021–2022 年发表的论文占 85.9%，说明通知集中发生在出版后的短窗口内；撤稿原因以出版流程为主，图像完整性族在大规模批次中几乎为零。</p>    <p>把时间线摊开，事件顺序并不神秘：3 月 Clarivate 去索引，4 月 Wiley 说明首批 511 篇并计划追加约 1,200 篇，5 月 Hindawi 关闭四个受特刊侵入的期刊；本地月度通知在 6–8 月升至 1,191、1,608、1,697 篇，12 月再回到 1,642 篇。6 月 21 日 Hindawi 同日 465 篇，是最大单批。</p>
-    <p>2023 主样本的原因构成，也支持“出版社清理”：出版流程族 7,122 篇（71.0%），图像完整性 673 篇（6.7%），剽窃/署名 432 篇（4.3%）；大规模批次的图像完整性族接近零，8,441 篇中只有 1 篇（约 0.01%）。这组组合更像特刊、评议与出版流程的集中处理。</p>
-    <p>当然，外部事件与本地通知日期的一致，只作描述证据：公开事件日期可能晚于内部决定，出版社清理、数据库追录与期刊去索引也可能同时发生；报告支持“时间上与出版社治理一致”，无法支持“某一次关刊导致某一个月峰值”。这也是我把 2023 只作描述层、不放进出版社内主模型的原因。</p>
+  <header class="band-head tone-lilac">
+    <div class="band-inner">
+      <div class="sec-no">§4 · 发现一：2023 峰值</div>
+      <h2>2023 峰值是出版社批次治理事件，<br>不是不端率读数</h2>
+      <p class="dek">10,028 篇集中在 2023 年；峰值中 8,441 篇（84.2%）来自同社同日的大规模批次，Hindawi 占 8,036 篇（80.1%）。</p>
+    </div>
+  </header>
 
+  <div class="prose reveal">
+    <h3>4.1 时间分布：2023 年不是渐变</h3>
+    <p>把 24,974 篇按撤稿年份排列：2012—2022 年缓慢上升，2023 年跳到 10,028 篇，占全样本 40.15%，2024 年回落到 3,691 篇，2025 年 2,529 篇。这个形状不像“科研诚信逐年恶化”的渐变，更像一次集中处理。峰值不是无数独立事件均匀叠加的结果；要判断它的性质，先看外部治理时间线，再看被撤论文的发表年份与出版社集中度，最后才看批次构成。</p>
   </div>
+
+  <figure class="engraving tone-blue" id="eng-event" aria-labelledby="eng-event-title">
+    <svg viewBox="0 0 1600 640" role="img" aria-labelledby="eng-event-title" preserveAspectRatio="xMidYMid meet">
+      <title id="eng-event-title">2023 年十二个月撤稿折线与外部治理动作：10,028 篇峰值、3 月 Clarivate 去索引、4 月 Wiley 追加撤回、5 月 Hindawi 关刊、12 月 Wiley 停用品牌。</title>
+      <g fill="none" stroke="#16202C" stroke-linecap="round" stroke-linejoin="round">
+        <text x="90" y="96" class="eng-text-hand" font-size="34" fill="#23409B" stroke="none">2023 · 十二个月</text>
+        <text x="90" y="140" class="eng-text-kai" font-size="21" fill="#46586A" stroke="none">月度撤稿论文数与外部治理动作</text>
+        <text x="90" y="300" class="eng-text-serif" font-size="148" font-weight="700" fill="#16202C" stroke="none">10,028</text>
+        <text x="94" y="346" class="eng-text-kai" font-size="23" fill="#16202C" stroke="none">篇撤稿论文</text>
+        <text x="94" y="386" class="eng-text-mono" font-size="15" fill="#52657A" stroke="none">占全样本 40.15%</text>
+        <text x="94" y="416" class="eng-text-mono" font-size="15" fill="#52657A" stroke="none">84.2% 来自大规模批次</text>
+
+        <!-- chart frame -->
+        <line x1="620" y1="500" x2="1530" y2="500" stroke-width="1.8" opacity=".8"/>
+        <line x1="620" y1="190" x2="620" y2="500" stroke-width="1.2" opacity=".45"/>
+        <line x1="620" y1="190" x2="1530" y2="190" stroke-width=".8" stroke-dasharray="4 5" opacity=".3"/>
+        <text x="620" y="176" class="eng-text-mono" font-size="12" fill="#52657A" stroke="none">篇 / 月</text>
+
+        <!-- month ticks -->
+        <g stroke-width="1" opacity=".45">
+          <line x1="680" y1="500" x2="680" y2="508"/>
+          <line x1="760" y1="500" x2="760" y2="508"/>
+          <line x1="840" y1="500" x2="840" y2="508"/>
+          <line x1="920" y1="500" x2="920" y2="508"/>
+          <line x1="1000" y1="500" x2="1000" y2="508"/>
+          <line x1="1080" y1="500" x2="1080" y2="508"/>
+          <line x1="1160" y1="500" x2="1160" y2="508"/>
+          <line x1="1240" y1="500" x2="1240" y2="508"/>
+          <line x1="1320" y1="500" x2="1320" y2="508"/>
+          <line x1="1400" y1="500" x2="1400" y2="508"/>
+          <line x1="1480" y1="500" x2="1480" y2="508"/>
+        </g>
+        <g class="eng-text-mono" font-size="12" fill="#52657A" stroke="none">
+          <text x="620" y="532" text-anchor="middle">1</text>
+          <text x="680" y="532" text-anchor="middle">2</text>
+          <text x="760" y="532" text-anchor="middle">3</text>
+          <text x="840" y="532" text-anchor="middle">4</text>
+          <text x="920" y="532" text-anchor="middle">5</text>
+          <text x="1000" y="532" text-anchor="middle">6</text>
+          <text x="1080" y="532" text-anchor="middle">7</text>
+          <text x="1160" y="532" text-anchor="middle">8</text>
+          <text x="1240" y="532" text-anchor="middle">9</text>
+          <text x="1320" y="532" text-anchor="middle">10</text>
+          <text x="1400" y="532" text-anchor="middle">11</text>
+          <text x="1480" y="532" text-anchor="middle">12</text>
+        </g>
+
+        <!-- area + line: 282,146,172,120,286,1191,1608,1697,964,1085,835,1642 -->
+        <path d="M620 453 L680 476 L760 471 L840 480 L920 452 L1000 302 L1080 232 L1160 217 L1240 339 L1320 319 L1400 361 L1480 226 L1480 500 L620 500 Z" fill="#2F55C8" fill-opacity=".06" stroke="none"/>
+        <path d="M620 453 L680 476 L760 471 L840 480 L920 452 L1000 302 L1080 232 L1160 217 L1240 339 L1320 319 L1400 361 L1480 226" stroke-width="3"/>
+        <path d="M622 456 L682 479 L762 474 L842 483 L922 455 L1002 305 L1082 235 L1162 220 L1242 342 L1322 322 L1402 364 L1482 229" stroke-width=".9" opacity=".28"/>
+        <circle cx="1160" cy="217" r="5.5" fill="#16202C"/>
+        <text x="1174" y="206" class="eng-text-mono" font-size="13" fill="#16202C" stroke="none">8 月 · 1,697</text>
+
+        <!-- event markers -->
+        <g stroke-width="1.2" dasharray="3 5" opacity=".75">
+          <line x1="772" y1="190" x2="772" y2="500"/>
+          <line x1="848" y1="190" x2="848" y2="500"/>
+          <line x1="928" y1="190" x2="928" y2="500"/>
+          <line x1="1478" y1="190" x2="1478" y2="500"/>
+          <line x1="1516" y1="190" x2="1516" y2="500"/>
+        </g>
+        <g fill="#2F55C8" stroke="none">
+          <circle cx="772" cy="190" r="4.5"/>
+          <circle cx="848" cy="190" r="4.5"/>
+          <circle cx="928" cy="190" r="4.5"/>
+          <circle cx="1478" cy="190" r="4.5"/>
+          <circle cx="1516" cy="190" r="4.5"/>
+        </g>
+        <g class="eng-text-kai" font-size="16" fill="#16202C" stroke="none">
+          <text x="800" y="124" text-anchor="end">3·20 Clarivate 去索引</text>
+          <text x="848" y="158" text-anchor="middle">4·4 Wiley 追加撤回</text>
+          <text x="900" y="124" text-anchor="start">5·2 Hindawi 关刊</text>
+          <text x="1478" y="158" text-anchor="end">12·6 Wiley 停用品牌</text>
+          <text x="1516" y="124" text-anchor="end">12·19 Hindawi 逾 8,000</text>
+        </g>
+        <text x="1000" y="580" class="eng-text-kai" font-size="17" fill="#46586A" stroke="none">6—8 月，本地出现多批 400 篇以上的同日撤回</text>
+        <line x1="1000" y1="560" x2="1360" y2="560" stroke-width=".8" opacity=".35"/>
+      </g>
+    </svg>
+    <figcaption class="chart-src">2023 年十二个月撤稿折线与外部治理动作；峰值 10,028 篇，占全样本 40.15%。</figcaption>
+  </figure>
+
+  <div class="prose reveal">
+    <h3>4.2 外部治理时间线先于或同期于本地峰值</h3>
+    <p>本地数据能说明“发生了什么”，不能说明“为什么”。为此登记外部治理证据：10 个来源、13 条声明，一级来源 6 个、二级来源 4 个，时间从 2023 年 3 月 20 日到 12 月 19 日。3 月 20 日，Clarivate 称超过 50 种被标记期刊未通过质量审查并被去索引；4 月 4 日，Wiley 高管称约 1,200 篇受损论文正在追加撤回，此前已发 511 篇撤稿；5 月 2 日，Hindawi 关闭 4 种被论文工厂严重侵入的期刊；6—8 月，本地出现多批 400 篇以上的同日撤回；12 月 6 日，Wiley 财报称 Hindawi 出版暂停使季度收入减少约 1,800 万美元，并宣布停用该品牌；12 月 12 日，Wiley 白皮书称需调查稿件数千篇；12 月 19 日，Retraction Watch 报道 Hindawi 当年撤回超 8,000 篇。</p>
+  </div>
+
   <div class="wide reveal">
-    <figure class="chart-frame" data-figure="event">
-      <div class="chart-head"><h4 class="chart-title">月度通知与出版社治理事件</h4><button class="src-btn" type="button">来源与口径</button></div>
-      <p class="chart-sub">2023 年月度撤稿论文数；下方日历按出版社筛选同日批次，事件 chip 对齐公开治理声明</p>
-      <div class="chart-body"><div id="event-console" data-module="event2023" role="group" aria-label="2023 年月度撤稿、批次日历与外部治理事件"><noscript><img src="assets/html-report/figures/2023_timeline.svg" alt="2023 年月度撤稿与治理事件静态图" width="481" height="297"></noscript></div></div>
-      <figcaption class="chart-src">来源：P3 本地 2023 事件表、外部治理证据表。悬停查看月份与事件，点击展开分母与批次卡。</figcaption>
+    <figure class="plate" data-figure="event">
+      <div class="plate-frame">
+        <div class="chart-head">
+          <div>
+            <h4 class="chart-title">月度通知与出版社治理事件</h4>
+          </div>
+          <button class="src-btn" type="button">来源与口径</button>
+        </div>
+        <p class="chart-sub">2023 年月度撤稿论文数；下方日历按出版社筛选同日批次，事件 chip 对齐公开治理声明。</p>
+        <div class="chart-body"><div id="event-console" data-module="event2023" role="group" aria-label="2023 年月度撤稿、批次日历与外部治理事件"><noscript><img src="assets/html-report/figures/2023_timeline.svg" alt="2023 年月度撤稿与治理事件静态图" width="481" height="297"></noscript></div></div>
+      </div>
+      <figcaption>图 1 月度撤稿与治理事件标记的先后。6 月后月度撤稿升到千篇量级，而关刊、去索引等动作发生在 3—5 月，治理动作先于或同期于撤稿公开。<span class="src">来源：P3 本地 2023 事件表、外部治理证据表。悬停查看月份与事件，点击展开分母与批次卡。</span></figcaption>
     </figure>
   </div>
-  <div class="wide reveal">
-    <div class="chart-pair">
-      <figure class="chart-frame" data-figure="batch_year">
-        <div class="chart-head"><h4 class="chart-title">年度构成：2023 的断点</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">大规模/小规模/单篇的论文占比，2012–2025</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/batch_year.svg" alt="年度批次类型堆叠面积图" width="467" height="283"></div>
-        <figcaption class="chart-src">来源：batch_typology_year_composition.csv。</figcaption>
-      </figure>
-      <figure class="chart-frame" data-figure="batch_families">
-        <div class="chart-head"><h4 class="chart-title">原因族：出版流程占主导</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">三类批次的论文占比与 Wilson 区间</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/batch_families.svg" alt="批次类型原因族构成点区间图" width="467" height="255"></div>
-        <figcaption class="chart-src">来源：batch_typology_family_composition.csv。</figcaption>
-      </figure>
-    </div>
-  </div>
+
   <div class="prose reveal">
-    <p>外部证据表登记 10 个来源、13 条事实声明：3–5 月的 Clarivate 去索引、Wiley 追加撤回、Hindawi 关刊等前置事件，早于本地 6–8 月大批次；12 月的品牌停用、全球破万与 Hindawi 逾 8,000 三条是事后确认，不用作前置证据。时间线一致不等于因果识别，但它足以否定“2023 峰值等于国家不端率”的解释。</p>
+    <p>这条时间线支持一个有限的结论：2023 年峰值与出版社层面的集中治理，在时间和规模上吻合。它不支持“某国科研诚信突然恶化”，也不支持把撤稿数换算成不端发生率。需要说明的是，外部事件与本地通知日期的一致只作描述证据：公开事件日期可能晚于内部决定，出版社清理、数据库追录与期刊去索引也可能同时发生；报告支持“时间上与出版社治理一致”，无法支持“某一次关刊导致某一个月峰值”。</p>
+
+    <h3>4.3 被撤论文集中在 2021—2022 年发表</h3>
+    <p>被撤论文的原始发表年份也支持这一判断：2021 年发表 2,124 篇、2022 年 6,493 篇，两年合计 85.93%。多数论文在发表后 1—2 年内被撤回，而不是陈年旧案被翻出；这与“集中审查、集中撤回”的节奏一致，与“长期积累后总爆发”的叙事不一致。被处理的是近期稿件，不是历史存量。</p>
+
+    <h3>4.4 出版社高度集中：Hindawi 占八成</h3>
+    <p>2023 年的 10,028 篇里，Hindawi 8,036 篇（80.14%）、Elsevier 481 篇（4.80%）、SAGE 208 篇（2.07%）；原因族中出版流程 7,122 篇（71.02%）、图像 673 篇（6.71%）、剽窃/署名 432 篇（4.31%）。出版社与原因族两个维度指向同一件事：峰值以出版流程失效为主，而且高度集中在一家出版社。这与“国家层面不端率突然上升”的解释不符，更接近出版社层面的集中处理。</p>
+
+    <h3>4.5 批次构成只作描述：84.2% 来自大规模批次</h3>
+    <p>按同社同日定义，24,974 篇中，14,742 篇（59.0%）来自大规模批次，5,332 篇（21.4%）来自小规模批次，4,900 篇（19.6%）是单篇通知。2023 年的 10,028 篇里，8,441 篇（84.2%）来自大规模批次。这个 84.2% 只说明峰值的构成，不作为因果证据；真正支撑“治理事件”判断的是前面的外部时间线、原始发表年份与出版社集中度。批次本身的类型学放在第 5 节。</p>
+  </div>
+
+  <div class="wide reveal">
+    <figure class="plate" data-figure="batch_year">
+      <div class="plate-frame">
+        <div class="chart-head">
+          <div>
+            <h4 class="chart-title">年度构成：2023 的断点</h4>
+          </div>
+          <button class="src-btn" type="button">来源与口径</button>
+        </div>
+        <p class="chart-sub">大规模 / 小规模 / 单篇的论文占比，2012—2025。</p>
+        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/batch_year.svg" alt="年度批次类型堆叠面积图" width="467" height="283"></div>
+      </div>
+      <figcaption>图 2 三类批次在每年的占比。大规模批次份额在 2023 年陡升，之前以单篇与小批次为主，之后回落。<span class="src">来源：batch_typology_year_composition.csv。</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="prose reveal">
+    <h3>4.6 什么情况下改判</h3>
+    <div class="rule-callout">
+      <p>这个判断有三条并列的改判条件，任一成立即改判。</p>
+      <ol>
+        <li><strong>峰值不集中。</strong>若 2023 年撤稿分散在大量出版社、期刊与月份，而不是少数批次。</li>
+        <li><strong>外部时间线不吻合。</strong>若本地通知峰值明显早于治理动作，或与关刊、去索引、追加撤回没有时间上的对应。</li>
+        <li><strong>控制出版社与年份后比例平稳。</strong>若第 8 节的出版社内比较中，大规模批次与单篇通知的原因族差异消失。</li>
+      </ol>
+      <p>前两条是描述性检验，第三条是条件比较；报告在对应位置给出分母与区间。</p>
+    </div>
     <aside class="analyst-note"><p>边界：月度峰值只用于事件拆解，不换算为国家不端率；2023 主样本中的 Hindawi 论文高度集中，2023 结论不外推到所有出版社。</p></aside>
   </div>
 </section>
 
-
+<!-- ========================= 5 发现一的证据链：批次类型学 ========================= -->
 <section class="band" id="sec-batch">
-  <div class="prose reveal">
-    <div class="sec-no">§5 · 批次类型学</div>
-    <h2>批次：两种到达机制</h2>
-    <p class="dek">24,974 篇论文分为 6,794 个同社同日批次；大规模批次覆盖 59.0% 论文，单篇通知占批次数 72.1%。</p>
-    <p>批次类型区分的是论文进入撤稿通知的机制：大规模批次接近出版社主导的出版流程清理，出版社集中、团队较小、时滞较短；单篇通知更接近图像与剽窃/署名问题，团队较大、时滞分化。批次类型与出版社高度共线——两者同时变化，很难分开——解释时我以出版社×年为条件；主模型只比较大规模批次与单篇通知，小规模批次不进入主估计，只在三水平敏感性中使用。</p>    <p>梯度先看原因族。大规模批次中出版流程族占 79.3%，图像 2.4%，剽窃/署名 2.1%；单篇通知分别是 14.8%、30.1%、31.6%。这组差距把“出版流程清理”和“图像/署名问题”分到两端。</p>
-    <p>团队规模也分化：大规模批次逐篇作者人数中位 3 人，单篇通知 5 人。批量通知更像出版社或特刊层面的集中处理，单篇更接近小团队或个体论文。</p>
-    <p>时滞上，大规模批次中位约 1.4 年，单篇约 1.8 年；批量通知更集中在出版后的短窗口。</p>
-    <p>这一梯度与出版社共线：全样本大规模批次的 60.6% 来自 Hindawi，2023 年更是 84.2% 的论文来自大规模批次。把批次类型当作独立于出版社的变量，等于把出版社的到达机制误写成批次本身的效应；剔除 2023 后梯度仍保留，但出版社构成解释了其中很大一部分。所以下一步必须在出版社×通知年内部比较；Hindawi 2023 的单篇数不达支持门槛，会落在主样本之外。</p>
+  <header class="band-head tone-blue">
+    <div class="band-inner">
+      <div class="sec-no">§5 · 发现一的证据链：批次类型学</div>
+      <h2>批次类型学：三种到达方式</h2>
+      <p class="dek">24,974 篇论文分为 6,794 个同社同日批次；批次越大，出版社越集中、团队越小、时滞越短、出版流程族占比越高。</p>
+    </div>
+  </header>
 
+  <div class="prose reveal">
+    <h3>5.1 三类批次</h3>
+    <p>2023 年峰值与大规模批次重叠，接下来要问：这些批次是什么形态，是否对应可识别的治理动作。把 206 个大规模批次、1,688 个小规模批次、4,900 个单篇通知放在一起，可以看到三类截然不同的画像。</p>
   </div>
+
   <div class="wide reveal">
-    <div id="threshold-lab" data-module="thresholdLab"></div>
+    <div class="flowmap" id="flow-batch">
+      <div class="flowmap-label">批次构造 · 同社同日 → 三类批次</div>
+      <div class="fm-flow">
+        <div class="fm-stage pastel-blue">
+          <div class="fm-kicker">01 · 批次定义</div>
+          <h4 class="fm-title">同一出版社 + 同一撤稿日 = 一批</h4>
+          <p class="fm-sub">24,974 篇 → 6,794 个批次</p>
+        </div>
+        <div class="fm-arrow" aria-hidden="true"></div>
+        <div class="fm-stage pastel-lilac">
+          <div class="fm-kicker">02 · 规模阈值</div>
+          <h4 class="fm-title">10 篇以上 / 2—9 篇 / 单篇</h4>
+        </div>
+        <div class="fm-branch">
+          <div class="fm-grid three">
+            <div class="fm-mini"><b>206</b><span>大规模批次 · 14,742 篇</span></div>
+            <div class="fm-mini"><b>1,688</b><span>小规模批次 · 5,332 篇</span></div>
+            <div class="fm-mini"><b>4,900</b><span>单篇通知 · 4,900 篇</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="fm-guard"><b>边界</b><span>批次是对行政处理单位的近似，不是天然类别；阈值做 5 / 10 / 20 与 3 日窗口敏感性。</span></div>
+    </div>
   </div>
+
   <div class="wide reveal">
-    <figure class="chart-frame" data-figure="batch_size">
-      <div class="chart-head"><h4 class="chart-title">规模分布：批次多，论文少；大规模相反</h4><button class="src-btn" type="button">来源与口径</button></div>
-      <p class="chart-sub">左：批次数占比；右：论文数占比；同一规模分箱的蝶状对照</p>
-      <div class="chart-body"><div id="batch-size-chart" class="event-chart" role="group" aria-label="批次规模蝶状条形图：批次数与论文数占比"><noscript><img src="assets/html-report/figures/batch_size.svg" alt="批次规模分布静态图" width="467" height="269"></noscript></div></div>
-      <figcaption class="chart-src">来源：batch_typology_batches.csv；24,974 篇、6,794 批。</figcaption>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>类型</th><th>批次</th><th>论文（占比）</th><th>出版族</th><th>图像族</th><th>剽窃族</th><th>时滞中位</th><th>团队中位</th></tr></thead>
+        <tbody>
+          <tr><td>大规模（≥10 篇）</td><td class="num">206</td><td class="num">14,742（59.0%）</td><td class="num">79.3%</td><td class="num">2.4%</td><td class="num">2.1%</td><td class="num">508 天</td><td class="num">3 人</td></tr>
+          <tr><td>小规模（2—9 篇）</td><td class="num">1,688</td><td class="num">5,332（21.4%）</td><td class="num">41.7%</td><td class="num">27.9%</td><td class="num">21.8%</td><td class="num">885 天</td><td class="num">5 人</td></tr>
+          <tr><td>单篇通知</td><td class="num">4,900</td><td class="num">4,900（19.6%）</td><td class="num">14.8%</td><td class="num">30.1%</td><td class="num">31.6%</td><td class="num">652 天</td><td class="num">5 人</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">表 4 三类批次的画像。规律是一句话：批次越大，出版社越集中、团队越小、时滞越短、出版流程族占比越高。</p>
+  </div>
+
+  <div class="prose reveal">
+    <p>居中看，小规模批次的出版社也比较分散，Elsevier 占 16.3%，图像与剽窃族合计接近一半。值得单独点出的是单篇通知——它的出版社分布最分散，图像与剽窃两族合计超过六成，不像同一家出版社的系统性动作，更接近一件件独立的个案。</p>
+    <p>批次规模还改变其他变量。大规模批次的撤稿时滞中位 508 天，单篇 652 天；团队规模中位，大规模 3 人、单篇 5 人；单作者论文占比，大规模 24.6%、单篇 3.7%。出版社集中度也随规模上升：大规模批次的 Hindawi 占 60.6%，前三合计 72.4%，HHI 0.382；单篇批次 Elsevier 占 14.6%，前三合计 31.6%，HHI 仅 0.055（HHI 是出版社集中度指数，越接近 1 越集中）。批次越集中，越像出版社治理动作；单篇越分散，越接近个案处理。三类画像对应三种到达方式：大规模像出版社自查或外部审计后的集中处理，小规模像期刊层面的问题发现，单篇更像举报后的个案处理。它们是处理单位的经验类型，不是互斥的因果类别；分类的价值是提示“哪一种核查能力会被调用”。</p>
+  </div>
+
+  <div class="wide reveal">
+    <figure class="plate">
+      <div class="plate-frame">
+        <h4 class="plate-title">批次阈值实验室</h4>
+        <p class="plate-sub">切换阈值与批次定义，查看大规模批次覆盖的论文数与出版流程族占比。</p>
+        <div id="threshold-lab" data-module="thresholdLab"></div>
+      </div>
+      <figcaption>图 3 批次定义与阈值敏感性。四组口径下，出版流程族占比始终在 77%—81%，方向不变。<span class="src">来源：batch_typology_sensitivity.csv；batch_within_publisher_definitions.csv。</span></figcaption>
     </figure>
   </div>
+
+  <div class="wide reveal">
+    <figure class="plate" data-figure="batch_size">
+      <div class="plate-frame">
+        <div class="chart-head">
+          <div>
+            <h4 class="chart-title">规模分布：批次多，论文少；大规模相反</h4>
+          </div>
+          <button class="src-btn" type="button">来源与口径</button>
+        </div>
+        <p class="chart-sub">左：批次数占比；右：论文数占比；同一规模分箱的蝶状对照。</p>
+        <div class="chart-body"><div id="batch-size-chart" class="event-chart" role="group" aria-label="批次规模蝶状条形图：批次数与论文数占比"><noscript><img src="assets/html-report/figures/batch_size.svg" alt="批次规模分布静态图" width="467" height="269"></noscript></div></div>
+      </div>
+      <figcaption>图 4 规模分布的尾部。10 篇以上的批次贡献近六成论文，阈值取 10 是描述性选择。<span class="src">来源：batch_typology_batches.csv；24,974 篇、6,794 批。</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="prose reveal">
+    <h3>5.2 批次类型与原因族分层</h3>
+    <p>原因族与批次规模的关系，是全文最稳定的描述性发现。大规模批次中，出版流程族占 79.3%（95% CI 即置信区间 78.7%—80.0%），图像族只占 2.4%，剽窃/署名族 2.1%；小规模批次对应 41.7%、27.9%、21.8%；单篇通知对应 14.8%、30.1%、31.6%。三个比例近乎单调，置信区间很窄。换句话说，批次越大，越由出版流程失效主导；批次越小，越接近图像与署名问题。</p>
+    <p>撤稿的“到达方式”与“失效环节”是耦合在一起的，不能把撤稿当同质事件来计数。如果所有撤稿交给同一支队伍逐篇核查，大规模批次会挤占资源；如果只按批次处理，单篇的图像与署名问题又会被漏掉。核查能力需要按批次类型分轨，这是后文建议的核心依据之一。但分轨只说明资源怎么配，不说明哪篇论文将来会被撤；这一区分在第 8 节会再展开。</p>
+  </div>
+
+  <div class="wide reveal">
+    <figure class="plate" data-figure="batch_families">
+      <div class="plate-frame">
+        <div class="chart-head">
+          <div>
+            <h4 class="chart-title">原因族：出版流程占主导</h4>
+          </div>
+          <button class="src-btn" type="button">来源与口径</button>
+        </div>
+        <p class="chart-sub">三类批次的论文占比与 Wilson 区间。</p>
+        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/batch_families.svg" alt="批次类型原因族构成点区间图" width="467" height="255"></div>
+      </div>
+      <figcaption>图 5 三类批次的族构成。出版流程族随规模上升，图像与剽窃族随规模下降。<span class="src">来源：batch_typology_family_composition.csv。</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="prose reveal">
+    <h3>5.3 2023 事件的构成</h3>
+    <p>2023 年的 10,028 篇涉及 69 家出版社、482 种期刊，但分布极不均。按出版社×通知日聚合，前五大同日批次全部来自 Hindawi：6 月 21 日 465 篇、6 月 28 日 464 篇、8 月 16 日 458 篇、7 月 19 日 457 篇、7 月 26 日 453 篇。月度曲线从 6 月抬升：7 月 1,608 篇、8 月 1,697 篇、9 月回落至 964 篇、10 月 1,085 篇、11 月 835 篇、12 月又升到 1,642 篇。批次节奏与月度节奏相互印证：峰值由多次集中撤回叠加而成，而非均匀分布。</p>
+    <p>2023 年样本按原因族拆开：出版流程 7,122 篇、伦理与合规 1,439 篇、错误控制 1,686 篇、图像 673 篇、剽窃/署名 432 篇；出版流程族一家独大，与大规模批次的构成一致。被撤论文中 2021 与 2022 年发表的最多，说明被处理的是近期特刊稿件，而不是历史存量。特刊、快速评审、论文工厂三个关键词在出版社公告中反复出现，与本地数据“近期、集中、出版流程”的特征吻合。</p>
+  </div>
+
   <div class="wide reveal">
     <div class="chart-pair">
-      <figure class="chart-frame" data-figure="batch_lag">
-        <div class="chart-head"><h4 class="chart-title">撤稿时滞：密度、箱线与批次点</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">非负有效时滞；长尾截断于 16 年</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/batch_lag.svg" alt="批次类型撤稿时滞云雨图" width="467" height="255"></div>
-        <figcaption class="chart-src">来源：batch_typology_lag_summary.csv。</figcaption>
+      <figure class="plate" data-figure="batch_lag">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">撤稿时滞：密度、箱线与批次点</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">非负有效时滞；长尾截断于 16 年。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/batch_lag.svg" alt="批次类型撤稿时滞云雨图" width="467" height="255"></div>
+        </div>
+        <figcaption>图 6 时滞分布的中位与尾部。大规模批次的中位时滞比单篇短约五个月。<span class="src">来源：batch_typology_lag_summary.csv。</span></figcaption>
       </figure>
-      <figure class="chart-frame" data-figure="batch_team">
-        <div class="chart-head"><h4 class="chart-title">团队规模：大规模批次更小</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">逐篇作者人数；横轴为 log10(x+1)</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/batch_team.svg" alt="批次类型团队规模山脊图" width="467" height="255"></div>
-        <figcaption class="chart-src">来源：batch_typology_team_distribution.csv。</figcaption>
+      <figure class="plate" data-figure="batch_team">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">团队规模：大规模批次更小</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">逐篇作者人数；横轴为 log10(x+1)。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/batch_team.svg" alt="批次类型团队规模山脊图" width="467" height="255"></div>
+        </div>
+        <figcaption>图 7 团队规模分布。大规模批次以 3 人左右的小团队为主，单篇团队更大，但本报告不作因果解释。<span class="src">来源：batch_typology_team_distribution.csv。</span></figcaption>
       </figure>
     </div>
   </div>
+
+  <div class="prose reveal">
+    <h3>5.4 阈值敏感性</h3>
+    <p>批次定义是人为的，必须检验结论对定义的依赖。同日阈值取 5 时，大规模批次 497 个、覆盖 16,607 篇（66.5%），出版流程族占 76.8%；阈值取 20 时，93 个批次、13,232 篇（53.0%），出版流程族占 81.3%。窗口放宽到 3 日、阈值取 10，则 240 个批次、16,437 篇（65.8%），出版流程族占 77.0%。四组口径下，出版流程族占比始终在 77%—81%，图像族在 1.2%—4.3%，方向不变、量级稳定。批次结论不是换个阈值就能造出来或抹掉的。</p>
+  </div>
 </section>
 
-<section class="band" id="sec-within">
+<!-- ========================= 6 发现二：网络负结果 ========================= -->
+<section class="band" id="sec-network">
+  <header class="band-head tone-pink">
+    <div class="band-inner">
+      <div class="sec-no">§6 · 发现二：网络负结果</div>
+      <h2>跨年重复合作不是撤稿特异信号</h2>
+      <p class="dek">撤稿网络 8.13 倍零模型，非撤稿对照 170.73 倍；按每千作者对归一后 15.71 对 16.25，H3 未获支持。</p>
+    </div>
+  </header>
+
+  <figure class="engraving tone-paper" id="eng-network" aria-labelledby="eng-network-title">
+    <svg viewBox="0 0 1600 640" role="img" aria-labelledby="eng-network-title" preserveAspectRatio="xMidYMid meet">
+      <title id="eng-network-title">两种尺子：左为观察值与零模型倍数的 8.13 对 170.73，年份锚不同不可直接比较；右为每千作者对超额的 15.71 对 16.25；底部写 H3 未获支持，不是证伪。</title>
+      <g fill="none" stroke="#16202C" stroke-linecap="round" stroke-linejoin="round">
+        <text x="80" y="82" class="eng-text-hand" font-size="38" fill="#23409B" stroke="none">两种尺子</text>
+        <text x="80" y="122" class="eng-text-kai" font-size="20" fill="#46586A" stroke="none">同一组网络，换一把尺子，结论的方向就变了</text>
+
+        <!-- left panel -->
+        <rect x="80" y="170" width="680" height="350" rx="3" stroke-width="1.4" opacity=".65"/>
+        <text x="108" y="206" class="eng-text-mono" font-size="14" fill="#52657A" stroke="none">观察 / 零模型倍数</text>
+        <g stroke-width=".9" opacity=".35">
+          <path d="M560 250 L620 218 L690 244 L722 300 L676 352 L604 338 L568 290 Z"/>
+          <path d="M620 218 L604 338 M568 290 L690 244 M676 352 L560 250"/>
+          <circle cx="560" cy="250" r="3.4"/><circle cx="620" cy="218" r="4.6"/><circle cx="690" cy="244" r="3.2"/>
+          <circle cx="722" cy="300" r="3.8"/><circle cx="676" cy="352" r="3.2"/><circle cx="604" cy="338" r="4.2"/>
+          <circle cx="568" cy="290" r="3"/>
+        </g>
+        <text x="108" y="272" class="eng-text-kai" font-size="21" fill="#16202C" stroke="none">撤稿网络</text>
+        <text x="108" y="340" class="eng-text-kai" font-size="21" fill="#16202C" stroke="none">非撤稿对照</text>
+        <text x="300" y="286" class="eng-text-serif" font-size="66" font-weight="700" fill="#16202C" stroke="none">8.13</text>
+        <text x="300" y="354" class="eng-text-serif" font-size="66" font-weight="700" fill="#16202C" stroke="none">170.73</text>
+        <text x="450" y="286" class="eng-text-mono" font-size="18" fill="#52657A" stroke="none">×</text>
+        <text x="508" y="354" class="eng-text-mono" font-size="18" fill="#52657A" stroke="none">×</text>
+        <rect x="108" y="418" width="520" height="66" rx="2" stroke-width="1.2" opacity=".8"/>
+        <text x="126" y="449" class="eng-text-kai" font-size="19" fill="#16202C" stroke="none">年份锚不同，不可直接比较</text>
+        <text x="126" y="472" class="eng-text-kai" font-size="14" fill="#52657A" stroke="none">撤稿网络以首次撤稿年为锚，对照网络以发表年为锚</text>
+
+        <!-- divider -->
+        <line x1="800" y1="190" x2="800" y2="500" stroke-width="1" opacity=".3"/>
+
+        <!-- right panel -->
+        <rect x="840" y="170" width="680" height="350" rx="3" stroke-width="1.4" opacity=".65"/>
+        <text x="868" y="206" class="eng-text-mono" font-size="14" fill="#52657A" stroke="none">每千作者对超额</text>
+        <g stroke-width=".9" opacity=".35">
+          <path d="M1320 258 L1376 226 L1440 252 L1468 312 L1418 360 L1350 344 L1322 296 Z"/>
+          <path d="M1376 226 L1350 344 M1322 296 L1440 252 M1418 360 L1320 258"/>
+          <circle cx="1320" cy="258" r="3.4"/><circle cx="1376" cy="226" r="4.6"/><circle cx="1440" cy="252" r="3.2"/>
+          <circle cx="1468" cy="312" r="3.8"/><circle cx="1418" cy="360" r="3.2"/><circle cx="1350" cy="344" r="4.2"/>
+          <circle cx="1322" cy="296" r="3"/>
+        </g>
+        <text x="868" y="272" class="eng-text-kai" font-size="21" fill="#16202C" stroke="none">撤稿网络</text>
+        <text x="868" y="340" class="eng-text-kai" font-size="21" fill="#16202C" stroke="none">非撤稿对照</text>
+        <text x="1058" y="286" class="eng-text-serif" font-size="66" font-weight="700" fill="#16202C" stroke="none">15.71</text>
+        <text x="1058" y="354" class="eng-text-serif" font-size="66" font-weight="700" fill="#16202C" stroke="none">16.25</text>
+        <text x="868" y="430" class="eng-text-kai" font-size="17" fill="#52657A" stroke="none">点估计接近，方向略偏对照网络更高；未做差值检验</text>
+
+        <!-- bottom -->
+        <line x1="300" y1="544" x2="520" y2="544" stroke-width="1.4" opacity=".6"/>
+        <line x1="1080" y1="544" x2="1300" y2="544" stroke-width="1.4" opacity=".6"/>
+        <text x="800" y="596" text-anchor="middle" class="eng-text-hand" font-size="42" fill="#16202C" stroke="none">H3 未获支持，不是证伪</text>
+      </g>
+    </svg>
+    <figcaption class="chart-src">两种尺子：原始倍数 8.13× / 170.73×；每千作者对 15.71 vs 16.25；H3 未获支持。</figcaption>
+  </figure>
+
   <div class="prose reveal">
-    <div class="sec-no">§6 · 出版社内对比</div>
-    <h2>社内、年内：还剩多少差异</h2>
-    <p class="dek">只有 10 个出版社×年层同时通过论文与批次门槛，主样本 2,280 篇、611 批；出版流程 +56.3 个百分点，图像完整性 −22.0，剽窃/署名 −20.6。</p>
-    <p>这一步把批次类型与出版社身份、通知年份拆开：在同一出版社、同一通知年内部比较大规模批次与单篇通知。支持门槛在估计前冻结，不放宽、不按结局补层，避免挑层。</p>
+    <h3>6.1 问题与口径</h3>
+    <p>H3 的直觉很朴素：如果撤稿论文来自论文工厂或封闭圈子，作者之间的重复合作应该异常地高。H3 有两个版本：注册版本问的是族间排序——哪一类原因族的跨年重复合作更强；对照网络版本问的是特异性——撤稿网络是否比同规模普通合作网络更重复。两个版本都不支持“重复合作是撤稿特异信号”。</p>
+    <p>检验需要三层对照：时间结构上，同一对作者跨年反复出现才算“重复合作”；对照组上，撤稿网络的重复边比例是否更高；零模型上，保持每篇作者数与年度论文数不变、随机重连，看观察值比期望高出多少。三层都通过，才能说“网络异常”。</p>
+    <p>网络构建走论文—作者二部图，再投影为作者对。撤稿网络包含 14,827 篇论文、46,074 名作者、118,528 个作者对事件、111,783 条唯一边，其中 4,587 条为跨年重复边，占 4.10%。对照网络包含 44,287 篇论文、180,861 名作者、677,689 个作者对事件、657,600 条唯一边，17,655 条跨年重复边，占 2.68%。粗看，撤稿网络的重复边比例更高；但这只是没有归一化的表象。</p>
+
+    <h3>6.2 基线：跨年重复合作</h3>
+    <p>零模型给出两个基线。对“重复边”，撤稿网络观察值 4,587，期望 4,008.55，比值 1.144；对照网络 17,655 对 13,377.48，比值 1.320。对“跨年重复边”，撤稿网络观察值 2,123，期望 261.09，比值 8.13（95% CI 7.79—8.50）；对照网络 11,079 对 64.89，比值 170.73（95% CI 167.59—173.97）。两个比值都远大于 1，说明重复合作在两类网络中都很常见；关键不在“有没有超额”，而在“谁的超额更大”。</p>
+    <p>口径注意：撤稿网络以首次撤稿年为时间锚，对照网络以发表年为锚。两个网络的年份结构不同，原始倍数 8.13 与 170.73 不能直接放在同一把尺子上比较；它们只作判定输入，规模归一指标才是主比较。</p>
+    <p>对照网络的跨年重复合作超额，大了一个数量级。只看原始计数，撤稿网络的重复边更多；一旦用零模型归一，撤稿网络的 8.13 倍远低于对照网络的 170.73 倍。原因在于，撤稿网络更集中在少数大团队、少数年份，随机期望本身就高；对照网络更分散，观察值相对期望的倍数自然就高。这个结果直接动摇了 H3 的直觉。</p>
   </div>
+
   <div class="wide reveal">
-    <div id="support-matrix" data-module="supportMatrix"><noscript><img src="assets/html-report/figures/forest_main.svg" alt="出版社内主效应森林图静态后备" width="481" height="294"></noscript></div>
-  </div>
-  <div class="wide reveal">
-    <figure class="chart-frame" data-figure="support_gate">
-      <div class="chart-head"><h4 class="chart-title">支持门槛：755 → 59 → 25 → 10</h4><button class="src-btn" type="button">来源与口径</button></div>
-      <p class="chart-sub">点击阶段查看排除口径；敏感性 16 层单列，不替换主样本</p>
-      <div class="chart-body"><div id="support-chart" class="support-chart" role="group" aria-label="支持门槛五阶段与排除口径"><noscript><img src="assets/html-report/figures/support_gate.svg" alt="支持门槛静态图" width="481" height="317"></noscript></div></div>
-      <figcaption class="chart-src">来源：batch_within_publisher_year_support.csv；support_status.csv。</figcaption>
+    <figure class="plate" data-figure="network">
+      <div class="plate-frame">
+        <div class="chart-head">
+          <div>
+            <h4 class="chart-title">观察 / 零模型倍数与归一化超额</h4>
+          </div>
+          <button class="src-btn" type="button">来源与口径</button>
+        </div>
+        <p class="chart-sub">切换查看：观察 / 零模型倍数；跨年重复合作每千作者对超额；撤稿网络 vs 非撤稿对照。</p>
+        <div class="chart-body"><div class="toggle-row" role="group" aria-label="网络指标切换"><button type="button" class="toggle-btn on" data-network-metric="raw">观察 / 零模型倍数</button><button type="button" class="toggle-btn" data-network-metric="per1000">每千作者对超额</button></div><div id="network-chart" class="event-chart" role="group" aria-label="撤稿网络与对照网络的跨年重复合作比较"><noscript><img src="assets/html-report/figures/network_specificity.svg" alt="撤稿网络与对照网络比较静态图" width="481" height="283"></noscript></div></div>
+      </div>
+      <figcaption>图 8 两个网络的规模、密度与重复边位置。撤稿网络更集中、更年轻，二者直接比较必须归一化。<span class="src">来源：control_network_comparison.csv；network_primary_signal.csv。</span></figcaption>
     </figure>
   </div>
+
+  <div class="prose reveal">
+    <h3>6.3 对照与归一化</h3>
+    <p>归一化有两种做法。第一种按作者对规模归一：每千个作者对事件中的跨年重复边，撤稿网络 15.71，对照网络 16.25，撤稿反而略低。两个点估计接近，方向略偏对照网络更高；本报告没有做差值检验，不把这点差异写成显著结论。</p>
+    <p>第二种做 1:1 匹配敏感性：把对照网络压到与撤稿同规模（22,184 篇案例、99,284 名作者、339,056 个作者对），重新跑零模型。结果，跨年重复边观察值 3,084，期望 51.68，比值 59.67，置换 p=0.005（随机重连极少给出这么大的超额），每千作者对超额 8.94；同一口径下，重复边观察值 4,813 低于期望 7,492.92，比值 0.642，超额 -7.90。也就是说，撤稿网络的“重复”主要体现在跨年结构上，而不是总体重复边数量；跨年比值虽高，同规模的对照网络也高。</p>
+    <p>H3 判定为“未获支持”（<code>h3_not_supported</code>），不用“证伪”。冻结规则要求重复合作既显著高于零模型，也显著高于同规模对照网络；第一条满足，第二条不满足。超额不能区分撤稿网络与一般科研合作网络，因此不能作为撤稿特异信号。幻灯片上写“H3 不成立”时，含义是“未获支持”，不是“已证伪”。这个负结果，阻止了把“合作网络异常”写进风险筛查指标。</p>
+
+    <h3>6.4 族内分层与审计簇</h3>
+    <p>为排除原因族混杂，再做族内分层零模型。出版流程族 9,155 篇，重复边观察值 1,357，期望 1,144.57，比值 1.186（p=0.001）；跨年重复边 429 对 65.19，比值 6.58。图像族 1,559 篇，重复边 1,786 对 1,852.32，比值 0.964（p=0.906），与随机无异；跨年重复边 944 对 209.14，比值 4.51。剽窃/署名族 1,607 篇，重复边 728 对 1,189.93，比值 0.612（p=1.0），显著低于随机；跨年重复边 456 对 155.11，比值 2.94。三族跨年比值 6.58、4.51、2.94，方向与“图像族最可疑”的预期相反。</p>
+    <p>审计簇是另一条线索。社区发现在撤稿网络中识别出 25 个簇，覆盖 375 名作者、308 篇论文（图像 141、出版流程 100、剽窃 72）。其中 8 个簇在族构成上富集；剔除头部出版社与 2023 年论文后，仍有 5 个。这个数量不足以支撑“存在系统性撤稿圈子”，只能作为待核验线索。</p>
+  </div>
+
+  <div class="wide reveal">
+    <figure class="plate">
+      <div class="plate-frame">
+        <h4 class="plate-title">审计簇：25 个簇的构成</h4>
+        <p class="plate-sub">切换全部论文、剔除头部出版社、剔除 2023 年论文三种口径，查看簇的富集数量。</p>
+        <div id="audit-galaxy" data-module="auditGalaxy"></div>
+      </div>
+      <figcaption>图 9 审计簇的族构成与富集口径。25 个簇只作人工核查线索，不升级为风险名单。<span class="src">来源：network_community_clusters.csv；cluster_enrichment.csv。</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="prose reveal">
+    <h3>6.5 判定与解释</h3>
+    <p>网络分析的方法论价值大于实质结论。它演示了如何把“重复合作”从计数变成可比较的超额，并用三种归一化互校；结论是，未归一化的网络指标会系统性高估撤稿网络的异常。管理上，不要用合作网络密度做风险评分；如果要用于审计，必须以同规模、同年份、同族的对照为基准。保留 25 个审计簇作人工核查线索，与“不做网络自动筛查”是两件事，不能混写成一条。</p>
+  </div>
+</section>
+
+<!-- ========================= 7 论文层 ========================= -->
+<section class="band" id="sec-paper">
+  <header class="band-head tone-green">
+    <div class="band-inner">
+      <div class="sec-no">§7 · 论文层：H1 逆向、H2 弱、H4 稳健</div>
+      <h2>论文层：三个方向，三种强度</h2>
+      <p class="dek">跨层级合作与撤稿负相关，团队规模的效应弱且不稳健，国际合作与撤稿正相关；机构完整率只有 55.7%，这一层统一标记为探索性。</p>
+    </div>
+  </header>
+
+  <div class="prose reveal">
+    <h3>7.1 论文层模型</h3>
+    <p>H1、H2、H4 都落在论文层：合作结构、团队规模、发表年份与原因族的关系。这一层回答的是：这些论文属性能不能把撤稿论文和匹配对照分开。答案是只能分开一点，而且方向与预期相反；所以报告不把论文属性写成风险清单。</p>
+    <p>模型采用条件 logistic 回归：把每篇撤稿论文和它的匹配对照放在同一层里对比，因变量是“是否撤稿”，自变量包括跨层级合作、国内跨省合作、国际合作、机构间地理距离、团队规模、发表年份与期刊固定效应。样本为机构地理完整的 12,373 篇案例及 22,198 篇对照。由于机构完整率只有 55.7%，这组结果统一标记为探索性，不进入管理建议的主依据。</p>
+  </div>
+
+  <div class="wide reveal">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>原因族</th><th>跨层级</th><th>国内跨省</th><th>国际合作</th><th>正距离</th><th>团队规模 IRR</th></tr></thead>
+        <tbody>
+          <tr><td>出版流程</td><td class="num">0.783（0.725—0.846）</td><td class="num">0.869（0.798—0.947）</td><td class="num">1.711（1.518—1.928）</td><td class="num">1.013（0.945—1.085）</td><td class="num">0.783</td></tr>
+          <tr><td>图像完整性</td><td class="num">0.691（0.612—0.781）</td><td class="num">0.725（0.623—0.844）</td><td class="num">1.237（1.005—1.523）</td><td class="num">0.812（0.720—0.916）</td><td class="num">0.919</td></tr>
+          <tr><td>剽窃/署名</td><td class="num">0.822（0.719—0.940）</td><td class="num">0.925（0.786—1.089）</td><td class="num">2.054（1.681—2.509）</td><td class="num">0.960（0.842—1.094）</td><td class="num">0.907</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">表 5 论文层条件 logistic 主效应。OR 小于 1，表示该特征在撤稿论文中更少见；大于 1，表示更常见。最后一列的 IRR 是团队规模每增加一个单位对应的相对变化。</p>
+  </div>
+
+  <div class="wide reveal">
+    <figure class="plate">
+      <div class="plate-frame">
+        <h4 class="plate-title">论文层主效应与规范曲线</h4>
+        <p class="plate-sub">点击效应格查看区间；切换规格分布，查看 219 个规格中系数落在 1 的哪一侧。</p>
+        <div id="paper-explorer" data-module="paperLayer"><noscript><img src="assets/html-report/figures/spec_density.svg" alt="规范曲线密度静态后备" width="467" height="340"></noscript></div>
+      </div>
+      <figcaption>图 10 每个系数在全部规格中的分布。跨层级的负向与国际合作的正向，在跨规格比较中方向都稳定。<span class="src">来源：primary_effects_frozen.csv；specification_curve_summary.csv。</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="prose reveal">
+    <h3>7.2 H1 逆向、H2 弱、H4 稳健</h3>
+    <p>H1 预期跨层级合作与撤稿正相关，理由是沟通成本高、责任容易分散。数据给出的方向相反：跨层级合作与出版流程、图像两类负相关，OR 分别为 0.783 与 0.691；与剽窃/署名也负相关（0.822）。三个区间都不含 1，负向关联稳定。H1 因此不被支持，而且属于“方向相反”的那种不支持。</p>
+    <p>H2 预期团队规模与撤稿正相关。三个点估计全部小于 1，出版流程族最明显（IRR 0.783），图像与剽窃族接近 1。方向与预期相反，效应量偏小，又受机构完整样本限制，判定为“弱且不稳健”。</p>
+    <p>H4 预期国际合作与撤稿正相关，尤其在图像与剽窃族。数据支持这一方向：出版流程 OR 1.711、图像 1.237、剽窃 2.054，三个区间均不含 1。机制解释要谨慎：可能来自跨国团队的内部举报或更严格的自查，也可能是因为这类论文更常被关注；本报告不区分这些机制，只报告关联。</p>
+
+    <h3>7.3 规范曲线</h3>
+    <p>为检验结果对模型设定的依赖，本报告跑了 219 个规格。所谓规格，就是把几种建模选择组合起来各跑一遍：因变量族三种，匹配口径三种，固定效应四种，样本限制三种，聚类层级两种。结果显示：跨层级合作在出版流程族 85.7% 的规格中 CI 小于 1，图像族 80.0%，剽窃族 61.9%；国际合作在出版流程族 89.5% 的规格中 CI 大于 1，剽窃族 73.7%，图像族只有 44.4%，且 11.1% 的规格 CI 小于 1。中位 OR 与主模型一致：跨层级 0.780、0.734、0.822；国际合作 1.711、1.237、2.043。</p>
+    <p>规范曲线把结论分成两档。跨层级的负向较稳健，尤其出版流程与图像族；国际合作的正向只在出版流程与剽窃族稳健，图像族不稳。国内跨省与地理距离更弱：国内跨省在 52.9%、58.8%、23.5% 的规格中 CI 小于 1；正距离在 17.6%、43.8%、0% 的规格中 CI 小于 1，基本不可解释。所以后文只把跨层级合作与国际合作写进解释。</p>
+    <aside class="analyst-note"><p>读法：OR 是条件关联；12 个机构/地理结局均为探索性，适用于完整匹配子集。规格数不等于独立检验，也不用于挑选更好看的模型。</p></aside>
+  </div>
+</section>
+
+<!-- ========================= 8 规矩：批次不能事前预警 ========================= -->
+<section class="band" id="sec-within">
+  <header class="band-head tone-lilac">
+    <div class="band-inner">
+      <div class="sec-no">§8 · 规矩：批次不能事前预警</div>
+      <h2>批次结构不能事前预警或分诊</h2>
+      <p class="dek">只有 10 个出版社×年层同时通过论文与批次门槛，主样本 2,280 篇、611 批；出版流程 +56.3 个百分点，图像完整性 −22.0，剽窃/署名 −20.6。</p>
+    </div>
+  </header>
+
+  <div class="prose reveal">
+    <h3>8.1 出版社内条件关联：设计</h3>
+    <p>论文层模型的弱点是出版社差异：撤稿标准、通知习惯与原因标注方式不同，跨社比较可能把出版社差异误读成论文特征差异。解决办法是在出版社内部比较：同一社、同一年内，比较大规模批次与单篇通知的标签率差异；出版社×年份作固定效应，也就是只吸收同一社同一年内部的共性，标准误按批次聚类。出版社的标注习惯被吸收，剩下的就是“批次处理方式”与“标签类型”之间的条件关联。</p>
+    <p>支持门槛先定后跑：每个出版社×年份层，至少要有足够的大规模批次论文与单篇论文。最终 10 个层、6 家出版社（Springer、Wiley、Elsevier、Springer-Nature、PLoS、Elsevier-Cell Press）通过门槛，覆盖 2,280 篇论文（大规模 1,745 篇、单篇 535 篇）、611 个批次（76 个大规模批、535 个单篇批）。Hindawi 2023 年只有 17 篇单篇，达不到门槛，被排除；这是支持门槛的结果，不是选择性剔除。</p>
+  </div>
+
+  <div class="wide reveal">
+    <figure class="plate">
+      <div class="plate-frame">
+        <h4 class="plate-title">支持门槛与出版社×年矩阵</h4>
+        <p class="plate-sub">点击矩阵格查看该层的论文数、批次数与支持状态；虚线格为敏感性层，不替换主样本。</p>
+        <div id="support-matrix" data-module="supportMatrix"><noscript><img src="assets/html-report/figures/forest_main.svg" alt="出版社内主效应森林图静态后备" width="481" height="294"></noscript></div>
+      </div>
+      <figcaption>图 11 哪些层通过门槛。能比较的层集中在 6 家出版社，外推应限定在这 6 家。<span class="src">来源：batch_within_publisher_year_support.csv；support_status.csv。</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="wide reveal">
+    <figure class="plate" data-figure="support_gate">
+      <div class="plate-frame">
+        <div class="chart-head">
+          <div>
+            <h4 class="chart-title">支持门槛：755 → 59 → 25 → 10</h4>
+          </div>
+          <button class="src-btn" type="button">来源与口径</button>
+        </div>
+        <p class="chart-sub">点击阶段查看排除口径；敏感性 16 层单列，不替换主样本。</p>
+        <div class="chart-body"><div id="support-chart" class="support-chart" role="group" aria-label="支持门槛五阶段与排除口径"><noscript><img src="assets/html-report/figures/support_gate.svg" alt="支持门槛静态图" width="481" height="317"></noscript></div></div>
+      </div>
+      <figcaption>图 12 支持门槛逐层收口。仅 10 个层进入主估计，分母与层数同时保留。<span class="src">来源：batch_within_publisher_year_support.csv；support_status.csv。</span></figcaption>
+    </figure>
+  </div>
+
   <div class="prose reveal">
     <p>先控制出版社与年份，再比较批次类型：批次类型与出版社、年份同时变化，Hindawi 的 2023 批次、Elsevier 的常规单篇、Springer 的年度清理，三者需要同一层内对照。固定效应把比较限制在同一出版社、同一通知年内部，代价是只有同时具备两类论文与足够批次的层才能进入估计，这就是支持门槛。</p>
     <p>为什么按批次聚类？同一批次的论文共享通知日、出版社、期刊与处理流程，按批次聚类是更保守的层级；若按论文聚类，区间会被系统性低估。报告同时给出论文数、批次数、出版社数与层数，避免把 2,280 篇误读成 2,280 个独立事件。</p>
-    <p>三个结果类别均判为条件关联支持：出版流程 5/6 家出版社同向、4 家区间不含 0；图像完整性与剽窃/署名 6/6 同向、各 4 家不含 0。该结果是出版社与年份之外的条件关联（<a class="ev-link" href="#ev-E07">E07</a>–<a class="ev-link" href="#ev-E10">E10</a>）。</p>
+
+    <h3>8.2 主效应</h3>
+    <p>主模型用线性概率模型估计风险差，按批次聚类。大规模批次论文的出版流程标签率，比同社同年的单篇论文高 56.33 个百分点（95% CI 49.79—62.87）；图像完整性标签率低 22.03 个百分点（-26.48—-17.59）；剽窃/署名标签率低 20.63 个百分点（-28.77—-12.48）。三个方向的置信区间都不含 0。出版社留一法——逐个剔掉一家出版社重估——显示方向稳定；分社看，出版流程族 5/6 家同向、4/6 家 CI 不含 0，图像与剽窃族 6/6 家同向、4/6 家 CI 不含 0。</p>
+    <p>这与第 5 节的描述性梯度一致，但含义更强：比较发生在同一出版社、同一年份内部，排除了“某出版社偏好标注出版流程”这类解释。大规模批次更像出版社的集中治理，对象集中在出版流程；单篇通知更多涉及图像与署名。两者属于不同环节的不同到达方式，并不是同一类问题在两种规模下的重复。</p>
   </div>
+
   <div class="wide reveal">
     <div class="table-wrap">
       <table>
@@ -293,170 +1139,247 @@
         </tbody>
       </table>
     </div>
+    <p class="table-note">表 6 出版社内主效应与期刊固定效应后的估计（百分点）。方向保留，量级明显缩小。</p>
+  </div>
+
+  <div class="prose reveal">
+    <h3>8.3 期刊构成分解</h3>
+    <p>出版社内比较仍可能受期刊构成影响：大规模批次集中在少数期刊，如果这些期刊本身偏好标注出版流程，结果就会被期刊构成解释。为此做三层分解。第一层，全样本主模型：出版流程 +56.33、图像 -22.03、剽窃 -20.63。第二层，限定在同时有大规模批次与单篇的期刊重叠子集（1,858 篇、298 批、75 个大规模批次、6 家出版社、47 种期刊、10 层）：出版流程降到 +31.23（22.66—39.80），图像 -12.88，剽窃 -16.60。第三层，在重叠子集内再加期刊固定效应（1,858 篇、298 批、75 个大规模批次、6 家出版社、47 种期刊、10 层）：出版流程进一步降到 +16.42（7.39—25.44），图像 -7.46，剽窃 -13.20。</p>
+    <p>三层分解说明：方向保留，量级明显缩小。出版流程的正向关联，一半以上来自期刊构成；图像与剽窃的负向关联也缩小，但仍不含 0。这是全文最重要的稳健性结果，也是报告把结论写成“条件关联”而不是“批次效应”的原因：批次与期刊高度共线，能把两者分开的只有重叠子集，而它的样本有限。</p>
+  </div>
+
+  <div class="wide reveal">
+    <figure class="plate" data-figure="journal">
+      <div class="plate-frame">
+        <div class="chart-head">
+          <div>
+            <h4 class="chart-title">期刊构成分解：衰减来自哪里</h4>
+          </div>
+          <button class="src-btn" type="button">来源与口径</button>
+        </div>
+        <p class="chart-sub">全样本 → 期刊重叠子集 → 期刊 FE；样本限制与期刊调整分开显示。</p>
+        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/journal_decomp.svg" alt="期刊构成衰减分解堆叠条形图" width="481" height="255"></div>
+      </div>
+      <figcaption>图 13 三条估计在加入期刊限制与期刊固定效应后如何移动。方向不变、幅度收缩。<span class="src">来源：batch_within_publisher_journal_decomposition.csv。</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="prose reveal">
+    <h3>8.4 读法</h3>
+    <p>出版社内结果不能读成“大规模批次导致出版流程问题”。它只能读成：在同一出版社、同一年、可比期刊范围内，被成批处理的论文更常被标注为出版流程问题，较少被标注为图像或署名问题。这个条件关联与“出版社集中处理特刊与评审流程”一致，也与“批次处理时原因标注趋于流程化”一致；数据无法区分这两者。第 10 节的建议只取方向，不取量级。</p>
+
+    <h3>8.5 规则层：为什么不能事前预警</h3>
+    <p>经验层之外，还有三条规则层的理由，决定这些条件关联不能升级为预警工具。</p>
+    <div class="rule-callout">
+      <p><strong>第一，批次是事后变量。</strong>同社同日批次只有在撤稿通知发出后才能定义；投稿前，作者、编辑或出版社都拿不到“这篇论文将来会不会落在某个批次里”的信息。批次反映的是处理方式，不是论文投稿时可见的特征。</p>
+      <p><strong>第二，原因标签是出版社通知的标注，不是独立裁定。</strong>同一问题可能被不同出版社标成不同原因；标签反映的是通知文本与出版社习惯，不是经过核验的过错认定。第 9 节限制里会再说明这一点。</p>
+      <p><strong>第三，没有做判别力、校准与样本外验证。</strong>本报告估计的是条件关联与风险差，不是预测模型；没有训练集/测试集划分，没有阈值选择，也没有在新样本上检验。即使出版社内关联稳定，也不能直接换算成“某篇论文的风险分数”。</p>
+    </div>
+    <p>因此，不做个人或团队的事前风险评分，不把批次当作预警信号，也不把原因标签当作个案处置依据。批次结构只用来回答“撤稿怎么到达、哪些流程环节需要补强”，这是回溯性的治理信息，不是前馈性的风险信号。</p>
+  </div>
+</section>
+
+<!-- ========================= 9 稳健性、证据分级与限制 ========================= -->
+<section class="band" id="sec-judgment">
+  <header class="band-head tone-blue">
+    <div class="band-inner">
+      <div class="sec-no">§9 · 稳健性、证据分级与限制</div>
+      <h2>判定矩阵：成立、条件成立与不回答</h2>
+      <p class="dek">每一条判断都写明证据、判定语言与失效条件：零对照集中在出版流程与 2023，图像完整性对 3 日窗口不稳健，期刊构成解释部分梯度，批次与出版社高度共线。</p>
+    </div>
+  </header>
+
+  <div class="prose reveal">
+    <p>判定语言只使用四档：支持、条件关联、弱且不稳健、不回答。这样读者可以直接看到“哪句话可以写、写到什么程度、什么情况下需要改判”，不需要在一层层防御句里自行拼合。</p>
+  </div>
+
+  <div class="wide reveal">
+    <figure class="plate">
+      <div class="plate-frame">
+        <h4 class="plate-title">判定矩阵：六条判断与失效条件</h4>
+        <p class="plate-sub">点击卡片查看证据编号、判定语言与可改判的触发条件。</p>
+        <div id="decision-matrix" data-module="decisionMatrix"></div>
+      </div>
+      <figcaption>图 14 判定矩阵。主判断、次判断与边界判断分别标注，每条都保留“什么情况下改判”。<span class="src">来源：ADRs 0003—0012；报告 §8—§10。</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="prose reveal">
+    <h3>9.1 四种挑战</h3>
+    <p>出版社内估计对设定的依赖有多大，用一个情景表看清。</p>
+  </div>
+
+  <div class="wide reveal">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>挑战</th><th>情景</th><th>出版流程</th><th>图像</th><th>剽窃</th><th>判断</th></tr></thead>
+        <tbody>
+          <tr><td>主模型</td><td>出版社×年 FE</td><td class="num">+56.33</td><td class="num">-22.03</td><td class="num">-20.63</td><td>基准</td></tr>
+          <tr><td>年份</td><td>剔除 2023</td><td class="num">+55.52</td><td class="num">-19.90</td><td class="num">-27.72</td><td>方向不变</td></tr>
+          <tr><td>年份</td><td>剔除 2025</td><td class="num">+61.55</td><td class="num">-16.89</td><td class="num">-17.99</td><td>方向不变</td></tr>
+          <tr><td>年份</td><td>原发表年 FE</td><td class="num">+51.08</td><td class="num">-15.78</td><td class="num">-16.99</td><td>方向不变</td></tr>
+          <tr><td>阈值</td><td>3 日窗口</td><td class="num">+55.41</td><td class="num">+2.64</td><td class="num">-29.85</td><td>图像翻正</td></tr>
+          <tr><td>样本</td><td>加入小规模</td><td class="num">+33.07</td><td class="num">-14.04</td><td class="num">-17.80</td><td>量级减半</td></tr>
+          <tr><td>门槛</td><td>放宽支持</td><td class="num">+59.33</td><td class="num">-23.95</td><td class="num">-20.98</td><td>方向不变</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">表 7 出版社内模型的情景估计（百分点）。阈值挑战是唯一明显的翻转：3 日窗口下，图像族从 -22.03 翻为 +2.64（-7.87—13.14），说明图像族的负向关联对批次定义敏感，不宜写成稳定结论。</p>
   </div>
 
   <div class="wide reveal">
     <div class="chart-pair">
-      <figure class="chart-frame" data-figure="robustness">
-        <div class="chart-head"><h4 class="chart-title">定义与留一法</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">替代批次定义 + 六种出版社留一法</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/robustness_grid.svg" alt="批次定义与出版社留一法稳健性网格" width="481" height="362"></div>
-        <figcaption class="chart-src">来源：batch_definitions.csv；leave_one_publisher_out.csv。</figcaption>
+      <figure class="plate" data-figure="robustness">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">定义与留一法</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">替代批次定义 + 六种出版社留一法。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/robustness_grid.svg" alt="批次定义与出版社留一法稳健性网格" width="481" height="362"></div>
+        </div>
+        <figcaption>图 15 不同定义与逐社剔除后的估计范围。结论对定义与单社剔除不敏感，敏感点在窗口长度。<span class="src">来源：batch_definitions.csv；leave_one_publisher_out.csv。</span></figcaption>
       </figure>
-      <figure class="chart-frame" data-figure="dose">
-        <div class="chart-head"><h4 class="chart-title">剂量反应：批次规模</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">单篇为参照；三族随批次规模变化</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/dose_response.svg" alt="批次规模剂量反应折线图" width="481" height="283"></div>
-        <figcaption class="chart-src">来源：batch_within_publisher_dose_response.csv。</figcaption>
+      <figure class="plate" data-figure="dose">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">剂量反应：批次规模</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">单篇为参照；三族随批次规模变化。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/dose_response.svg" alt="批次规模剂量反应折线图" width="481" height="283"></div>
+        </div>
+        <figcaption>图 16 规模从单篇到小规模再到大规模批次时估计如何变化。出版流程随规模上升，图像与剽窃下降。<span class="src">来源：batch_within_publisher_dose_response.csv。</span></figcaption>
       </figure>
     </div>
   </div>
-  <div class="wide reveal">
-    <figure class="chart-frame" data-figure="journal">
-      <div class="chart-head"><h4 class="chart-title">期刊构成分解：衰减来自哪里</h4><button class="src-btn" type="button">来源与口径</button></div>
-      <p class="chart-sub">全样本 → 期刊重叠子集 → 期刊 FE；样本限制与期刊调整分开显示</p>
-      <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/journal_decomp.svg" alt="期刊构成衰减分解堆叠条形图" width="481" height="255"></div>
-      <figcaption class="chart-src">来源：batch_within_publisher_journal_decomposition.csv。</figcaption>
-    </figure>
-  </div>
-  <div class="prose reveal">
-    <p>稳健性给出两个重要限制：出版社留一法与多数替代定义保持方向稳定，主结果不由单家出版社驱动；3 日窗口下图像完整性翻为 +2.6（−7.9 至 13.1），这是主要不稳健点。期刊重叠子集加期刊 FE 后，出版流程从 +56.3 降到 +16.4、图像从 −22.0 降到 −7.5、剽窃/署名从 −20.6 降到 −13.2，方向保留，量级明显缩小。</p>
-    <p>这里要区分三种“缩小”。</p>
-    <ul>
-      <li><strong>样本限制：</strong>期刊重叠子集只保留同时含两类论文的 47 个期刊；出版流程从 56.3 降到 31.2，图像从 −22.0 降到 −12.9，剽窃从 −20.6 降到 −16.6。可比较的期刊本身不同。</li>
-      <li><strong>期刊构成：</strong>再加期刊 FE 后，三族进一步降到 16.4、−7.5、−13.2；出版流程衰减最大，说明“期刊类型/期刊内处理”解释了一部分梯度。</li>
-      <li><strong>定义不稳：</strong>3 日窗口把图像完整性翻为 +2.6（−7.9 至 13.1），提示图像族的结果依赖“同日”这个批次定义。</li>
-    </ul>
-    <p>所以正确的写法是“在出版社与通知年内部，批次类型与原因族构成仍保留方向一致的条件关联；其中出版流程最依赖期刊构成，图像完整性最依赖批次定义，剽窃/署名相对最稳”。这三句话分别对应三种不同的治理含义，合并成一句“批次类型决定原因”会丢失限定。</p>
 
-  </div>
-</section>
-
-<section class="band" id="sec-network">
   <div class="prose reveal">
-    <div class="sec-no">§7 · 网络</div>
-    <h2>网络：撤稿并不特异</h2>
-    <p class="dek">撤稿网络的跨年重复合作是零模型的 8.1 倍，非撤稿对照网络的同一倍数是 170.7 倍；按规模归一后，两者接近。</p>
-    <p>这是一个明确的负结果：跨年重复合作在普通合作网络里更常见，撤稿网络并没有表现出比对照网络更强的跨年重复结构。把“重复合作”当成撤稿信号，会把所有大型合作网络都误判为异常。</p>    <p>H3 问的是：撤稿网络的跨年重复合作，是否比同等规模的普通合作网络更特异。“零模型”是按论文数、团队人数、年份、学科与出版社随机构造的网络基线；重复边超出它，只说明网络不是随机产物，不能说明撤稿特异。真正决定判断的是对照网络的倍数，零模型的显著性不够。</p>
-    <p>口径注意：撤稿网络以首次撤稿年为时间锚，对照网络以发表年为锚；原始倍数只作判定输入，规模归一指标才是主比较。</p>
-    <p>归一化把差异讲清楚：按每千作者对超额，撤稿网络重复边 4.88、跨年重复边 15.71，对照网络 6.31 与 16.25，跨年重复合作的实际强度基本相同，方向略偏对照网络更高。撤稿网络“8.13 倍”只支持“超出团队构成零模型”的表述（<a class="ev-link" href="#ev-E11">E11</a>），这也是我保留 25 个审计簇、但不把它们升级为风险名单的原因（<a class="ev-link" href="#ev-E12">E12</a>）。</p>
-    <p>审计簇（375 位作者、308 篇论文）是重复合作边的聚合线索：8/25 在全部论文口径下富集，剔除头部出版社与 2023 后仍有 5/25 富集。它们提示“值得进一步核验的合作结构”。网络完整率 59.4% 且偏向小团队、低估图像族，网络结论适用于完整子集。</p>
+    <p>年份挑战下方向全部保持，说明结论不是 2023 年单年驱动；样本挑战下，小规模效应约为大规模的一半，说明“批次”不是二元变量；定义挑战下逐社剔除，方向稳定。阈值挑战是唯一明显的翻转，图像族在 3 日窗口翻正。</p>
 
+    <h3>9.2 证据分级</h3>
   </div>
-  <div class="wide reveal">
-    <figure class="chart-frame" data-figure="network">
-      <div class="chart-head"><h4 class="chart-title">观察 / 零模型倍数与归一化超额</h4><button class="src-btn" type="button">来源与口径</button></div>
-      <p class="chart-sub">切换查看：观察/零模型倍数；跨年重复合作每千作者对超额；撤稿网络 vs 非撤稿对照</p>
-      <div class="chart-body"><div class="toggle-row" role="group" aria-label="网络指标切换"><button type="button" class="toggle-btn on" data-network-metric="raw">观察 / 零模型倍数</button><button type="button" class="toggle-btn" data-network-metric="per1000">每千作者对超额</button></div><div id="network-chart" class="event-chart" role="group" aria-label="撤稿网络与对照网络的跨年重复合作比较"><noscript><img src="assets/html-report/figures/network_specificity.svg" alt="撤稿网络与对照网络比较静态图" width="481" height="283"></noscript></div></div>
-      <figcaption class="chart-src">来源：control_network_comparison.csv；network_primary_signal.csv。</figcaption>
-    </figure>
-  </div>
-  <div class="wide reveal">
-    <div id="audit-galaxy" data-module="auditGalaxy"></div>
-  </div>
-  <div class="prose reveal">
-    <blockquote class="quote">跨年重复合作超额是普通合作网络共性，撤稿特异性的表述缺少支持；网络完整子集只覆盖 59.4% 主分析论文，网络结论适用于该子集。<cite>网络审计结论，2026-12</cite></blockquote>
-  </div>
-</section>
 
-
-<section class="band" id="sec-paper">
-  <div class="prose reveal">
-    <div class="sec-no">§8 · 论文层</div>
-    <h2>H1 与 H2：负结果与弱信号</h2>
-    <p class="dek">H1 预期出版流程族更可能出现跨层级与跨省合作，主模型方向相反；H2 只保留为弱且不稳健的探索性观察。</p>
-    <p>论文层使用条件 logistic——把每篇撤稿论文和它的匹配对照放在同一层里对比——比较撤稿案例与匹配非撤稿对照。机构与地理结局限定在机构、地理字段完整的匹配子集 12,373/22,198（55.7%），该完整率低于 70% 冻结门槛，因此 12 个主效应统一标记为探索性；OR 小于 1 表示撤稿案例低于匹配对照。</p>
-    <p>三个原因族的跨层级合作都低于对照，国际合作则高于对照，其中剽窃/署名的方向最稳定；图像完整性族的正距离概率低于对照，但该结果在作者去重叠后失去精度，只作弱信号。</p>
-  </div>
-  <div class="wide reveal">
-    <div id="paper-explorer" data-module="paperLayer"><noscript><img src="assets/html-report/figures/spec_density.svg" alt="规范曲线密度静态后备" width="467" height="340"></noscript></div>
-  </div>
-  <div class="prose reveal">
-    <p>规范曲线把“结果是否依赖分析选择”变成可见分布：跨层级负向在多数规格下保持，国际合作正向在多数规格下保持；但规格数不等于独立检验，也不用于挑选更好看的模型。主模型裁决仍以冻结表为准（<a class="ev-link" href="#ev-E13">E13</a>、<a class="ev-link" href="#ev-E14">E14</a>）。</p>
-    <aside class="analyst-note"><p>读法：OR 是条件关联；12 个机构/地理结局均为探索性，适用于完整匹配子集。</p></aside>
-  </div>
-</section>
-
-<section class="band" id="sec-judgment">
-  <div class="prose reveal">
-    <div class="sec-no">§9 · 判断与边界</div>
-    <h2>判定矩阵：成立、条件成立与不回答</h2>
-    <p class="dek">每一条判断都写明证据、判定语言与失效条件：零对照集中在出版流程与 2023，图像完整性对 3 日窗口不稳健，期刊构成解释部分梯度，批次与出版社高度共线。</p>
-    <p>判定语言只使用四档：支持、条件关联、弱且不稳健、不回答。这样读者可以直接看到“哪句话可以写、写到什么程度、什么情况下需要改判”，不需要在一层层防御句里自行拼合。</p>
-  </div>
-  <div class="wide reveal">
-    <div id="decision-matrix" data-module="decisionMatrix"></div>
-  </div>
-  <div class="wide reveal">
-    <figure class="chart-frame" data-figure="zero">
-      <div class="chart-head"><h4 class="chart-title">零对照：样本选择的边界</h4><button class="src-btn" type="button">来源与口径</button></div>
-      <p class="chart-sub">已匹配对照、2023 零对照与其他年份零对照的组内构成</p>
-      <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/zero_control.svg" alt="零对照与原因族构成堆叠条形图" width="481" height="255"></div>
-      <figcaption class="chart-src">来源：zero_control_mechanism_by_family.csv。</figcaption>
-    </figure>
-  </div>
   <div class="wide reveal">
     <div class="table-wrap">
       <table>
-        <thead><tr><th>稳健性设定</th><th>出版流程</th><th>图像完整性</th><th>剽窃/署名</th><th>支持/备注</th></tr></thead>
+        <thead><tr><th>级别</th><th>判断标准</th><th>本报告中的例子</th><th>进入管理建议</th></tr></thead>
         <tbody>
-          <tr><td>主设定：同日 10</td><td class="num">+56.3</td><td class="num">−22.0</td><td class="num">−20.6</td><td>2,280 篇 / 10 层</td></tr>
-          <tr><td>同日阈值 5</td><td class="num">+49.1</td><td class="num">−17.6</td><td class="num">−20.4</td><td>4,201 篇 / 21 层</td></tr>
-          <tr><td>同日阈值 20</td><td class="num">+73.5</td><td class="num">−33.9</td><td class="num">−36.4</td><td>457 篇 / 2 层，低支持</td></tr>
-          <tr><td>同社 3 日窗口 10</td><td class="num">+55.4</td><td class="num">+2.6</td><td class="num">−29.9</td><td>1,060 篇 / 4 层，图像翻转</td></tr>
-          <tr><td>出版社留一法</td><td class="num">51.2–60.1</td><td class="num">−24.5–−18.8</td><td class="num">−27.7–−18.0</td><td>六种剔除均同向</td></tr>
-          <tr><td>期刊 FE 后</td><td class="num">+16.4</td><td class="num">−7.5</td><td class="num">−13.2</td><td>重叠子集 1,858 篇 / 47 期刊</td></tr>
+          <tr><td>A</td><td>本地统计与外部治理证据方向一致</td><td>2023 峰值由集中批次构成</td><td>是</td></tr>
+          <tr><td>B</td><td>描述稳健、跨口径一致，缺外部对照</td><td>批次类型学、原因族梯度、资助覆盖</td><td>是</td></tr>
+          <tr><td>C</td><td>条件关联，控制出版社×年后方向稳定</td><td>出版社内批次比较</td><td>是，仅取方向</td></tr>
+          <tr><td>D</td><td>探索性、样本选择偏差明显</td><td>机构地理、网络族内、标签聚类</td><td>否，列为待研究</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="table-note">表 8 证据分级。管理建议只引用 A—C 级，D 级只作后续研究问题。</p>
   </div>
-  <div class="prose reveal">
-    <ul>
-      <li><strong>不是国家不端率：</strong>2023 峰值是出版社批次治理事件；月度峰值不能换算为国家不端率。</li>
-      <li><strong>不是因果效应：</strong>出版社内结果是观察性条件关联；期刊 FE 使量级明显缩小，3 日窗口下图像完整性翻为 +2.6。</li>
-      <li><strong>不是出版社排名：</strong>批次与出版社高度共线；报告不生成个人、机构或出版社风险分数。</li>
-      <li><strong>不是全样本外推：</strong>网络完整子集占 59.4%；出版社内主样本只有 2,280 篇、10 层。</li>
-      <li><strong>不是资助有无：</strong>无资助记录不等于无资助；项目编号重复不等于不端。</li>
-    </ul>    <p>上面五条边界中的三类失效模式，对应三种不同的样本与测量边界：零对照是选择失效，出版流程族的案例更容易没有对照，若把它当随机缺失，论文层结果会偏向有对照的案例；期刊构成是构成失效，大规模批次集中在某些期刊，期刊 FE 一加，梯度缩小，说明“批次差异”部分是“期刊差异”；批次定义是测量失效，3 日窗口把图像族翻正，说明图像族的“同日”与“近三日”不是同一个暴露。</p>
-    <p>什么会改变结论？如果替代批次定义下三族方向仍一致、出版社留一法不出现单家主导、期刊 FE 后区间仍不含 0，且零对照选择敏感性不改变量级，则“条件关联”可以保留；如果任何一条断裂，结论应降级为“特定定义下的描述”。我目前的选择是：主估计保留条件关联，但把 3 日图像翻转与期刊 FE 衰减写在结论旁边。</p>
 
+  <div class="wide reveal">
+    <figure class="plate" data-figure="zero">
+      <div class="plate-frame">
+        <div class="chart-head">
+          <div>
+            <h4 class="chart-title">零对照：样本选择的边界</h4>
+          </div>
+          <button class="src-btn" type="button">来源与口径</button>
+        </div>
+        <p class="chart-sub">已匹配对照、2023 零对照与其他年份零对照的组内构成。</p>
+        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/zero_control.svg" alt="零对照与原因族构成堆叠条形图" width="481" height="255"></div>
+      </div>
+      <figcaption>图 17 零对照不是随机缺失。2023 年与出版流程族是主要缺口，论文层结果只适用于获得对照的案例。<span class="src">来源：zero_control_mechanism_by_family.csv。</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="prose reveal">
+    <h3>9.3 限制</h3>
+    <div class="rule-callout">
+      <ol>
+        <li>观察性设计，不能识别因果。全文使用“关联、条件关联、线索”三个词，就是在标注这一边界。</li>
+        <li>样本选择：网络子集只覆盖 59.37%，进入者的作者数更少、图像族占比更低；机构完整样本只覆盖 55.7%。</li>
+        <li>对照非随机：2023 年与出版流程族的零对照比例高，匹配样本在期刊与领域上仍有残差。</li>
+        <li>原因标注是出版社行为，不是独立裁定；同一个问题可能被不同出版社标成不同原因。</li>
+        <li>出版社内比较只覆盖 6 家出版社、10 个层，外推有限。</li>
+        <li>2023 年样本占四成，跨年汇总容易被单年主导；关键处都给出了剔除 2023 的敏感性。</li>
+        <li>外部证据是治理叙事，不是独立审计；它支持时间线，不支持发生率换算。</li>
+        <li>批次是事后变量，原因标签是通知标注，报告没有做判别力、校准与样本外验证；任何事前预测或分诊用法都超出本报告证据。</li>
+      </ol>
+    </div>
+    <p>上面五条边界中的三类失效模式，对应三种不同的样本与测量边界：零对照是选择失效，出版流程族的案例更容易没有对照，若把它当随机缺失，论文层结果会偏向有对照的案例；期刊构成是构成失效，大规模批次集中在某些期刊，期刊 FE 一加，梯度缩小，说明“批次差异”部分是“期刊差异”；批次定义是测量失效，3 日窗口把图像族翻正，说明图像族的“同日”与“近三日”不是同一个暴露。</p>
+    <p>什么会改变结论？如果替代批次定义下三族方向仍一致、出版社留一法不出现单家主导、期刊 FE 后区间仍不含 0，且零对照选择敏感性不改变量级，则“条件关联”可以保留；如果任何一条断裂，结论应降级为“特定定义下的描述”。我目前的选择是：主估计保留条件关联，但把 3 日图像翻转与期刊 FE 衰减写在结论旁边。</p>
   </div>
 </section>
 
+<!-- ========================= 10 管理建议五块 ========================= -->
 <section class="band" id="sec-close">
-  <div class="prose reveal">
-    <div class="sec-no">§10 · 监测与行动</div>
-    <h2>把资源放在能复核的环节</h2>
-    <p class="dek">批次类型可以帮助编辑部回看处理方式，但批次是事后变量，不能事前预警，也不能替代个案判断，不能转成出版社或作者排名。</p>
-    <p>对大规模批次，优先核对特刊/客座编辑、同行评议记录与出版流程时间线；对单篇通知，优先核对图像重复、文本重复与署名/归属证据。两种路径需要不同的人力：前者是出版流程与评议审计，后者是图像取证与作者沟通。</p>
-  </div>
+  <header class="band-head tone-pink">
+    <div class="band-inner">
+      <div class="sec-no">§10 · 管理建议五块</div>
+      <h2>把资源放在能复核的环节</h2>
+      <p class="dek">换度量、投入、不做、组织、边界：五块建议都只引用 A—C 级证据，不生成出版社或作者排名。</p>
+    </div>
+  </header>
+
   <div class="wide reveal">
-    <div class="action-cards">
-      <article class="action-card">
-        <span class="ac-tag">路径 A · 大规模批次</span>
-        <h3>出版流程与评议审计</h3>
-        <ul>
-          <li>先看同社同日批次与特刊/客座编辑记录，再抽样核对评议流程。</li>
-          <li>把出版社×通知年的批次规模分布作为监测指标。</li>
-          <li>对异常月份，先查出版社治理动作，再判断是否需要扩大核查。</li>
-        </ul>
-        <p class="ac-dont">不要把这组论文写成“质量更低”或“出版社风险排名”。</p>
+    <div class="mgmt-cards">
+      <article class="mgmt-card" id="mgmt-metric">
+        <span class="mc-tag">建议 01 · 换度量</span>
+        <h3>停用对外排名，改用流程指标</h3>
+        <p>停止把对外撤稿总数、撤稿率排名当作治理读数。它们混合了出版社流程时滞、通知习惯与样本口径差异，不能直接比较国家、机构或团队。改用流程指标，分两层。</p>
+        <p><strong>现在能算的四项：</strong>批次化撤稿占比 59.0%（四组阈值范围 53.0%—66.5%）；分通道撤稿时滞中位数，大规模 508 天、小规模 885 天、单篇 652 天；原因族构成（大规模批次出版流程族 79.3%，单篇通知图像与剽窃族合计超过六成）；零对照比例（2,776 篇，占主样本 11.1%）。这四项都能在现有冻结表里复算，口径稳定。</p>
+        <p><strong>需新建字段的三项：</strong>主动发现占比（缺发起方字段）；特刊/高发文期刊事后抽检覆盖率（缺特刊名单与分母）；撤稿通知结构化完整率（缺通知级三轴完整性字段；现有的是 112 个原因标签的三轴映射）。这三项不补齐，就只能做描述，不能做跨机构比较。</p>
       </article>
-      <article class="action-card single">
-        <span class="ac-tag">路径 B · 单篇通知</span>
-        <h3>图像取证与署名核查</h3>
+
+      <article class="mgmt-card" id="mgmt-invest">
+        <span class="mc-tag">建议 02 · 投入</span>
+        <h3>三笔投入，先试点再评估</h3>
+        <p><strong>主动组合审计：</strong>可试点。验收看两项——审计产出率（每次审计发现的可核验问题数）与处理时滞（从线索到结论的时间）；“主动发现占比”因缺发起方字段，列为二期指标。</p>
+        <p><strong>行业公共检测工具：</strong>标“待评估”，不做“收益外溢”断言；先小范围试用，再定采购与否。</p>
+        <p><strong>特刊与客座编辑治理：</strong>分三层写——本地集中度事实（哪些出版社、期刊、年份集中）、外部机制假设（特刊组织、快速评审、论文工厂）、政策试点选项（抽检比例、客座编辑资格审查、特刊退出机制）。三层不能混成一句“加强治理”。</p>
+      </article>
+
+      <article class="mgmt-card risk wide-card" id="mgmt-dont">
+        <span class="mc-tag">建议 03 · 不做</span>
+        <h3>三类风险评分，没有证据支持</h3>
         <ul>
-          <li>优先核对图像重复、文本重复、署名与归属证据。</li>
-          <li>用图像完整性族的 3 日窗口敏感性提醒定义依赖。</li>
-          <li>把零对照比例作为论文层结果是否仍可比较的监测信号。</li>
+          <li><strong>不做个人或团队结构风险评分。</strong>H1 方向相反、H2 弱且不稳健，机构地理完整率只有 55.7%，这些属性不能支撑个体或团队评分。</li>
+          <li><strong>不做合作网络自动筛查。</strong>H3 未获支持，归一后撤稿网络每千作者对超额 15.71，对照 16.25；保留 25 个审计簇作人工核查线索，与“不做自动筛查”是两件事。</li>
+          <li><strong>不把资助记录当风险指标。</strong>审计簇与匹配对照的资助覆盖差为 -3.2 个百分点（95% CI -10.5 到 3.8），区间跨 0，不能写成方向性差异。</li>
         </ul>
-        <p class="ac-dont">不要把单篇通知直接升级为个人责任判断。</p>
+        <p class="mc-dont">不做风险评分，不生成个人、团队、机构或出版社的责任排序。</p>
+      </article>
+
+      <article class="mgmt-card" id="mgmt-org">
+        <span class="mc-tag">建议 04 · 组织</span>
+        <h3>小岗位、季度看板与三轴标准化</h3>
+        <p>小型诚信分析岗加季度看板，可以保留，但必须写清职责、数据源、节奏与验收指标；写不清就删，不要设一个没有数据源的岗位。</p>
+        <p>撤稿通知三轴标准化同步推进：撤稿动作、流程环节、责任主体。轴名以本报告冻结版为准，不混用旧工作区的“问题领域、证据状态、处理背景”；混用会让跨年、跨出版社的标签不可比。</p>
+      </article>
+
+      <article class="mgmt-card" id="mgmt-boundary">
+        <span class="mc-tag">建议 05 · 边界</span>
+        <h3>五条限制写进制度</h3>
+        <p>第一，观察性关联，不能识别因果。第二，批次与出版社共线，期刊构成能解释出版流程正向关联的一半以上。第三，网络完整率 59.4%（14,827/24,974），网络结论只适用于完整子集。第四，机构地理完整案例 55.7%（12,373/22,198），论文层结果统一为探索性。第五，25 个审计簇中，剔除头部出版社与 2023 年后仅 5 个仍富集，样本小、族间混杂，不作责任名单。</p>
+        <p>这五条边界是使用条件，用来判断结论能用到哪里；超出范围，结论不成立。</p>
       </article>
     </div>
   </div>
+
   <div class="wide reveal">
-    <div id="trigger-registry" data-module="decisionTriggers"></div>
+    <figure class="plate">
+      <div class="plate-frame">
+        <h4 class="plate-title">监测触发器：看到什么就复核</h4>
+        <p class="plate-sub">六个读数分别对应批次份额、支持层数、出版流程区间、图像 3 日窗口、网络超额与零对照；触发器只用于复核，不生成排名。</p>
+        <div id="trigger-registry" data-module="decisionTriggers"></div>
+      </div>
+      <figcaption>图 18 监测触发器。任何监测都不应生成出版社或作者排名，排名会把到达机制差异误读成责任差异。<span class="src">来源：报告结论与 ADR 0012。</span></figcaption>
+    </figure>
   </div>
+
   <div class="prose reveal">
     <p>监测上，我跟踪四个量：出版社×通知年的批次规模分布、原因族构成、期刊重叠子集的梯度、零对照比例；前三个用于发现“批次治理”是否再次集中出现，第四个用于提醒论文层结果是否仍可比较。任何监测都不应生成出版社或作者排名，排名会把到达机制差异误读成责任差异。</p>
     <p>对课程研究而言，这份报告更重要的产出，是一套可复核的分层流程：先做样本与支持审计，再做描述性事件与批次画像，最后才进入控制出版社与年份的条件模型；任何一层失败，都应在结论上留下痕迹。</p>
@@ -464,144 +1387,331 @@
   </div>
 </section>
 
-<section class="band coda-band" id="sec-coda" aria-label="打假语录">
-  <div class="prose reveal">
-    <div class="sec-no">§11 · 尾声</div>
+<!-- ========================= 11 结论 ========================= -->
+<section class="band" id="sec-conclusion">
+  <header class="band-head tone-green">
+    <div class="band-inner">
+      <div class="sec-no">§11 · 结论</div>
+      <h2>两条发现，一条规矩，三个动作</h2>
+      <p class="dek">本报告用一条数据链回答“撤稿如何到达”，结论可以归纳为两条发现、一条规矩和三个动作。</p>
+    </div>
+  </header>
+
+  <div class="engraving conclusion-engraving" id="eng-conclusion" aria-label="结论版画：三条判断句与三个动作">
+    <div class="conclusion-inner">
+      <div class="concl-line">
+        <span class="cl-tag">发现一</span>
+        <p>2023 年的 10,028 篇峰值由出版社批次化处理驱动——8,441 篇（84.2%）来自大规模批次，Hindawi 占 8,036 篇（80.1%），85.93% 的原论文发表于 2021—2022 年；外部治理时间线与本地通知在时间上吻合。峰值不能当作不端率读数。</p>
+      </div>
+      <div class="concl-line">
+        <span class="cl-tag">发现二</span>
+        <p>撤稿网络跨年重复合作 8.13 倍零模型，非撤稿对照网络 170.73 倍；两个网络的年份锚不同，原始倍数不可直接比较；按每千作者对归一后 15.71 对 16.25，H3 未获支持。重复合作不是撤稿特异信号。</p>
+      </div>
+      <div class="concl-line">
+        <span class="cl-tag">一条规矩</span>
+        <p>批次结构只能说明撤稿怎么来的，不能事前预警或分诊。控制出版社×通知年后，大规模批次仍保留条件关联（出版流程 +56.3、图像 −22.0、剽窃/署名 −20.6 个百分点；2,280 篇/611 批/10 层），但批次是事后变量、原因标签是出版社标注，且没有判别力、校准与样本外验证，不能用于风险评分或个案处置。</p>
+      </div>
+      <div class="concl-actions">
+        <span class="act-label">三个动作</span>
+        <span class="action-chip">换度量</span>
+        <span class="action-chip">试点投入</span>
+        <span class="action-chip">不做风险评分</span>
+      </div>
+      <p class="concl-action-note">换度量——停用对外撤稿总数与排名，改用流程指标；试点投入——主动组合审计、行业公共检测工具、特刊与客座编辑治理；不做风险评分——个人/团队结构评分、合作网络自动筛查、资助记录风险指标。</p>
+      <div class="concl-whitespace"></div>
+      <svg class="conclusion-horizon" viewBox="0 0 1600 16" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 8 C 140 6.4, 280 9.4, 420 7.6 S 700 6.1, 840 8.2 S 1120 9.6, 1260 7.4 S 1500 6.5, 1600 8" fill="none" stroke="#16202C" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </div>
   </div>
-  <div class="wide reveal">
+
+  <div class="prose reveal">
+    <p>这些结论不指向个人或机构的责任判定，而指向治理资源的投入方向。撤稿数据的价值，不在于给出一个排名，而在于告诉管理者：哪一类失效、以什么规模、在哪个环节到达。把这个问题答清楚，比把撤稿数做大更有用。</p>
+  </div>
+</section>
+
+<!-- ========================= 尾声 ========================= -->
+<section class="band coda-band" id="sec-coda" aria-label="打假语录">
+  <header class="band-head tone-blue">
+    <div class="band-inner">
+      <div class="sec-no">尾声 · 打假语录</div>
+      <p class="dek">以下语录只作尾声，不参与分析。</p>
+    </div>
+  </header>
+  <div class="coda-stage-wrap">
     <div class="leaf-panel">
       <div id="coda-leaves" class="leaf-stage coda-leaf-stage" aria-hidden="true"></div>
     </div>
   </div>
+  <svg class="coda-horizon" viewBox="0 0 1600 20" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 10 C 140 8.2, 280 11.6, 420 9.4 S 700 7.6, 840 10.2 S 1120 11.8, 1260 9.1 S 1500 8.2, 1600 9.8" fill="none" stroke="#16202C" stroke-width="1.6" stroke-linecap="round"/>
+  </svg>
+  <div class="coda-tail">语录归档 · 只作尾声，不参与分析。报告的分析边界仍是：不做个人、团队、机构或出版社的责任排序，也不构成学术不端认定。</div>
 </section>
 
+<!-- ========================= 附录 A 补充证据 ========================= -->
 <section class="band" id="sec-extra">
+  <header class="band-head tone-lilac">
+    <div class="band-inner">
+      <div class="sec-no">附录 A · 补充证据</div>
+      <h2>标签、位序与资助：只作描述</h2>
+      <p class="dek">原因标签形成三个主题块（k=10 标签聚类）；作者位序与国字头机构占比呈梯度；资助覆盖与出版社生态一致，只描述记录可见度。</p>
+    </div>
+  </header>
+
   <div class="prose reveal">
-    <div class="sec-no">附录 A · 补充证据</div>
-    <h2>标签、位序与资助：只作描述</h2>
-    <p class="dek">原因标签形成三个主题块（k=10 标签聚类）；作者位序与国字头机构占比呈梯度；资助覆盖与出版社生态一致，只描述记录可见度。</p>
     <p>这一节只提供结构线索，不作为主结论：原因标签是通知文本的多标签归类，作者位序是结构描述，资助覆盖是元数据可见度。</p>
+    <p><strong>原因映射。</strong>原始原因标签 112 个，进入审计 103 个，保留至少 100 篇的 55 个。三轴编码：撤稿动作、流程环节、责任主体。主族：出版流程、图像完整性、剽窃/署名；探索族：数据完整性、研究伦理与合规、材料与方法完整性；参考族：错误控制。未登记标签触发停止规则。</p>
+    <p><strong>资助覆盖。</strong>大规模批次 26.9%、小规模 36.9%、单篇 49.9%、对照 58.1%；有项目编号记录的比例 19.0%、25.5%、36.7%、47.5%。资助身份统一后，1,014 个原始标签归并为 411 个实体，每篇有资助论文的平均实体数从 5.15 降到 2.52；48 个实体跨论文复用，143/250 篇含复用资助方，最高频为国家自然科学基金（117 篇）。</p>
+    <p><strong>原因标签聚类。</strong>103 个标签保留 55 个，Ward 法 k=10，平均轮廓 0.157，弱结构，仅作探索。</p>
+    <p><strong>作者位序。</strong>第一作者国字头占比，大规模 23.3%、小规模 32.2%、单篇 40.3%；通讯作者 23.3%、33.8%、42.3%；最后作者 21.9%、29.7%、37.6%。梯度主要在第一作者与通讯作者，未做匹配，仅作描述。</p>
+    <p><strong>安慰剂检验。</strong>开放获取比例，大规模 76.1%、小规模 61.5%、单篇 60.5%、对照 67.9%；引用中位数 4、12、11、11。两个变量都显示批次与出版社生态相关，批次不是纯粹的论文特征变量。</p>
   </div>
-  <div class="prose reveal">
-    <p>补充证据包括原因标签共现、作者位序、资助覆盖与安慰剂结局；它们帮助解释批次类型携带的出版社生态差异，不参与主模型裁决。</p>
-  </div>
+
   <div class="wide reveal">
     <div class="chart-pair">
-      <figure class="chart-frame" data-figure="reason_network">
-        <div class="chart-head"><h4 class="chart-title">原因标签共现网络</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">高频标签、Jaccard 共现与三个主题块</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/reason_network.svg" alt="原因标签共现网络与三个主题块" width="481" height="368"></div>
-        <figcaption class="chart-src">来源：reason_label_cooccurrence.csv。</figcaption>
+      <figure class="plate" data-figure="reason_network">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">原因标签共现网络</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">高频标签、Jaccard 共现与三个主题块。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/reason_network.svg" alt="原因标签共现网络与三个主题块" width="481" height="368"></div>
+        </div>
+        <figcaption>图 19 标签共现强度。出版流程与图像、剽窃标签共现较弱。<span class="src">来源：reason_label_cooccurrence.csv。</span></figcaption>
       </figure>
-      <figure class="chart-frame" data-figure="reason_profile">
-        <div class="chart-head"><h4 class="chart-title">原因标签的批次剖面</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">前 12 个高频标签在三类批次中的占比</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/reason_profile.svg" alt="原因标签批次剖面气泡矩阵" width="481" height="311"></div>
-        <figcaption class="chart-src">来源：reason_label_by_batch_type.csv。</figcaption>
+      <figure class="plate" data-figure="reason_profile">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">原因标签的批次剖面</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">前 12 个高频标签在三类批次中的占比。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/reason_profile.svg" alt="原因标签批次剖面气泡矩阵" width="481" height="311"></div>
+        </div>
+        <figcaption>图 20 不同批次类型的标签剖面。大规模批次更集中于出版流程。<span class="src">来源：reason_label_by_batch_type.csv。</span></figcaption>
       </figure>
     </div>
   </div>
+
   <div class="wide reveal">
     <div class="chart-pair">
-      <figure class="chart-frame" data-figure="author">
-        <div class="chart-head"><h4 class="chart-title">作者位序与国字头机构</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">第一、通讯、最后作者的国字头占比</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/author_position.svg" alt="作者位序国字头机构占比折线图" width="481" height="269"></div>
-        <figcaption class="chart-src">来源：author_position_by_batch_type.csv。</figcaption>
+      <figure class="plate" data-figure="author">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">作者位序与国字头机构</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">第一、通讯、最后作者的国字头占比。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/author_position.svg" alt="作者位序国字头机构占比折线图" width="481" height="269"></div>
+        </div>
+        <figcaption>图 21 三类作者位置的机构层级分布。单篇通知的头部机构占比更高。<span class="src">来源：author_position_by_batch_type.csv。</span></figcaption>
       </figure>
-      <figure class="chart-frame" data-figure="funding_coverage">
-        <div class="chart-head"><h4 class="chart-title">同源资助覆盖</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">审计簇、匹配对照、未入选候选</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/funding_coverage.svg" alt="同源资助覆盖斜率图" width="481" height="269"></div>
-        <figcaption class="chart-src">来源：funding_source_symmetric_group_coverage.csv。</figcaption>
+      <figure class="plate" data-figure="funding_coverage">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">同源资助覆盖</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">审计簇、匹配对照、未入选候选。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/funding_coverage.svg" alt="同源资助覆盖斜率图" width="481" height="269"></div>
+        </div>
+        <figcaption>图 22 批次类型与对照的资助覆盖差距。覆盖率随批次规模下降。<span class="src">来源：funding_source_symmetric_group_coverage.csv。</span></figcaption>
       </figure>
     </div>
   </div>
+
   <div class="wide reveal">
     <div class="chart-pair">
-      <figure class="chart-frame" data-figure="funding_agreement">
-        <div class="chart-head"><h4 class="chart-title">来源一致性</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">两来源均有 / 单来源 / 均无记录</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/funding_agreement.svg" alt="资助来源一致性堆叠条形图" width="481" height="240"></div>
-        <figcaption class="chart-src">来源：funding_source_symmetric_agreement.csv。</figcaption>
+      <figure class="plate" data-figure="funding_agreement">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">来源一致性</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">两来源均有 / 单来源 / 均无记录。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/funding_agreement.svg" alt="资助来源一致性堆叠条形图" width="481" height="240"></div>
+        </div>
+        <figcaption>图 23 OpenAlex 与 Crossref 的资助重叠。两源一致性有限。<span class="src">来源：funding_source_symmetric_agreement.csv。</span></figcaption>
       </figure>
-      <figure class="chart-frame" data-figure="funding_status">
-        <div class="chart-head"><h4 class="chart-title">官方核验状态</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">25 个高频复用项目编号</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/funding_status.svg" alt="官方核验状态棒棒糖图" width="481" height="226"></div>
-        <figcaption class="chart-src">来源：官方项目核验表。</figcaption>
+      <figure class="plate" data-figure="funding_status">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">官方核验状态</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">25 个高频复用项目编号。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/funding_status.svg" alt="官方核验状态棒棒糖图" width="481" height="226"></div>
+        </div>
+        <figcaption>图 24 25 个待核验项目。10 个有官方结题记录，未发现跨簇复用。<span class="src">来源：官方项目核验表。</span></figcaption>
       </figure>
     </div>
   </div>
+
   <div class="wide reveal">
     <div class="chart-pair">
-      <figure class="chart-frame" data-figure="funding_full">
-        <div class="chart-head"><h4 class="chart-title">全样本资助覆盖</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">批次类型与对照：有资助记录 vs 有项目记录</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/funding_full.svg" alt="全样本资助记录覆盖哑铃图" width="481" height="255"></div>
-        <figcaption class="chart-src">来源：funding_full_panel_group_coverage.csv。</figcaption>
+      <figure class="plate" data-figure="funding_full">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">全样本资助覆盖</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">批次类型与对照：有资助记录 vs 有项目记录。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/funding_full.svg" alt="全样本资助记录覆盖哑铃图" width="481" height="255"></div>
+        </div>
+        <figcaption>图 25 四组覆盖率与项目编号记录率。两条曲线同向下降，缺失并非随机。<span class="src">来源：funding_full_panel_group_coverage.csv。</span></figcaption>
       </figure>
-      <figure class="chart-frame" data-figure="oa">
-        <div class="chart-head"><h4 class="chart-title">开放获取状态</h4><button class="src-btn" type="button">口径</button></div>
-        <p class="chart-sub">批次类型与对照的 OA 占比</p>
-        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/oa_status.svg" alt="开放获取状态棒棒糖图" width="481" height="240"></div>
-        <figcaption class="chart-src">来源：placebo_oa_by_group.csv。</figcaption>
+      <figure class="plate" data-figure="oa">
+        <div class="plate-frame">
+          <div class="chart-head">
+            <div>
+              <h4 class="chart-title">开放获取状态</h4>
+            </div>
+            <button class="src-btn" type="button">来源与口径</button>
+          </div>
+          <p class="chart-sub">批次类型与对照的 OA 占比。</p>
+          <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/oa_status.svg" alt="开放获取状态棒棒糖图" width="481" height="240"></div>
+        </div>
+        <figcaption>图 26 四组 OA 比例。大规模批次 OA 比例异常高，与特定出版社的出版模式绑定。<span class="src">来源：placebo_oa_by_group.csv。</span></figcaption>
       </figure>
     </div>
   </div>
+
   <div class="wide reveal">
-    <figure class="chart-frame" data-figure="citations">
-      <div class="chart-head"><h4 class="chart-title">引用量：四分位摘要</h4><button class="src-btn" type="button">口径</button></div>
-      <p class="chart-sub">中位数与四分位距；引用快照，只作方向性检查</p>
-      <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/citations.svg" alt="引用量四分位区间图" width="481" height="269"></div>
-      <figcaption class="chart-src">来源：placebo_citations_by_group.csv；69,261 篇。</figcaption>
+    <figure class="plate" data-figure="citations">
+      <div class="plate-frame">
+        <div class="chart-head">
+          <div>
+            <h4 class="chart-title">引用量：四分位摘要</h4>
+          </div>
+          <button class="src-btn" type="button">来源与口径</button>
+        </div>
+        <p class="chart-sub">中位数与四分位距；引用快照，只作方向性检查。</p>
+        <div class="chart-body"><img loading="lazy" decoding="async" src="assets/html-report/figures/citations.svg" alt="引用量四分位区间图" width="481" height="269"></div>
+      </div>
+      <figcaption>图 27 引用量中位与尾部。大规模批次引用明显偏低。<span class="src">来源：placebo_citations_by_group.csv；69,261 篇。</span></figcaption>
     </figure>
   </div>
+
   <div class="prose reveal">
     <p>开放获取与引用量是方向性检查，不是干净安慰剂：大规模批次 OA 占比 76.1%，高于对照 67.9%，但批次集中于 OA 出版社；引用量中位大规模 4 次、对照 11 次，引用快照与撤稿本身相互影响。它们说明批次携带出版社商业模式差异，不能写成“资助更多/更少”或“质量更高/更低”。</p>
   </div>
 </section>
 
+<!-- ========================= 附录 B 复现 ========================= -->
 <section class="band" id="sec-appendix">
+  <header class="band-head tone-blue">
+    <div class="band-inner">
+      <div class="sec-no">附录 B · 复现</div>
+      <h2>从冻结表回到证据</h2>
+      <p class="dek">所有图数值来自冻结表，静态 SVG 由 R 脚本生成，交互模块由本地 JavaScript 按冻结值绘制；点击图上方“来源与口径”查看分母、缺失规则与解释边界。</p>
+    </div>
+  </header>
+
   <div class="prose reveal">
-    <div class="sec-no">附录 B · 图目录与复现</div>
-    <h2>图目录与复现</h2>
-    <p class="dek">所有图数值来自冻结表，静态 SVG 由 R 脚本生成，交互模块由本地 JavaScript 按冻结值绘制；点击图上方“来源与口径”查看分母、缺失规则与解释边界。</p>
+    <h3>变量口径与模型</h3>
+    <p>撤稿年份取最早通知年；原始发表年取 OpenAlex 出版年；团队规模取唯一作者数；跨层级合作定义为作者机构跨越校内院系、国内机构、国际合作三类中的至少两类；国内跨省定义为机构分布在两个及以上省级行政区；地理距离取机构坐标的球面距离。论文层模型为条件 logistic，匹配集为层，标准误按期刊聚类；出版社内模型为线性概率模型，出版社×年份固定效应，标准误按批次聚类；网络零模型保持论文作者数与年度论文数，重连 200 次；规范曲线枚举 219 个规格。</p>
+
+    <h3>样本流明细</h3>
+  </div>
+
+  <div class="wide reveal">
+    <div class="table-wrap" id="table-repro">
+      <table>
+        <thead><tr><th>步骤</th><th>剩余记录</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>Retraction Watch 原始通知</td><td class="num">73,597</td><td>含重复与多通知</td></tr>
+          <tr><td>撤稿主事件</td><td class="num">68,155</td><td>去重后</td></tr>
+          <tr><td>2012—2025 核心窗口</td><td class="num">52,638</td><td>时间限定</td></tr>
+          <tr><td>有效 DOI 记录</td><td class="num">49,453</td><td>DOI 主键</td></tr>
+          <tr><td>唯一有效 DOI</td><td class="num">49,294</td><td>唯一化</td></tr>
+          <tr><td>中国大陆候选</td><td class="num">26,526</td><td>作者国家字段</td></tr>
+          <tr><td>OpenAlex 精确匹配</td><td class="num">26,497</td><td>匹配率 99.89%</td></tr>
+          <tr><td>国家确认大陆</td><td class="num">24,978</td><td>确认率 94.27%</td></tr>
+          <tr><td>最终主分析</td><td class="num">24,974</td><td>排除标题冲突 4 篇</td></tr>
+          <tr><td>有对照案例</td><td class="num">22,198</td><td>匹配对照 44,287</td></tr>
+          <tr><td>机构地理完整</td><td class="num">12,373</td><td>55.7%，探索性</td></tr>
+          <tr><td>网络完整子集</td><td class="num">14,827</td><td>59.37%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">表 9 样本流明细。逐层损失都可回溯到脚本与冻结表。</p>
+  </div>
+
+  <div class="prose reveal">
+    <h3>模型规格敏感性</h3>
+    <p>四种批次定义下，大规模批次出版流程族占比 79.3%（同日阈值 10）、76.8%（阈值 5）、81.3%（阈值 20）、77.0%（3 日窗口阈值 10）；图像族 2.4%、4.3%、1.2%、4.1%。出版社内模型情景估计见第 9 节与图 15—16；期刊重叠固定效应模型的样本为 1,858 篇、298 批、75 个大规模批次、6 家出版社、47 种期刊、10 层；完整系数在 <code>data/outputs/audits/tables/batch_within_publisher_models.csv</code>。</p>
+
+    <h3>外部证据登记</h3>
+    <p>10 个来源、13 条声明，一级来源 6 个、二级来源 4 个。关键来源：Clarivate 2023-03-20 去索引；Wiley 2023-04-04 评论（511 篇已撤、约 1,200 篇追加）；Hindawi 2023-05-02 关刊；Wiley 2023-12-06 财报（Hindawi 暂停致收入减少约 1,800 万美元）；Wiley 2023-12-12 白皮书；Retraction Watch 2023-12-19 报道（Hindawi 当年撤回超 8,000 篇）。全部声明带引用、位置与解释边界，见 <code>data/outputs/audits/tables/event_2023_external_evidence.csv</code>。</p>
+
+    <h3>复现入口</h3>
+    <p>环境为 R 4.6.1，依赖由 renv 锁定。因路径含中文，正式入口为 <code>scripts/run_in_ascii_stage.ps1</code>：先把代码与数据复制到 ASCII 暂存目录，运行后同步输出。主链命令为 <code>R/01</code>—<code>R/04</code>、<code>R/08a</code>、<code>R/13a</code>、<code>R/13b</code>、<code>R/25</code>、<code>R/29</code>；出版社内分析由 <code>R/35</code>—<code>R/39</code> 生成；报告模块由 <code>scripts/build_report_modules.R</code> 生成。完整命令见 <code>docs/05_运维与复现/04_复现说明.md</code>。</p>
+    <p>交互式应用：Shiny 仪表盘入口为 <code>app/app.R</code>，本地运行 <code>shiny::runApp("app")</code>；报告与应用共享同一冻结表口径。数据截至 2026-12-05，报告为静态本地版，不依赖外部 CDN。模块数据由 <code>scripts/build_report_modules.R</code> 从冻结表生成；图后备 CSV、元数据 JSON、数据哈希与图形哈希均在 <code>data/outputs/audits/</code>，运行入口见 <code>scripts/run_*</code>。</p>
+  </div>
+
+  <div class="wide reveal">
+    <h3 class="plate-title">证据编号总表：E01–E16</h3>
+    <figure class="plate">
+      <div class="plate-frame">
+        <h4 class="plate-title">证据登记</h4>
+        <p class="plate-sub">点击任一行查看冻结表、脚本与哈希；证据编号连接正文判断与冻结表。</p>
+        <div id="evidence-registry" data-module="evidenceRegistry"></div>
+      </div>
+      <figcaption>图 28 证据编号总表。每条证据都带冻结表哈希，冻结表变化必须同步。<span class="src">来源：module-data.js；data/outputs/audits/。</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="wide reveal">
     <div class="table-wrap">
       <table>
         <thead><tr><th>图</th><th>用途</th><th>核心分母</th></tr></thead>
         <tbody>
-          <tr><td>2023 月度与治理时间线</td><td>事件对齐</td><td>10,028 篇</td></tr>
-          <tr><td>撤稿与对照网络</td><td>网络特异性</td><td>14,827 / 44,287</td></tr>
-          <tr><td>批次规模与原因族</td><td>批次类型学</td><td>6,794 批 / 24,974 篇</td></tr>
+          <tr><td>2023 月度与治理时间线</td><td>事件对齐</td><td class="num">10,028 篇</td></tr>
+          <tr><td>撤稿与对照网络</td><td>网络特异性</td><td class="num">14,827 / 44,287</td></tr>
+          <tr><td>批次规模与原因族</td><td>批次类型学</td><td class="num">6,794 批 / 24,974 篇</td></tr>
           <tr><td>撤稿时滞与团队规模</td><td>批次特征</td><td>核心窗口论文</td></tr>
-          <tr><td>支持门槛</td><td>样本构造审计</td><td>755 → 10 层</td></tr>
-          <tr><td>主效应森林图</td><td>出版社内主估计</td><td>2,280 / 611</td></tr>
+          <tr><td>支持门槛</td><td>样本构造审计</td><td class="num">755 → 10 层</td></tr>
+          <tr><td>主效应森林图</td><td>出版社内主估计</td><td class="num">2,280 / 611</td></tr>
           <tr><td>定义与留一法</td><td>稳健性</td><td>主样本 + 替代定义</td></tr>
-          <tr><td>剂量反应</td><td>规模梯度</td><td>3,539 / 957</td></tr>
-          <tr><td>期刊构成分解</td><td>衰减来源</td><td>2,280 / 1,858</td></tr>
-          <tr><td>原因标签与作者位序</td><td>补充描述</td><td>24,974 篇</td></tr>
-          <tr><td>资助覆盖与核验</td><td>资助审计</td><td>250 / 494 / 87</td></tr>
-          <tr><td>零对照与规范曲线</td><td>边界与稳健性</td><td>2,776 零对照 / 219 规格</td></tr>
+          <tr><td>剂量反应</td><td>规模梯度</td><td class="num">3,539 / 957</td></tr>
+          <tr><td>期刊构成分解</td><td>衰减来源</td><td class="num">2,280 / 1,858</td></tr>
+          <tr><td>原因标签与作者位序</td><td>补充描述</td><td class="num">24,974 篇</td></tr>
+          <tr><td>资助覆盖与核验</td><td>资助审计</td><td class="num">250 / 494 / 87</td></tr>
+          <tr><td>零对照与规范曲线</td><td>边界与稳健性</td><td class="num">2,776 零对照 / 219 规格</td></tr>
         </tbody>
       </table>
     </div>
-    <p>主要数据来源：OpenAlex 主分析论文与作者/机构字段；Retraction Watch/Crossref 通知记录；Crossref 资助与项目编号；出版社公开声明与外部治理证据表；项目冻结审计表。静态 SVG 图由 R/29–R/43 脚本读取冻结表生成，交互模块由 <code>charts/</code> 与 <code>app.js</code> 按冻结值绘制，HTML 资产在 <code>reports/assets/html-report/</code>。</p>
-    <p>交互式应用：Shiny 仪表盘入口为 <code>app/app.R</code>，本地运行 <code>shiny::runApp("app")</code>；报告与应用共享同一冻结表口径。</p>
-    <p>复现与版本：数据截至 2026-12-05，报告为静态本地版，不依赖外部 CDN。模块数据由 <code>scripts/build_report_modules.R</code> 从冻结表生成；图后备 CSV、元数据 JSON、数据哈希与图形哈希均在 <code>data/outputs/audits/</code>，运行入口见 <code>scripts/run_*</code>。报告中的原因是通知原因的多标签归类，不是正式不端认定。</p>
-    <p class="footer-meta">生成：R/29–R/43 分析脚本 + 本地 HTML 资产；报告 HTML：reports/final-report.html；图资产：reports/assets/html-report/figures/。数据截至 2026-12-05。</p>
-  </div>
-  <div class="wide reveal">
-    <h3 class="module-subtitle">证据编号总表：E01–E16</h3>
-    <div id="evidence-registry" data-module="evidenceRegistry"></div>
+    <p class="table-note">表 10 图目录与核心分母。静态 SVG 图由 R/29–R/43 脚本读取冻结表生成，交互模块由 <code>charts/</code> 与 <code>app.js</code> 按冻结值绘制，HTML 资产在 <code>reports/assets/html-report/</code>。</p>
   </div>
 </section>
 
+<!-- ========================= 附录 C 研究定位 ========================= -->
 <section class="band" id="sec-credits">
+  <header class="band-head tone-pink">
+    <div class="band-inner">
+      <div class="sec-no">附录 C · 研究定位与 AI 使用</div>
+      <h2>研究定位、引用与协作说明</h2>
+      <p class="dek">我把它定位为出版治理审计：非系统文献综述，也非不端认定。</p>
+    </div>
+  </header>
+
   <div class="prose reveal">
-    <div class="sec-no">附录 C · 研究定位与 AI 使用</div>
-    <h2>研究定位、引用与协作说明</h2>
-    <p class="dek">我把它定位为出版治理审计：非系统文献综述，也非不端认定。</p>
     <h3>研究定位</h3>
     <p>撤稿研究大致有三支：撤稿记录与原因标注、论文工厂与特刊治理、合作网络与科研生态。我用第一支的通知记录做描述层，用第二支的出版社公开材料校准 2023 事件，用第三支的网络零模型做证伪检验；三支证据不合并成一个因果模型。</p>
     <ol>
@@ -611,8 +1721,9 @@
       <li>Wiley (2023). Tackling publication manipulation at scale: Hindawi's journey and lessons for academic publishing.</li>
     </ol>
     <p>上述来源只用于定位与外部时间线校准，主要证据仍是冻结审计表；外部证据的逐条原文、访问状态与解释边界见 <code>data/outputs/audits/tables/event_2023_external_evidence.csv</code>。</p>
+
     <h3>AI 使用说明</h3>
-    <p>这个项目使用 AI 编程与写作助手辅助完成代码审查、图表数值一致性核对、报告文案压缩与无障碍检查；研究设计、分析口径、R 脚本运行与结论裁决由我负责，AI 不生成原始数据，不替代我选择模型，也不改写冻结表。</p>
+    <p>本报告的数据管道、图表与文本在 AI 辅助下完成。AI 环节：R 脚本结构化改写与报错定位、表格字段核对、图表规格检查、初稿语言压缩。人工环节：研究问题与假设、原因编码注册表冻结、样本口径决策、全部数字源表核对、结论强度判定、外部证据逐条核验。AI 未生成引用或数值；所有数字可在 <code>data/outputs/</code> 的冻结表中找到对应行。交互记录见 <code>docs/05_运维与复现/05_AI使用说明.md</code>。</p>
     <div class="table-wrap">
       <table>
         <thead><tr><th>环节</th><th>作者</th><th>AI 助手</th></tr></thead>
@@ -626,6 +1737,7 @@
       </table>
     </div>
     <p>所有 AI 建议均经我逐项复核，关键数值以 <code>data/outputs/</code> 冻结表为准；互动记录由我保存，提交前按课程要求补充具体工具名称、日期与对话轮次。</p>
+    <p class="footer-meta">生成：R/29–R/43 分析脚本 + 本地 HTML 资产；报告 HTML：reports/final-report.html；图资产：reports/assets/html-report/figures/。数据截至 2026-12-05。</p>
   </div>
 </section>
 
@@ -633,7 +1745,7 @@
 
 <footer>
   <div class="footer-inner">
-    <p><strong>中国大陆撤稿研究 · 原因、网络与批次治理</strong></p>
+    <p><strong>撤稿数据到底度量了什么？· 中国大陆撤稿论文的到达机制与治理线索</strong></p>
     <p>我只讨论聚合结构线索，不生成个人、机构或出版社责任排序，也不构成学术不端认定。原因族为通知原因的多标签归类；批次类型为同社同日通知的样本内分类。</p>
     <p class="footer-meta">数据截至 2026-12-05 · 数值取自冻结审计表 · 交互报告为本地静态版</p>
   </div>

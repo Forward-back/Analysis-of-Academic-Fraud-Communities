@@ -120,13 +120,13 @@
         [lo, -25, 0, 25, 50, hi].forEach(t => {
           const x = X(t);
           root.appendChild(kit.svg("line", { x1: x, y1: top - 8, x2: x, y2: H - bottom + 4, stroke: t === 0 ? kit.colors.inkLo : kit.colors.lineLo, "stroke-width": t === 0 ? 1 : 1 }));
-          const label = kit.svg("text", { x: x, y: H - 10, "text-anchor": "middle", "font-size": 9.5, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+          const label = kit.svg("text", { x: x, y: H - 10, "text-anchor": "middle", "font-size": 10.3, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
           label.textContent = (t > 0 ? "+" : "") + t + " pp";
           root.appendChild(label);
         });
         all.forEach((row, i) => {
           const y = top + i * rowH + rowH / 2;
-          const label = kit.svg("text", { x: left - 10, y: y + 4, "text-anchor": "end", "font-size": 10.5, fill: row.merged ? kit.colors.ink : kit.colors.inkMid, "font-weight": row.merged ? 700 : 400, "font-family": "Noto Serif CJK SC, Songti SC, serif" });
+          const label = kit.svg("text", { x: left - 10, y: y + 4, "text-anchor": "end", "font-size": 11.2, fill: row.merged ? kit.colors.ink : kit.colors.inkMid, "font-weight": row.merged ? 700 : 400, "font-family": "Noto Serif CJK SC, Songti SC, serif" });
           label.textContent = row.publisher;
           root.appendChild(label);
           const line = kit.svg("line", { x1: X(row.lo), y1: y, x2: X(row.hi), y2: y, stroke: row.merged ? kit.colors.ink : kit.colors.inkMid, "stroke-width": 1.3 });
@@ -152,7 +152,7 @@
           dot.addEventListener("mousemove", e => kit.showTip("<b>" + row.publisher + "</b> · " + row.estimate.toFixed(1) + " pp<br>95% CI " + row.lo.toFixed(1) + " 至 " + row.hi.toFixed(1), e.clientX, e.clientY));
           dot.addEventListener("mouseleave", kit.hideTip);
           root.appendChild(dot);
-          const value = kit.svg("text", { x: X(row.hi) + 7, y: y + 3.5, "font-size": 9.5, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+          const value = kit.svg("text", { x: X(row.hi) + 7, y: y + 3.5, "font-size": 10.3, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
           value.textContent = (row.estimate > 0 ? "+" : "") + row.estimate.toFixed(1);
           root.appendChild(value);
         });

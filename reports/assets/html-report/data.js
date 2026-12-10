@@ -36,7 +36,7 @@ window.REPORT_DATA = (function () {
   const within = [
     { key: "publication", label: "出版流程", est: 56.3, lo: 49.8, hi: 62.9, color: "#DCA7EB" },
     { key: "image", label: "图像完整性", est: -22.0, lo: -26.5, hi: -17.6, color: "#A7C0DF" },
-    { key: "plagiarism", label: "剽窃/署名", est: -20.6, lo: -28.8, hi: -12.5, color: "#D5AABE" }
+    { key: "plagiarism", label: "剽窃/署名", est: -20.6, lo: -28.8, hi: -12.5, color: "#DCA7EB" }
   ];
   const supportStages = [
     { label: "全部层", n: 755, note: "出版社×撤稿通知年层", detail: "全部出版社×撤稿通知年层，共 755 层；出版社未知的层在进入门槛前排除。" },

@@ -5,6 +5,21 @@
   const FIG = window.FIGURES || {};
   const DASH = window.DASH_STATES || {};
   const SECTION_TO_DASH = window.SECTION_TO_DASH || {};
+  const CONCLUSION_DASH = {
+    chapter: "结论", role: "收束",
+    title: "两条发现，一条规矩，三个动作",
+    question: "撤稿如何到达？",
+    answer: "2023 峰值由出版社批次化处理驱动；跨年重复合作不是撤稿特异信号；批次结构不能事前预警或分诊。",
+    boundary: "这些结论不指向个人或机构的责任判定，而指向治理资源的投入方向。",
+    verdict: "结论", tone: "neutral",
+    denom: "24,974 篇 · 10,028 篇峰值 · 8.13× / 170.73×",
+    metrics: [
+      { v: "10,028", l: "2023 撤稿论文" },
+      { v: "8.13×", l: "撤稿网络 / 零模型" }
+    ],
+    evidence: ["E01", "E02", "E11"],
+    source: "报告 §11"
+  };
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -31,7 +46,7 @@
     constructor(stage, quotes, options) {
       this.stage = stage;
       this.quotes = quotes || [];
-      this.options = Object.assign({ count: 12, xMin: 0.04, xMax: 0.96, baseOpacity: 0.9 }, options || {});
+      this.options = Object.assign({ count: 12, xMin: 0.04, xMax: 0.96, yMin: 0.06, yMax: 0.92, avoid: false, baseOpacity: 0.9 }, options || {});
       this.leaves = [];
       this.raf = 0;
       this.running = false;
@@ -41,7 +56,7 @@
       this.stage.innerHTML = "";
       this.leaves = [];
       const count = window.innerWidth < 820 ? Math.min(7, this.options.count) : this.options.count;
-      const source = this.quotes.slice().sort(() => Math.random() - 0.5).slice(0, count);
+      const source = this.options.layout === "grid" ? this.quotes.slice(0, count) : this.quotes.slice().sort(() => Math.random() - 0.5).slice(0, count);
       source.forEach((quote, index) => {
         const el = document.createElement("div");
         el.className = "leaf";
@@ -71,14 +86,57 @@
     resize(initial) {
       const w = this.stage.clientWidth || 1;
       const h = this.stage.clientHeight || 1;
+      if (this.options.layout === "grid") { this.layoutGrid(w, h); return; }
       this.leaves.forEach(p => {
         if (initial || p.x > w || p.y > h) {
-          p.x = w * (this.options.xMin + Math.random() * (this.options.xMax - this.options.xMin));
-          p.y = initial ? Math.random() * h : -p.height - Math.random() * 60;
+          const pos = this.pickPosition(p, w, h, initial);
+          p.x = pos.x;
+          p.y = pos.y;
         }
         p.x = Math.max(4, Math.min(w - p.width - 4, p.x));
       });
       if (reduced) this.drawStatic();
+    }
+    layoutGrid(w, h) {
+      const n = this.leaves.length || 1;
+      const cols = w < 520 ? 1 : w < 740 ? 2 : 3;
+      const gapX = 26;
+      const gapY = 22;
+      const cellW = Math.max(120, (w - gapX * (cols - 1)) / cols);
+      const rows = Math.ceil(n / cols);
+      const cellH = Math.max(90, (h - gapY * (rows - 1)) / rows);
+      this.leaves.forEach((p, i) => {
+        const col = i % cols;
+        const row = Math.floor(i / cols);
+        p.x = col * (cellW + gapX);
+        p.y = row * (cellH + gapY);
+        p.rot = 0;
+        p.el.style.width = cellW + "px";
+        p.el.style.maxWidth = cellW + "px";
+        p.el.style.opacity = "1";
+        p.el.style.transform = `translate3d(${p.x}px, ${p.y}px, 0)`;
+      });
+    }
+    pickPosition(p, w, h, initial) {
+      const xMin = w * this.options.xMin;
+      const xMax = Math.max(xMin + 1, w * this.options.xMax - p.width);
+      const yMin = h * this.options.yMin;
+      const yMax = Math.max(yMin + 1, h * this.options.yMax - p.height);
+      const random = () => ({
+        x: xMin + Math.random() * (xMax - xMin),
+        y: initial ? yMin + Math.random() * (yMax - yMin) : -p.height - Math.random() * 60
+      });
+      let pos = random();
+      if (!this.options.avoid) return pos;
+      const pad = 14;
+      for (let attempt = 0; attempt < 50; attempt++) {
+        const blocked = this.leaves.some(q => q !== p &&
+          pos.x < q.x + q.width + pad && pos.x + p.width + pad > q.x &&
+          pos.y < q.y + q.height + pad && pos.y + p.height + pad > q.y);
+        if (!blocked) break;
+        pos = random();
+      }
+      return pos;
     }
     drawStatic() {
       this.leaves.forEach((p, i) => {
@@ -111,6 +169,7 @@
       this.raf = requestAnimationFrame(this.step.bind(this));
     }
     start() {
+      if (this.options.layout === "grid") { this.drawStatic(); return; }
       if (reduced) { this.drawStatic(); return; }
       if (this.running) return;
       this.running = true;
@@ -137,7 +196,7 @@
     }
     if (codaStage && window.QUOTES) {
       quoteScenes.push(new QuoteScene(codaStage, window.QUOTES.coda, {
-        count: 11, xMin: 0.02, xMax: 0.92, baseOpacity: 0.95, mode: "coda"
+        count: 8, layout: "grid", baseOpacity: 1, mode: "coda"
       }));
     }
     quoteScenes.forEach(scene => {
@@ -152,7 +211,7 @@
   let dashCtx = null, dashW = 0, dashH = 0, dashRaf = 0, dashT = 0;
   let dashStateKey = "summary";
   let dashNodes = [];
-  const dashPalette = { summary: "#1f6f78", methods: "#7b4f8a", event: "#7b4f8a", network: "#1f6f78", batch: "#A7C0DF", within: "#DCA7EB", paper: "#D5AABE", coda: "#7b4f8a", extra: "#A0D0D0", limits: "#D5AABE", close: "#1f6f78", data: "#1f6f78", appendix: "#1f6f78", credits: "#7b4f8a" };
+  const dashPalette = { summary: "#1f6f78", methods: "#7b4f8a", event: "#7b4f8a", network: "#1f6f78", batch: "#A7C0DF", within: "#DCA7EB", paper: "#DCA7EB", coda: "#7b4f8a", extra: "#A0D0D0", limits: "#DCA7EB", close: "#1f6f78", data: "#1f6f78", appendix: "#1f6f78", credits: "#7b4f8a" };
 
   function resetDash() {
     if (!dashCanvas) return;
@@ -505,44 +564,352 @@
     </div>`;
   }
 
+  /* ---------------- section-specific right rail ---------------- */
+  const RAIL_ORDER = ["sec-summary", "sec-data", "sec-methods", "sec-event", "sec-batch", "sec-network", "sec-paper", "sec-within", "sec-judgment", "sec-close", "sec-conclusion", "sec-coda", "sec-extra", "sec-appendix", "sec-credits"];
+  const RAIL = {
+    "sec-summary": {
+      no: "§1", role: "阅读地图", kind: "map",
+      stage: "问题",
+      title: "四条证据，四组判断",
+      intro: "先看分母，再看区间；四条证据不能相加，只能互相印证。",
+      items: [
+        { no: "01", label: "2023 治理事件", q: "峰值由谁、以什么节奏发出", href: "#sec-event" },
+        { no: "02", label: "原因标签", q: "哪一类失效、在哪个环节", href: "#sec-batch" },
+        { no: "03", label: "非撤稿对照网络", q: "网络能否独立给出信号", href: "#sec-network" },
+        { no: "04", label: "同社同日批次", q: "社内还剩多少条件关联", href: "#sec-within" }
+      ],
+      deck: [["24,974", "主样本"], ["10,028", "2023 峰值"], ["44,287", "对照"], ["6,794", "批次"]],
+      meta: [["证据", "E01–E16"], ["口径", "冻结审计表"], ["读法", "先分母，后区间"]]
+    },
+    "sec-data": {
+      no: "§2", role: "分母地图", kind: "map",
+      stage: "数据",
+      title: "五组数字，五个分母",
+      intro: "每个数字对应一个分母，不能相加，也不能互相替代。",
+      items: [
+        { no: "24,974", label: "主样本", q: "原因标签 / 批次类型学", href: "#sec-batch" },
+        { no: "44,287", label: "匹配对照", q: "论文层结构比较", href: "#sec-paper" },
+        { no: "14,827", label: "网络子集", q: "零模型与审计簇", href: "#sec-network" },
+        { no: "6,794", label: "同社同日批次", q: "批次类型学", href: "#sec-batch" },
+        { no: "2,280", label: "社内主样本", q: "出版社×年条件关联", href: "#sec-within" }
+      ],
+      deck: [["59.37%", "网络完整率"], ["55.7%", "机构完整率"], ["40.15%", "2023 占比"], ["11.1%", "零对照"]],
+      meta: [["冻结表", "analysis_sample_registry.csv"], ["校验", "SHA256"]]
+    },
+    "sec-methods": {
+      no: "§3", role: "三道坎", kind: "gates",
+      stage: "数据",
+      title: "过了这三道，才进主样本",
+      items: [
+        { label: "DOI 主键", note: "通知折叠为论文级事件；缺失 DOI 直接排除", status: "已通过" },
+        { label: "国家双源", note: "任一来源命中中国机构 + OpenAlex 复核", status: "已通过" },
+        { label: "三轴编码", note: "撤稿动作 / 流程环节 / 责任主体", status: "已通过" }
+      ],
+      guard: "未登记原因标签 → 停止并补登记表",
+      deck: [["73,597", "原始通知"], ["49,294", "唯一 DOI"], ["112", "原始标签"], ["55", "进入审计"]],
+      meta: [["轴名", "v2 冻结版"], ["停止规则", "未登记即停"]]
+    },
+    "sec-event": {
+      no: "§4", role: "2023 事件", kind: "verdict",
+      stage: "描述",
+      deck: [["10,028", "峰值篇数"], ["8,441", "大规模批次"], ["84.2%", "大规模占比"], ["40.15%", "占全样本"]],
+      title: "描述成立", sub: "2023 峰值是出版社批次治理事件",
+      grade: "A", gradeUse: "进入管理建议",
+      use: [
+        { text: "停用对外撤稿总数与排名", href: "#mgmt-metric" },
+        { text: "改用批次化占比与分通道时滞", href: "#mgmt-metric" }
+      ],
+      avoid: [
+        { text: "换算国家不端率", href: "#mgmt-metric" },
+        { text: "把峰值归因于某一次关刊", href: "#mgmt-boundary" }
+      ],
+      meta: [["分母", "10,028 篇 · 8,441 大规模批次"], ["证据", "E02–E04"], ["来源", "event_2023_*.csv"]],
+      source: "P3 本地 2023 事件表；外部治理证据表。"
+    },
+    "sec-batch": {
+      no: "§5", role: "批次类型学", kind: "verdict",
+      stage: "描述",
+      deck: [["6,794", "同社同日批次"], ["206", "大规模批"], ["59.0%", "论文占比"], ["79.3%", "出版流程族"]],
+      title: "机制差异", sub: "三类批次对应三种到达方式",
+      grade: "B", gradeUse: "进入管理建议",
+      use: [
+        { text: "按批次类型分轨核查", href: "#mgmt-invest" },
+        { text: "把审计资源投向出版流程", href: "#mgmt-invest" }
+      ],
+      avoid: [
+        { text: "把批次当作论文特征", href: "#mgmt-boundary" },
+        { text: "据此做个人 / 团队评分", href: "#mgmt-dont" }
+      ],
+      meta: [["分母", "6,794 批 · 24,974 篇"], ["证据", "E05–E06"], ["来源", "batch_typology_*.csv"]],
+      source: "批次类型学与阈值敏感性冻结表。"
+    },
+    "sec-network": {
+      no: "§6", role: "网络负结果", kind: "verdict",
+      stage: "证伪",
+      deck: [["14,827", "撤稿网络"], ["44,287", "对照网络"], ["8.13×", "撤稿倍数"], ["170.73×", "对照倍数"]],
+      title: "H3 未获支持", sub: "不是证伪；重复合作不是撤稿特异信号",
+      stamp: "负结果",
+      use: [
+        { text: "保留 25 个审计簇作人工核查", href: "#mgmt-dont" },
+        { text: "审计时用同规模、同年份对照", href: "#mgmt-dont" }
+      ],
+      avoid: [
+        { text: "把重复合作当风险信号", href: "#mgmt-dont" },
+        { text: "用网络密度做自动筛查", href: "#mgmt-dont" }
+      ],
+      meta: [["分母", "14,827 / 44,287 篇"], ["证据", "E11–E12"], ["来源", "control_network_comparison.csv"]],
+      source: "网络零模型与对照网络冻结表。"
+    },
+    "sec-paper": {
+      no: "§7", role: "论文层", kind: "verdict",
+      stage: "条件关联",
+      deck: [["12,373", "机构完整"], ["55.7%", "完整率"], ["219", "规格"], ["0.783", "H1 出版流程 OR"]],
+      title: "弱且不稳健", sub: "H1 逆向、H2 弱、H4 稳健；12 个结局只作探索",
+      grade: "D", gradeUse: "不进入管理建议",
+      use: [
+        { text: "只作探索性描述", href: "#mgmt-boundary" },
+        { text: "保留国际合作的方向性线索", href: "#mgmt-boundary" }
+      ],
+      avoid: [
+        { text: "个人 / 团队风险评分", href: "#mgmt-dont" },
+        { text: "把 OR 当因果", href: "#mgmt-boundary" }
+      ],
+      meta: [["分母", "12,373 / 22,198 篇 · 219 规格"], ["证据", "E13–E14"], ["来源", "primary_effects_frozen.csv"]],
+      source: "论文层条件 logistic 与规范曲线冻结表。"
+    },
+    "sec-within": {
+      no: "§8", role: "社内比较", kind: "verdict",
+      stage: "条件关联",
+      deck: [["2,280", "社内样本"], ["611", "批次"], ["10", "支持层"], ["+56.3", "出版流程 pp"]],
+      title: "条件关联", sub: "方向稳定，量级受期刊构成影响",
+      grade: "C", gradeUse: "仅取方向",
+      use: [
+        { text: "流程指标的方向", href: "#mgmt-metric" },
+        { text: "批次分轨与审计资源", href: "#mgmt-invest" }
+      ],
+      avoid: [
+        { text: "个人 / 团队风险评分", href: "#mgmt-dont" },
+        { text: "因果归责或出版社排名", href: "#mgmt-boundary" }
+      ],
+      meta: [["分母", "2,280 篇 / 611 批 / 10 层"], ["证据", "E07–E10"], ["来源", "batch_within_publisher_models.csv"]],
+      source: "出版社×年固定效应与期刊构成分解冻结表。"
+    },
+    "sec-judgment": {
+      no: "§9", role: "证据分级", kind: "ladder",
+      stage: "规范",
+      title: "A–D：哪些能进管理建议",
+      items: [
+        { grade: "A", label: "2023 峰值", use: "进入", tone: "yes" },
+        { grade: "B", label: "批次类型学 / 资助覆盖", use: "进入", tone: "yes" },
+        { grade: "C", label: "出版社内条件关联", use: "仅取方向", tone: "partial" },
+        { grade: "D", label: "机构地理 / 网络族内 / 标签聚类", use: "待研究", tone: "no" }
+      ],
+      deck: [["A", "1 条"], ["B", "2 条"], ["C", "1 条"], ["D", "3 条"]],
+      meta: [["进入管理建议", "A–C 级"], ["待研究", "D 级"], ["证据", "E01–E16"]]
+    },
+    "sec-close": {
+      no: "§10", role: "管理动作", kind: "actions",
+      stage: "规范",
+      title: "五块动作，各有状态",
+      items: [
+        { label: "换度量", status: "执行", href: "#mgmt-metric", tone: "run" },
+        { label: "投入", status: "试点", href: "#mgmt-invest", tone: "pilot" },
+        { label: "不做", status: "禁止", href: "#mgmt-dont", tone: "stop" },
+        { label: "组织", status: "保留", href: "#mgmt-org", tone: "keep" },
+        { label: "边界", status: "制度", href: "#mgmt-boundary", tone: "rule" }
+      ],
+      deck: [["5", "块动作"], ["3", "类不做"], ["0", "风险评分"], ["5", "条边界"]],
+      meta: [["证据级别", "A–C"], ["责任名单", "不生成"]]
+    },
+    "sec-conclusion": {
+      no: "§11", role: "结论索引", kind: "index",
+      stage: "结论",
+      title: "两条发现，一条规矩，三个动作",
+      items: [
+        { no: "01", label: "发现一", q: "2023 批次治理事件", href: "#sec-event" },
+        { no: "02", label: "发现二", q: "H3 未获支持", href: "#sec-network" },
+        { no: "03", label: "一条规矩", q: "不能事前预警或分诊", href: "#sec-within" },
+        { no: "04", label: "三个动作", q: "换度量 / 投入 / 不做", href: "#sec-close" }
+      ],
+      deck: [["2", "发现"], ["1", "规矩"], ["3", "动作"], ["0", "责任名单"]],
+      meta: [["结论", "不指向责任判定"], ["来源", "§1–§10"]]
+    },
+    "sec-coda": {
+      no: "尾声", role: "语录归档", kind: "note",
+      title: "语录只作尾声",
+      body: "8 条语录，不参与分析。",
+      meta: [["语录", "8 条"], ["参与分析", "否"], ["边界", "不构成不端认定"]],
+      link: { text: "回到结论", href: "#sec-conclusion" }
+    },
+    "sec-extra": {
+      no: "附录 A", role: "补充证据", kind: "map",
+      title: "四类补充，只作描述",
+      items: [
+        { no: "01", label: "原因标签", q: "共现与批次剖面", href: "#sec-extra" },
+        { no: "02", label: "作者位序", q: "国字头机构占比", href: "#sec-extra" },
+        { no: "03", label: "资助覆盖", q: "记录可见度，不是资助有无", href: "#sec-extra" },
+        { no: "04", label: "安慰剂", q: "OA 与引用量", href: "#sec-extra" }
+      ],
+      meta: [["性质", "描述"], ["参与主模型", "否"]]
+    },
+    "sec-appendix": {
+      no: "附录 B", role: "复现", kind: "index",
+      title: "从冻结表回到证据",
+      items: [
+        { no: "01", label: "证据登记", q: "E01–E16", href: "#evidence-registry" },
+        { no: "02", label: "样本流", q: "73,597 → 24,974", href: "#table-repro" },
+        { no: "03", label: "复现入口", q: "run_in_ascii_stage.ps1", href: "#sec-appendix" }
+      ],
+      meta: [["证据", "E01–E16"], ["复现", "run_in_ascii_stage.ps1"], ["哈希", "按文件字节"]]
+    },
+    "sec-credits": {
+      no: "附录 C", role: "研究定位", kind: "note",
+      title: "三支证据，不合并成因果模型",
+      body: "撤稿记录做描述；出版社治理校准事件；合作网络做证伪。",
+      meta: [["证据支线", "3 支"], ["定位", "出版治理审计"], ["不端认定", "否"]]
+    }
+  };
+
+  function railEsc(value) { return escapeHtml(String(value)); }
+
+  function railMeta(meta) {
+    const rows = (meta || []).filter(Array.isArray);
+    if (!rows.length) return "";
+    return `<div class="rail-meta">` + rows.map(row =>
+      `<div class="rail-meta-row"><span>${railEsc(row[0])}</span><b>${railEsc(row[1])}</b></div>`
+    ).join("") + `</div>`;
+  }
+
+  function railLinks(label, cls, items) {
+    if (!items || !items.length) return "";
+    return `<div class="rail-section ${cls}"><div class="rail-label">${label}</div><ul>` +
+      items.map(item => `<li><a href="${item.href}"><span>${railEsc(item.text)}</span><i>→</i></a></li>`).join("") +
+      `</ul></div>`;
+  }
+
+
+  const RAIL_STAGES = [
+    { key: "问题", href: "#sec-summary", note: "业务情境" },
+    { key: "数据", href: "#sec-data", note: "样本与分母" },
+    { key: "描述", href: "#sec-event", note: "2023 与批次" },
+    { key: "条件关联", href: "#sec-within", note: "社内比较" },
+    { key: "证伪", href: "#sec-network", note: "网络负结果" },
+    { key: "规范", href: "#sec-judgment", note: "证据分级" },
+    { key: "结论", href: "#sec-conclusion", note: "两条发现" }
+  ];
+
+  function renderSpine(current) {
+    const idx = RAIL_STAGES.findIndex(item => item.key === current);
+    return `<div class="rail-spine"><div class="rail-spine-title">论证位置</div><div class="rail-spine-list">` +
+      RAIL_STAGES.map((item, i) =>
+        `<a class="rail-stage ${i === idx ? "on" : i < idx ? "done" : "todo"}" href="${item.href}"${i === idx ? ' aria-current="step"' : ""}><span class="st-name">${railEsc(item.key)}</span><span class="st-note">${railEsc(item.note)}</span></a>`
+      ).join("") + `</div></div>`;
+  }
+
+  function renderDeck(deck) {
+    if (!deck || !deck.length) return "";
+    return `<div class="rail-deck"><div class="rail-deck-title">数据面板</div><div class="rail-deck-grid">` +
+      deck.map(item => `<div class="rail-deck-cell"><b>${railEsc(item[0])}</b><span>${railEsc(item[1])}</span></div>`).join("") +
+      `</div></div>`;
+  }
+
+  function renderRail(id) {
+    const card = RAIL[id];
+    if (!card) return;
+    const orderIndex = Math.max(0, RAIL_ORDER.indexOf(id));
+    const progress = Math.round((orderIndex + 1) / RAIL_ORDER.length * 100);
+    const head = `<div class="rail-eyebrow"><span>${railEsc(card.no)}</span><span>${railEsc(card.role)}</span></div><div class="rail-progress"><span style="width:${progress}%"></span></div>`;
+    let body = "";
+    if (card.kind === "verdict") {
+      body = `<div class="rail-verdict">${railEsc(card.title)}</div>`;
+      if (card.sub) body += `<p class="rail-sub">${railEsc(card.sub)}</p>`;
+      body += `<div class="rail-grade-row">`;
+      body += card.grade
+        ? `<div class="rail-grade ${card.gradeTone || ""}">${railEsc(card.grade)}</div>`
+        : `<div class="rail-stamp">${railEsc(card.stamp || "负结果")}</div>`;
+      body += `<div class="rail-grade-copy"><span>证据级别</span><b>${railEsc(card.gradeUse || "")}</b></div></div>`;
+      body += railLinks("能用于", "use", card.use);
+      body += railLinks("不能用于", "avoid", card.avoid);
+    } else if (card.kind === "map") {
+      body = `<div class="rail-title">${railEsc(card.title)}</div>`;
+      if (card.intro) body += `<p class="rail-intro">${railEsc(card.intro)}</p>`;
+      body += `<div class="rail-map">` + card.items.map(item =>
+        `<a class="rail-map-item" href="${item.href}"><span class="no">${railEsc(item.no)}</span><span class="body"><b>${railEsc(item.label)}</b><span>${railEsc(item.q)}</span></span><span class="arrow">→</span></a>`
+      ).join("") + `</div>`;
+    } else if (card.kind === "gates") {
+      body = `<div class="rail-title">${railEsc(card.title)}</div><div class="rail-gates">` +
+        card.items.map(item => `<div class="rail-gate"><div><b>${railEsc(item.label)}</b><span>${railEsc(item.note)}</span></div><span class="status">${railEsc(item.status)}</span></div>`).join("") +
+        `</div>`;
+      if (card.guard) body += `<div class="rail-guard">${railEsc(card.guard)}</div>`;
+    } else if (card.kind === "ladder") {
+      body = `<div class="rail-title">${railEsc(card.title)}</div><div class="rail-ladder">` +
+        card.items.map(item => `<div class="rail-ladder-row"><span class="g ${item.tone}">${railEsc(item.grade)}</span><div class="l"><b>${railEsc(item.label)}</b><span>${railEsc(item.use)}</span></div></div>`).join("") +
+        `</div>`;
+    } else if (card.kind === "actions") {
+      body = `<div class="rail-title">${railEsc(card.title)}</div><div class="rail-actions">` +
+        card.items.map(item => `<a class="rail-action" href="${item.href}"><b>${railEsc(item.label)}</b><span class="st ${item.tone}">${railEsc(item.status)}</span></a>`).join("") +
+        `</div>`;
+    } else if (card.kind === "index") {
+      body = `<div class="rail-title">${railEsc(card.title)}</div><div class="rail-map">` +
+        card.items.map(item => `<a class="rail-map-item" href="${item.href}"><span class="no">${railEsc(item.no)}</span><span class="body"><b>${railEsc(item.label)}</b><span>${railEsc(item.q)}</span></span><span class="arrow">→</span></a>`).join("") +
+        `</div>`;
+    } else if (card.kind === "note") {
+      body = `<div class="rail-title">${railEsc(card.title)}</div><p class="rail-note-body">${railEsc(card.body)}</p>`;
+      if (card.link) body += `<a class="rail-inline-link" href="${card.link.href}">${railEsc(card.link.text)} →</a>`;
+    }
+    if (card.stage) body += renderSpine(card.stage);
+    if (card.deck) body += renderDeck(card.deck);
+    body += railMeta(card.meta);
+    $("#dash-html").innerHTML = `<div class="rail-card">${head}${body}</div>`;
+  }
+
   function renderDash(key, sectionId) {
     dashStateKey = key;
-    const st = DASH[key];
+    const st = key === "conclusion" ? CONCLUSION_DASH : DASH[key];
     if (!st) return;
     const groupIndex = Math.max(0, railGroups.findIndex(g => g.ids.includes(sectionId)));
-    const progress = railGroups.length > 1 ? (groupIndex / (railGroups.length - 1)) * 100 : 0;
+    const total = railGroups.length;
+    const metrics = (st.metrics || []).slice(0, 2);
+    const metricsHtml = metrics.map(item =>
+      `<div class="rail-metric-row"><span class="v">${escapeHtml(item.v)}</span><span class="l">${escapeHtml(item.l)}</span></div>`
+    ).join("");
     const evidence = (st.evidence || []).map(id =>
       `<a class="dash-ev" href="#ev-${id}">${id}</a>`
     ).join("");
     const evidenceHtml = evidence ? `<div class="dash-evidence"><span>证据</span>${evidence}</div>` : "";
+    const legend = `
+      <div class="rail-block rail-legend" aria-label="图表图例">
+        <div class="rail-label">图例</div>
+        <div class="rail-legend-row"><i style="background:#A0D0D0"></i>薄荷 · 批次 / 规模</div>
+        <div class="rail-legend-row"><i style="background:#DCA7EB"></i>粉 · 2023 / 社内估计</div>
+        <div class="rail-legend-row"><i style="background:#A7C0DF"></i>蓝 · 非撤稿对照</div>
+        <div class="rail-legend-row"><i style="background:#2F55C8"></i>钴蓝 · 外部治理事件</div>
+      </div>`;
     $("#dash-html").innerHTML = `
       <div class="dash-top">
-        <div class="dash-eyebrow"><span>${escapeHtml(st.index || "")}</span><span>${escapeHtml(st.chapter || "")}</span></div>
-        <div class="dash-progress"><span style="width:${progress.toFixed(1)}%"></span></div>
-        <div class="dash-headline">
-          <span class="dash-role-chip">${escapeHtml(st.role || "")}</span>
-          <span class="dash-verdict ${escapeHtml(st.tone || "")}">${escapeHtml(st.verdict || "")}</span>
-        </div>
+        <div class="dash-eyebrow"><span>§${groupIndex + 1} / ${total}</span><span>${escapeHtml(st.chapter || "")}</span></div>
         <div class="dash-title">${escapeHtml(st.title || "")}</div>
-        <div class="dash-stage">${escapeHtml(st.stage || "")}</div>
+        <div class="dash-role-line">${escapeHtml(st.role || "")}${st.verdict ? " · " + escapeHtml(st.verdict) : ""}</div>
       </div>
-      ${renderAnchor(st)}
-      ${renderQA(st)}
-      <div class="dash-bottom">
-        ${renderMetrics(st)}
-        ${renderGlyphs(st)}
-        <div class="dash-denom"><span>分母</span><b>${escapeHtml(st.denom || "")}</b></div>
-        ${evidenceHtml}
-        ${st.source ? `<button class="dash-src" type="button">来源与口径 · ${escapeHtml(st.source)}</button>` : ""}
-        <div class="dash-freeze">数据冻结 2026-12-05 · 个人研究项目</div>
-      </div>`;
+      <div class="rail-block rail-metrics">
+        <div class="rail-label">核心指标</div>
+        ${metricsHtml}
+        <div class="rail-denom">分母 ${escapeHtml(st.denom || "")}</div>
+      </div>
+      <div class="rail-block rail-read">
+        <div class="rail-label">阅读提示</div>
+        <p>${escapeHtml(st.answer || "")}</p>
+        ${st.boundary ? `<p class="rail-boundary">${escapeHtml(st.boundary)}</p>` : ""}
+      </div>
+      ${legend}
+      ${evidenceHtml}
+      ${st.source ? `<button class="dash-src" type="button">来源与口径 · ${escapeHtml(st.source)}</button>` : ""}`;
     const b = $("#dash-html .dash-src");
     if (b) b.addEventListener("click", () => openDrill(
       (st.verdict || st.title) + " · " + st.title,
       "<p>" + escapeHtml(st.question) + "</p><p>" + escapeHtml(st.answer) + "</p><p class=\"drill-note\">边界：" + escapeHtml(st.boundary) + "</p>",
       "来源：" + st.source
     ));
-    if (reduced) drawDash(0);
   }
 
   /* ---------------- drill / tooltip ---------------- */
@@ -643,7 +1010,7 @@
         x: x, y: y, width: w, height: top + plotH - y,
         fill: i === 5 ? "#DCA7EB" : "#A0D0D0",
         "fill-opacity": i >= 5 ? 0.9 : 0.65,
-        stroke: "#24343A", "stroke-width": 0.45, class: "bar-hit",
+        stroke: "#16202C", "stroke-width": 0.45, class: "bar-hit",
         tabindex: 0, role: "button"
       });
       rect.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openDrill("2023 年 " + row.m, `${row.m}共 ${fmt(row.p)} 篇撤稿通知；月度值来自 P3 本地事件表。月度峰值不等于国家不端率。`, "来源：event_2023_monthly.csv"); } });
@@ -661,7 +1028,7 @@
       const day = parseInt(ev.d.slice(3, 5), 10);
       const x = left + (m - 1 + day / 31) * (plotW / monthly.length);
       const y = 24 + (i % 3) * 17;
-      const dot = svg("circle", { cx: x, cy: y + 6, r: 3.2, fill: "#EAE936", stroke: "#24343A", "stroke-width": .4, class: "bar-hit", tabindex: 0, role: "button" });
+      const dot = svg("circle", { cx: x, cy: y + 6, r: 3.2, fill: "#2F55C8", stroke: "#16202C", "stroke-width": .4, class: "bar-hit", tabindex: 0, role: "button" });
       dot.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openDrill(ev.d + " · " + ev.label, ev.detail, "外部治理证据表；日期为公开日期。"); } });
       dot.addEventListener("mousemove", e => showTip(`<b>${ev.d}</b> · ${ev.label}<br><span style="color:#5f7080">${ev.detail}</span>`, e.clientX, e.clientY));
       dot.addEventListener("mouseleave", hideTip);
@@ -701,7 +1068,7 @@
       { x: 620, c: "#DCA7EB", t: "→ 论文数占比" }
     ];
     legend.forEach(l => {
-      root.appendChild(svg("rect", { x: l.x, y: 18, width: 12, height: 12, fill: l.c, stroke: "#24343A", "stroke-width": .4 }));
+      root.appendChild(svg("rect", { x: l.x, y: 18, width: 12, height: 12, fill: l.c, stroke: "#16202C", "stroke-width": .4 }));
       const tx = svg("text", { x: l.x + 18, y: 28, "font-size": 10.5, fill: "#435666", "font-family": "Menlo, Consolas, monospace" });
       tx.textContent = l.t; root.appendChild(tx);
     });
@@ -713,12 +1080,12 @@
       const rw = row.paper / maxShare * side;
       const lrect = svg("rect", {
         x: center - lw, y: y - 12, width: lw, height: 24,
-        fill: "#A0D0D0", "fill-opacity": .86, stroke: "#24343A", "stroke-width": .45,
+        fill: "#A0D0D0", "fill-opacity": .86, stroke: "#16202C", "stroke-width": .45,
         tabindex: 0, role: "button"
       });
       const rrect = svg("rect", {
         x: center, y: y - 12, width: rw, height: 24,
-        fill: "#DCA7EB", "fill-opacity": .9, stroke: "#24343A", "stroke-width": .45,
+        fill: "#DCA7EB", "fill-opacity": .9, stroke: "#16202C", "stroke-width": .45,
         tabindex: 0, role: "button"
       });
       const tip = `<b>${row.bin}</b><br>批次 ${fmt(row.batches)}（${(row.batch * 100).toFixed(1)}%）<br>论文 ${fmt(row.papers)}（${(row.paper * 100).toFixed(1)}%）`;
@@ -734,7 +1101,7 @@
       const rt = svg("text", { x: center + rw + 6, y: y + 4, "font-size": 10, fill: "#435666", "font-family": "Menlo, Consolas, monospace" });
       rt.textContent = (row.paper * 100).toFixed(row.paper < 0.01 ? 2 : 1) + "%"; root.appendChild(rt);
     });
-    root.appendChild(svg("line", { x1: center, y1: 62, x2: center, y2: H - 26, stroke: "#24343A", "stroke-width": .8 }));
+    root.appendChild(svg("line", { x1: center, y1: 62, x2: center, y2: H - 26, stroke: "#16202C", "stroke-width": .8 }));
     const note = svg("text", { x: center, y: H - 8, "text-anchor": "middle", "font-size": 9.5, fill: "#5f7080", "font-family": "Menlo, Consolas, monospace" });
     note.textContent = "同一规模分箱：左为批次占比，右为论文占比"; root.appendChild(note);
     host.appendChild(root);
@@ -769,7 +1136,7 @@
       const x = X(v);
       const base = mode === "raw" ? X(1) : X(0);
       root.appendChild(svg("line", { x1: base, y1: y, x2: x, y2: y, stroke: "#dbe2e8", "stroke-width": 1.2 }));
-      const dot = svg("circle", { cx: x, cy: y, r: 4.2, fill: i === 0 ? "#DCA7EB" : "#A7C0DF", stroke: "#24343A", "stroke-width": .5, tabindex: 0, role: "button" });
+      const dot = svg("circle", { cx: x, cy: y, r: 4.2, fill: i === 0 ? "#DCA7EB" : "#A7C0DF", stroke: "#16202C", "stroke-width": .5, tabindex: 0, role: "button" });
       const tip = `<b>${lab}</b> · ${mode === "raw" ? v.toFixed(2) + "×" : v.toFixed(2) + " / 千作者对"}`;
       dot.addEventListener("mousemove", e => showTip(tip, e.clientX, e.clientY));
       dot.addEventListener("mouseleave", hideTip);
@@ -817,16 +1184,21 @@
   /* ---------------- rail / scroll ---------------- */
   const eraRail = $("#era-rail");
   const badgeEl = $("#era-badge");
-  // collapse sections into 7 rail segments
+  // 11 节正文 + 尾声 + 附录，年代条按此分组
   const railGroups = [
-    { label: "结论", ids: ["sec-summary", "sec-data"], badge: "24,974" },
-    { label: "方法", ids: ["sec-methods"], badge: "3 层" },
-    { label: "2023", ids: ["sec-event"], badge: "10,028" },
-    { label: "批次", ids: ["sec-batch"], badge: "6,794" },
-    { label: "社内", ids: ["sec-within"], badge: "2,280" },
-    { label: "网络", ids: ["sec-network"], badge: "8.1×" },
-    { label: "论文", ids: ["sec-paper"], badge: "55.7%" },
-    { label: "判断", ids: ["sec-judgment", "sec-close", "sec-coda", "sec-extra", "sec-appendix", "sec-credits"], badge: "E01–E16" }
+    { label: "§1 问题", ids: ["sec-summary"], badge: "24,974" },
+    { label: "§2 数据", ids: ["sec-data"], badge: "4 层分母" },
+    { label: "§3 治理", ids: ["sec-methods"], badge: "112 标签" },
+    { label: "§4 2023", ids: ["sec-event"], badge: "10,028" },
+    { label: "§5 批次", ids: ["sec-batch"], badge: "6,794" },
+    { label: "§6 网络", ids: ["sec-network"], badge: "8.13×" },
+    { label: "§7 论文", ids: ["sec-paper"], badge: "219 规格" },
+    { label: "§8 规矩", ids: ["sec-within"], badge: "2,280" },
+    { label: "§9 边界", ids: ["sec-judgment"], badge: "A–D" },
+    { label: "§10 管理", ids: ["sec-close"], badge: "5 块" },
+    { label: "§11 结论", ids: ["sec-conclusion"], badge: "3 动作" },
+    { label: "尾声", ids: ["sec-coda"], badge: "语录" },
+    { label: "附录", ids: ["sec-extra", "sec-appendix", "sec-credits"], badge: "A–C" }
   ];
   const track = $("#era-track");
   railGroups.forEach((g, i) => {
@@ -847,8 +1219,7 @@
     if (group < 0) group = 0;
     $$(".era-seg", track).forEach((s, i) => s.classList.toggle("on", i === group));
     if (badgeEl) badgeEl.textContent = railGroups[group].badge;
-    const key = SECTION_TO_DASH[id];
-    if (key) renderDash(key, id);
+    renderRail(id);
   }
   const sections = $$("main section[id]");
   if ("IntersectionObserver" in window) {
@@ -875,7 +1246,7 @@
     const y = window.pageYOffset || document.documentElement.scrollTop || 0;
     if (y > 80) { const hint = $(".scroll-hint"); if (hint) hint.classList.add("off"); }
   }, { passive: true });
-  $$(".chip").forEach(chip => chip.addEventListener("click", () => scrollToId(chip.dataset.goto)));
+  $$("[data-goto]").forEach(chip => chip.addEventListener("click", () => scrollToId(chip.dataset.goto)));
 
   /* ---------------- reveal ---------------- */
   document.documentElement.classList.add("js");
@@ -894,19 +1265,19 @@
     svg, fmt, escapeHtml, showTip, hideTip, openDrill, openFigure, scrollToId,
     reduced,
     colors: {
-      ink: "#24343A",
-      inkMid: "#435666",
-      inkLo: "#5f7080",
-      line: "#dbe2e8",
-      lineLo: "#edf1f5",
-      accent: "#1f6f78",
-      accent2: "#7b4f8a",
-      neg: "#b0445a",
+      ink: "#16202C",
+      inkMid: "#46586A",
+      inkLo: "#52657A",
+      line: "#DCE4EC",
+      lineLo: "#EEF2F6",
+      accent: "#2F55C8",
+      accent2: "#DCA7EB",
+      neg: "#B4463C",
       pink: "#DCA7EB",
       teal: "#A0D0D0",
       blue: "#A7C0DF",
-      rose: "#D5AABE",
-      yellow: "#EAE936"
+      rose: "#DCA7EB",
+      yellow: "#2F55C8"
     }
   };
   function initModules() {
@@ -922,20 +1293,66 @@
     });
   }
 
+  function jumpToHash() {
+    const id = decodeURIComponent((location.hash || "").slice(1));
+    if (!id) return;
+    const el = document.getElementById(id);
+    if (!el) return;
+    const root = document.documentElement;
+    const prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    const top = el.getBoundingClientRect().top + (window.pageYOffset || root.scrollTop || 0) - 84;
+    window.scrollTo(0, Math.max(0, top));
+    root.style.scrollBehavior = prev;
+  }
+
+  function bindCoverDetails() {
+    $$("#cover [data-detail]").forEach(el => {
+      el.setAttribute("role", "button");
+      if (!el.hasAttribute("tabindex")) el.tabIndex = 0;
+      const open = () => openDrill(
+        el.dataset.detailTitle || "说明",
+        escapeHtml(el.dataset.detail || ""),
+        el.dataset.detailSource || ""
+      );
+      el.addEventListener("click", open);
+      el.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+      });
+    });
+    $$("#cover [data-detail-target]").forEach(el => {
+      if (el.tagName !== "BUTTON") {
+        el.setAttribute("role", "button");
+        el.tabIndex = 0;
+      }
+      const open = () => {
+        const target = $(el.dataset.detailTarget);
+        if (target) target.click();
+      };
+      el.addEventListener("click", open);
+      el.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+      });
+    });
+  }
+
   function boot() {
     initLeafScenes();
     resetDash(); startDash();
-    renderDash("summary", "sec-summary");
+    renderRail("sec-summary");
     renderEventChart();
     renderBatchSizeChart();
     renderNetworkChart("raw");
     renderSupport();
     initModules();
+    bindCoverDetails();
+    jumpToHash();
     if (reduced) {
       if (eraRail) eraRail.classList.add("on");
       if (dashRail) dashRail.classList.add("on");
     }
   }
+  window.addEventListener("hashchange", jumpToHash);
   window.addEventListener("resize", () => {
     quoteScenes.forEach(scene => scene.resize(false));
     resetDash();

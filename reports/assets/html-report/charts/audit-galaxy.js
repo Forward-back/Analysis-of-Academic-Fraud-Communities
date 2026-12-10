@@ -82,13 +82,13 @@
         [0.75, 0.8, 0.85, 0.9, 0.95, 1].forEach(v => {
           const y = Y(v);
           root.appendChild(kit.svg("line", { x1: left, y1: y, x2: W - right, y2: y, stroke: kit.colors.lineLo, "stroke-width": 1 }));
-          const t = kit.svg("text", { x: left - 8, y: y + 4, "text-anchor": "end", "font-size": 9, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+          const t = kit.svg("text", { x: left - 8, y: y + 4, "text-anchor": "end", "font-size": 9.8, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
           t.textContent = v.toFixed(2);
           root.appendChild(t);
         });
         for (let y = minYear; y <= maxYear; y++) {
           root.appendChild(kit.svg("line", { x1: X(y), y1: top, x2: X(y), y2: H - bottom, stroke: kit.colors.lineLo, "stroke-width": 0.6 }));
-          const t = kit.svg("text", { x: X(y), y: H - 18, "text-anchor": "middle", "font-size": 9, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+          const t = kit.svg("text", { x: X(y), y: H - 18, "text-anchor": "middle", "font-size": 9.8, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
           t.textContent = String(y);
           root.appendChild(t);
         }
@@ -117,12 +117,12 @@
           circle.addEventListener("mouseleave", kit.hideTip);
           root.appendChild(circle);
           if (c.rank <= 6 || c.authors >= 15) {
-            const label = kit.svg("text", { x: x, y: y - r - 4, "text-anchor": "middle", "font-size": 8.6, fill: kit.colors.inkMid, "font-family": "Menlo, Consolas, monospace" });
+            const label = kit.svg("text", { x: x, y: y - r - 4, "text-anchor": "middle", "font-size": 9.4, fill: kit.colors.inkMid, "font-family": "Menlo, Consolas, monospace" });
             label.textContent = c.id.replace("audit_cluster_", "C");
             root.appendChild(label);
           }
         });
-        const note = kit.svg("text", { x: left, y: 14, "font-size": 9.5, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+        const note = kit.svg("text", { x: left, y: 14, "font-size": 10.3, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
         note.textContent = "显示 " + clusters.length + " / " + network.clusters.length + " 个固定审计簇";
         root.appendChild(note);
         canvas.innerHTML = "";

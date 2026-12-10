@@ -36,7 +36,7 @@
       });
       host.appendChild(list);
 
-      const branchHead = el("div", "flow-branch-head", "主样本的四条分支：不同问题使用不同分母");
+      const branchHead = el("div", "flow-branch-head", "主样本的五条分支：不同问题使用不同分母");
       host.appendChild(branchHead);
       const branches = el("div", "flow-branches");
       flow.branches.forEach(branch => {

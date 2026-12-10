@@ -74,7 +74,7 @@
         [0, 500, 1000, 1500].forEach(v => {
           const y = Y(v);
           root.appendChild(kit.svg("line", { x1: left, y1: y, x2: W - right, y2: y, stroke: kit.colors.lineLo, "stroke-width": 1 }));
-          const t = kit.svg("text", { x: left - 8, y: y + 4, "text-anchor": "end", "font-size": 10, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+          const t = kit.svg("text", { x: left - 8, y: y + 4, "text-anchor": "end", "font-size": 10.8, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
           t.textContent = kit.fmt(v);
           root.appendChild(t);
         });
@@ -96,7 +96,7 @@
           rect.addEventListener("mousemove", e => kit.showTip("<b>" + row.label + "</b> · " + kit.fmt(row.papers) + " 篇", e.clientX, e.clientY));
           rect.addEventListener("mouseleave", kit.hideTip);
           root.appendChild(rect);
-          const label = kit.svg("text", { x: X(i), y: H - 12, "text-anchor": "middle", "font-size": 9.5, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+          const label = kit.svg("text", { x: X(i), y: H - 12, "text-anchor": "middle", "font-size": 10.3, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
           label.textContent = MONTHS[i];
           root.appendChild(label);
         });
@@ -136,14 +136,14 @@
           const d = new Date(Date.UTC(2023, i, 1));
           const dayIndex = Math.floor((d - new Date(Date.UTC(2023, 0, 1))) / 86400000);
           const week = Math.floor(dayIndex / 7);
-          const t = kit.svg("text", { x: left + week * (cell + gap), y: 14, "font-size": 8.8, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+          const t = kit.svg("text", { x: left + week * (cell + gap), y: 14, "font-size": 10.3, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
           t.textContent = label;
           root.appendChild(t);
         });
         const weekdays = ["日", "一", "二", "三", "四", "五", "六"];
         weekdays.forEach((label, i) => {
           if (i % 2 !== 0) return;
-          const t = kit.svg("text", { x: 4, y: top + i * (cell + gap) + 10, "font-size": 8.8, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+          const t = kit.svg("text", { x: 4, y: top + i * (cell + gap) + 10, "font-size": 10.3, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
           t.textContent = label;
           root.appendChild(t);
         });
@@ -180,7 +180,7 @@
         [["1–9", "#d7e8e8"], ["10–49", "#9fcaca"], ["50–199", "#e3b9d6"], ["200+", "#b57ba6"]].forEach((pair, i) => {
           const x = left + i * 84;
           root.appendChild(kit.svg("rect", { x: x, y: legendY - 8, width: 10, height: 10, fill: pair[1], rx: 2 }));
-          const t = kit.svg("text", { x: x + 14, y: legendY, "font-size": 8.8, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+          const t = kit.svg("text", { x: x + 14, y: legendY, "font-size": 10.3, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
           t.textContent = pair[0];
           root.appendChild(t);
         });

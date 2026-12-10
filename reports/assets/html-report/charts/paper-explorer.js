@@ -150,13 +150,13 @@
         [0.5, 0.75, 1, 1.25, 1.5, 2, 2.5].filter(v => v >= minV && v <= maxV).forEach(v => {
           const x = X(v);
           root.appendChild(kit.svg("line", { x1: x, y1: top, x2: x, y2: H - bottom, stroke: v === 1 ? kit.colors.inkLo : kit.colors.lineLo, "stroke-width": v === 1 ? 1 : 1 }));
-          const t = kit.svg("text", { x: x, y: H - 24, "text-anchor": "middle", "font-size": 9.5, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+          const t = kit.svg("text", { x: x, y: H - 24, "text-anchor": "middle", "font-size": 10.3, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
           t.textContent = v;
           root.appendChild(t);
         });
         lanes.forEach((lane, i) => {
           const y = top + i * laneH + laneH / 2;
-          const label = kit.svg("text", { x: left - 8, y: y + 3, "text-anchor": "end", "font-size": 9, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+          const label = kit.svg("text", { x: left - 8, y: y + 3, "text-anchor": "end", "font-size": 9.8, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
           label.textContent = lane;
           root.appendChild(label);
         });
@@ -180,7 +180,7 @@
           dot.addEventListener("mouseleave", kit.hideTip);
           root.appendChild(dot);
         });
-        const axis = kit.svg("text", { x: W - right, y: H - 8, "text-anchor": "end", "font-size": 9, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
+        const axis = kit.svg("text", { x: W - right, y: H - 8, "text-anchor": "end", "font-size": 9.8, fill: kit.colors.inkLo, "font-family": "Menlo, Consolas, monospace" });
         axis.textContent = "OR（对数刻度）";
         root.appendChild(axis);
         specBox.innerHTML = "";
