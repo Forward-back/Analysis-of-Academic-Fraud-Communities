@@ -40,6 +40,7 @@ reports/assets/figures/manifest.json
 *.pdf
 !reports/final-report.html
 !reports/presentation.html
+!reports/archive/final-report-v1.html
 !data/outputs/**/figures/*.pdf
 !reports/**/*.pdf
 
