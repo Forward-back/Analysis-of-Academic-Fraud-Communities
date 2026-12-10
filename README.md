@@ -31,7 +31,7 @@
 | ![出版社内三个结果类别的风险差森林图](reports/assets/html-report/figures/forest_main.svg) | ![撤稿网络与对照网络比较](reports/assets/html-report/figures/network_specificity.svg) |
 | 出版流程 +56.3、图像完整性 −22.0、剽窃/署名 −20.6 个百分点 | 撤稿 8.13×；对照 170.73×；每千作者对 15.71 对 16.25 |
 
-图表数值均读取冻结审计表。完整报告见 [长报告 HTML](reports/final-report.html)、[课堂汇报演示 HTML](reports/presentation.html) 或 [Markdown 源稿](reports/final-report.md)。
+图表数值均读取冻结审计表。完整报告见 [长报告 HTML](reports/final-report.html) 或 [Markdown 源稿](reports/final-report.md)。
 
 ## 当前数据基座
 
@@ -68,14 +68,12 @@
 
 ## 交付物
 
-- [课堂汇报演示 HTML](reports/presentation.html)：16 页、16:9、键盘翻页，断网可直接打开。
 - [完整长报告 HTML](reports/final-report.html)：交互式长文报告，含数据面板与来源口径 drill。
 - [Word 最终报告](reports/final-report.docx)：按课程模板排版，含 26 张图与 5 张内容表。
 - [Markdown 报告源稿](reports/final-report.md)：完整方法、结果与边界。
 - [旧版长报告归档](reports/archive/final-report-v1.html)：替换前的长报告 HTML，不删除。
 - [Shiny 应用](app/app.R)：四页仪表盘入口，运行 `shiny::runApp("app")`。
 - [报告一致性测试](tests/testthat/test-report-consistency.R)：校验长报告资产、数值与冻结表一致。
-- [演示一致性测试](tests/testthat/test-deck-consistency.R)：校验演示数据、16 页结构与冻结表一致。
 - [报告增强计划](docs/10_优化审阅/03_报告增强计划.md)：叙事重构与 M1–M10 交互可视化方案；已审批，暂缓执行。
 
 ## 快速开始
