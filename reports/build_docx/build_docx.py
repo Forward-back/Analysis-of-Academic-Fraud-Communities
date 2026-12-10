@@ -286,12 +286,12 @@ def build_cover(doc):
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     para_spacing(p)
-    r = p.add_run("中国大陆撤稿论文的到达机制与核查配置")
+    r = p.add_run("中国大陆撤稿论文的到达机制与治理线索")
     set_run_font(r, SIZE_TITLE, bold=True)
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     para_spacing(p)
-    r = p.add_run("——基于 R 的数据探索与治理线索")
+    r = p.add_run("——基于 R 的数据探索")
     set_run_font(r, SIZE_TITLE, bold=True)
     for _ in range(4):
         p = doc.add_paragraph()
@@ -411,7 +411,7 @@ def main():
         print("UNMATCHED IMAGES:", unmatched)
         sys.exit(2)
 
-    doc.core_properties.title = "中国大陆撤稿论文的到达机制与核查配置：基于 R 的数据探索与治理线索"
+    doc.core_properties.title = "中国大陆撤稿论文的到达机制与治理线索：基于 R 的数据探索"
     doc.core_properties.author = "商务决策分析与 R 语言课程报告"
     doc.save(OUT)
     print("saved", OUT, os.path.getsize(OUT), "bytes")

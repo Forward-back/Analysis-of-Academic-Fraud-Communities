@@ -5,10 +5,32 @@
     {
       "id": "package",
       "status": "pass"
+    },
+    {
+      "id": "figures",
+      "status": "pass",
+      "count": 26
+    },
+    {
+      "id": "headings",
+      "status": "pass",
+      "h2": 12,
+      "h3": 41
+    },
+    {
+      "id": "tables",
+      "status": "pass",
+      "count": 5
+    },
+    {
+      "id": "pages",
+      "status": "pass",
+      "count": 30,
+      "words": 15138
     }
   ],
   "summary": {
-    "paragraphs": 359,
+    "paragraphs": 224,
     "tables": [
       {
         "rows": 4,
@@ -43,8 +65,7 @@
           "bottom": "1417",
           "left": "1417",
           "header": "720",
-          "footer": "720",
-          "gutter": "0"
+          "footer": "720"
         }
       },
       {
@@ -58,10 +79,12 @@
           "bottom": "1417",
           "left": "1417",
           "header": "720",
-          "footer": "720",
-          "gutter": "0"
+          "footer": "720"
         }
       }
-    ]
+    ],
+    "core_title": "中国大陆撤稿论文的到达机制与治理线索：基于 R 的数据探索",
+    "pages": 30,
+    "words": 15138
   }
 }
