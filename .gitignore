@@ -44,6 +44,11 @@ reports/assets/figures/manifest.json
 !data/outputs/**/figures/*.pdf
 !reports/**/*.pdf
 
+# DOCX build intermediates
+reports/build_docx/edge_profile/
+reports/build_docx/html/
+reports/build_docx/svg/
+
 # R and editor state
 .Rhistory
 .RData
