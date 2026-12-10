@@ -70,7 +70,7 @@
 
 - [课堂汇报演示 HTML](reports/presentation.html)：16 页、16:9、键盘翻页，断网可直接打开。
 - [完整长报告 HTML](reports/final-report.html)：交互式长文报告，含数据面板与来源口径 drill。
-- [Word 最终报告](reports/final-report.docx)：按课程模板生成，含 26 张图与 5 张表。
+- [Word 最终报告](reports/final-report.docx)：按课程模板排版，含 26 张图与 5 张内容表。
 - [Markdown 报告源稿](reports/final-report.md)：完整方法、结果与边界。
 - [旧版长报告归档](reports/archive/final-report-v1.html)：替换前的长报告 HTML，不删除。
 - [Shiny 应用](app/app.R)：四页仪表盘入口，运行 `shiny::runApp("app")`。
