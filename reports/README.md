@@ -8,6 +8,7 @@
 | `final-report.html` | 完整长报告 HTML（交互式，资源在 `assets/html-report/`） |
 | `presentation.html` | 课堂汇报演示 HTML 主入口（16 页，资源在 `assets/presentation/`） |
 | `deck-copy.md` | 演示逐页文案、演讲备注与 Q&A |
+| `final-report-口播稿.md` | 课堂汇报口播稿（依托 `presentation.html`） |
 | `final-report.docx` | Word 最终报告（由 `final-report.md` 生成） |
 | `archive/final-report-v1.html` | 替换前的长报告 HTML 归档 |
 | `assets/html-report/` | 长报告样式、脚本、数据与图资产 |
