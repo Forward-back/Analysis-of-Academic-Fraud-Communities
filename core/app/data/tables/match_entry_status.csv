@@ -1,0 +1,2 @@
+"status","effects_estimated","reasons"
+"not_estimated_positivity_failed",0,"matched common-support share below 0.95; overlap-weight effective sample size below 50%; extreme propensity/weight share above 5%"

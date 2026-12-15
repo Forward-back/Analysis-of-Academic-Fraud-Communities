@@ -18,7 +18,7 @@
       { v: "8.13×", l: "撤稿网络 / 零模型" }
     ],
     evidence: ["E01", "E02", "E11"],
-    source: "报告 §11"
+    source: "报告 §10"
   };
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
@@ -565,8 +565,20 @@
   }
 
   /* ---------------- section-specific right rail ---------------- */
-  const RAIL_ORDER = ["sec-summary", "sec-data", "sec-methods", "sec-event", "sec-batch", "sec-network", "sec-paper", "sec-within", "sec-judgment", "sec-close", "sec-conclusion", "sec-coda", "sec-extra", "sec-appendix", "sec-credits"];
+  const RAIL_ORDER = ["sec-abstract", "sec-summary", "sec-data", "sec-event", "sec-batch", "sec-network", "sec-paper", "sec-within", "sec-judgment", "sec-close", "sec-conclusion", "sec-falsify", "sec-coda", "sec-extra", "sec-appendix", "sec-credits"];
   const RAIL = {
+    "sec-abstract": {
+      no: "§0", role: "摘要", kind: "index",
+      title: "先给答案，再给证据",
+      items: [
+        { no: "01", label: "发现一", q: "2023 批次治理事件", href: "#sec-event" },
+        { no: "02", label: "发现二", q: "H3 未获支持", href: "#sec-network" },
+        { no: "03", label: "一条规矩", q: "不能事前预警或分诊", href: "#sec-within" },
+        { no: "04", label: "三个动作", q: "换度量 / 投入 / 不做", href: "#sec-close" }
+      ],
+      deck: [["24,974", "主样本"], ["10,028", "2023 峰值"], ["84.2%", "大规模批次"], ["A–D", "证据分级"]],
+      meta: [["结构", "发现 · 规矩 · 动作"], ["阅读路径", "3 条"]]
+    },
     "sec-summary": {
       no: "§1", role: "阅读地图", kind: "map",
       stage: "问题",
@@ -596,21 +608,8 @@
       deck: [["59.37%", "网络完整率"], ["55.7%", "机构完整率"], ["40.15%", "2023 占比"], ["11.1%", "零对照"]],
       meta: [["冻结表", "analysis_sample_registry.csv"], ["校验", "SHA256"]]
     },
-    "sec-methods": {
-      no: "§3", role: "三道坎", kind: "gates",
-      stage: "数据",
-      title: "过了这三道，才进主样本",
-      items: [
-        { label: "DOI 主键", note: "通知折叠为论文级事件；缺失 DOI 直接排除", status: "已通过" },
-        { label: "国家双源", note: "任一来源命中中国机构 + OpenAlex 复核", status: "已通过" },
-        { label: "三轴编码", note: "撤稿动作 / 流程环节 / 责任主体", status: "已通过" }
-      ],
-      guard: "未登记原因标签 → 停止并补登记表",
-      deck: [["73,597", "原始通知"], ["49,294", "唯一 DOI"], ["112", "原始标签"], ["55", "进入审计"]],
-      meta: [["轴名", "v2 冻结版"], ["停止规则", "未登记即停"]]
-    },
     "sec-event": {
-      no: "§4", role: "2023 事件", kind: "verdict",
+      no: "§3", role: "2023 事件", kind: "verdict",
       stage: "描述",
       deck: [["10,028", "峰值篇数"], ["8,441", "大规模批次"], ["84.2%", "大规模占比"], ["40.15%", "占全样本"]],
       title: "描述成立", sub: "2023 峰值是出版社批次治理事件",
@@ -627,7 +626,7 @@
       source: "P3 本地 2023 事件表；外部治理证据表。"
     },
     "sec-batch": {
-      no: "§5", role: "批次类型学", kind: "verdict",
+      no: "§4", role: "批次类型学", kind: "verdict",
       stage: "描述",
       deck: [["6,794", "同社同日批次"], ["206", "大规模批"], ["59.0%", "论文占比"], ["79.3%", "出版流程族"]],
       title: "机制差异", sub: "三类批次对应三种到达方式",
@@ -644,7 +643,7 @@
       source: "批次类型学与阈值敏感性冻结表。"
     },
     "sec-network": {
-      no: "§6", role: "网络负结果", kind: "verdict",
+      no: "§5", role: "网络负结果", kind: "verdict",
       stage: "证伪",
       deck: [["14,827", "撤稿网络"], ["44,287", "对照网络"], ["8.13×", "撤稿倍数"], ["170.73×", "对照倍数"]],
       title: "H3 未获支持", sub: "不是证伪；重复合作不是撤稿特异信号",
@@ -661,7 +660,7 @@
       source: "网络零模型与对照网络冻结表。"
     },
     "sec-paper": {
-      no: "§7", role: "论文层", kind: "verdict",
+      no: "§6", role: "论文层", kind: "verdict",
       stage: "条件关联",
       deck: [["12,373", "机构完整"], ["55.7%", "完整率"], ["219", "规格"], ["0.783", "H1 出版流程 OR"]],
       title: "弱且不稳健", sub: "H1 逆向、H2 弱、H4 稳健；12 个结局只作探索",
@@ -678,7 +677,7 @@
       source: "论文层条件 logistic 与规范曲线冻结表。"
     },
     "sec-within": {
-      no: "§8", role: "社内比较", kind: "verdict",
+      no: "§7", role: "社内比较", kind: "verdict",
       stage: "条件关联",
       deck: [["2,280", "社内样本"], ["611", "批次"], ["10", "支持层"], ["+56.3", "出版流程 pp"]],
       title: "条件关联", sub: "方向稳定，量级受期刊构成影响",
@@ -695,7 +694,7 @@
       source: "出版社×年固定效应与期刊构成分解冻结表。"
     },
     "sec-judgment": {
-      no: "§9", role: "证据分级", kind: "ladder",
+      no: "§8", role: "证据分级", kind: "ladder",
       stage: "规范",
       title: "A–D：哪些能进管理建议",
       items: [
@@ -708,7 +707,7 @@
       meta: [["进入管理建议", "A–C 级"], ["待研究", "D 级"], ["证据", "E01–E16"]]
     },
     "sec-close": {
-      no: "§10", role: "管理动作", kind: "actions",
+      no: "§9", role: "管理动作", kind: "actions",
       stage: "规范",
       title: "五块动作，各有状态",
       items: [
@@ -722,7 +721,7 @@
       meta: [["证据级别", "A–C"], ["责任名单", "不生成"]]
     },
     "sec-conclusion": {
-      no: "§11", role: "结论索引", kind: "index",
+      no: "§10", role: "结论索引", kind: "index",
       stage: "结论",
       title: "两条发现，一条规矩，三个动作",
       items: [
@@ -732,7 +731,15 @@
         { no: "04", label: "三个动作", q: "换度量 / 投入 / 不做", href: "#sec-close" }
       ],
       deck: [["2", "发现"], ["1", "规矩"], ["3", "动作"], ["0", "责任名单"]],
-      meta: [["结论", "不指向责任判定"], ["来源", "§1–§10"]]
+      meta: [["结论", "不指向责任判定"], ["来源", "§1–§9"]]
+    },
+    "sec-falsify": {
+      no: "§11", role: "可证伪读数", kind: "note",
+      title: "看到什么，就复核什么",
+      body: "六个读数写明当前值、失效阈值与触发后动作；只用于复核，不生成排名。",
+      stage: "结论",
+      deck: [["6", "可证伪读数"], ["0", "责任排名"]],
+      meta: [["性质", "复核触发器"], ["来源", "报告结论与 ADR 0012"]]
     },
     "sec-coda": {
       no: "尾声", role: "语录归档", kind: "note",
@@ -773,7 +780,7 @@
   function railEsc(value) { return escapeHtml(String(value)); }
 
   function railMeta(meta) {
-    const rows = (meta || []).filter(Array.isArray);
+    const rows = (meta || []).filter(Array.isArray).slice(0, 2);
     if (!rows.length) return "";
     return `<div class="rail-meta">` + rows.map(row =>
       `<div class="rail-meta-row"><span>${railEsc(row[0])}</span><b>${railEsc(row[1])}</b></div>`
@@ -818,7 +825,8 @@
     if (!card) return;
     const orderIndex = Math.max(0, RAIL_ORDER.indexOf(id));
     const progress = Math.round((orderIndex + 1) / RAIL_ORDER.length * 100);
-    const head = `<div class="rail-eyebrow"><span>${railEsc(card.no)}</span><span>${railEsc(card.role)}</span></div><div class="rail-progress"><span style="width:${progress}%"></span></div>`;
+    const stepsHtml = `<div class="rail-steps" aria-hidden="true">` + RAIL_ORDER.map((sid, i) => `<i class="${i < orderIndex ? "done" : i === orderIndex ? "on" : ""}"></i>`).join("") + `</div>`;
+    const head = `<div class="rail-eyebrow"><span>${railEsc(card.no)}</span><span>${railEsc(card.role)}</span></div><div class="rail-progress"><span style="width:${progress}%"></span></div>` + stepsHtml;
     let body = "";
     if (card.kind === "verdict") {
       body = `<div class="rail-verdict">${railEsc(card.title)}</div>`;
@@ -1184,19 +1192,20 @@
   /* ---------------- rail / scroll ---------------- */
   const eraRail = $("#era-rail");
   const badgeEl = $("#era-badge");
-  // 11 节正文 + 尾声 + 附录，年代条按此分组
+  // §0–§11 + 尾声 + 附录，年代条按此分组
   const railGroups = [
+    { label: "摘要", ids: ["sec-abstract"], badge: "3 判断" },
     { label: "§1 问题", ids: ["sec-summary"], badge: "24,974" },
-    { label: "§2 数据", ids: ["sec-data"], badge: "4 层分母" },
-    { label: "§3 治理", ids: ["sec-methods"], badge: "112 标签" },
-    { label: "§4 2023", ids: ["sec-event"], badge: "10,028" },
-    { label: "§5 批次", ids: ["sec-batch"], badge: "6,794" },
-    { label: "§6 网络", ids: ["sec-network"], badge: "8.13×" },
-    { label: "§7 论文", ids: ["sec-paper"], badge: "219 规格" },
-    { label: "§8 规矩", ids: ["sec-within"], badge: "2,280" },
-    { label: "§9 边界", ids: ["sec-judgment"], badge: "A–D" },
-    { label: "§10 管理", ids: ["sec-close"], badge: "5 块" },
-    { label: "§11 结论", ids: ["sec-conclusion"], badge: "3 动作" },
+    { label: "§2 数据方法", ids: ["sec-data"], badge: "4 层分母" },
+    { label: "§3 2023", ids: ["sec-event"], badge: "10,028" },
+    { label: "§4 批次", ids: ["sec-batch"], badge: "6,794" },
+    { label: "§5 网络", ids: ["sec-network"], badge: "8.13×" },
+    { label: "§6 论文", ids: ["sec-paper"], badge: "219 规格" },
+    { label: "§7 规矩", ids: ["sec-within"], badge: "2,280" },
+    { label: "§8 边界", ids: ["sec-judgment"], badge: "A–D" },
+    { label: "§9 管理", ids: ["sec-close"], badge: "5 块" },
+    { label: "§10 结论", ids: ["sec-conclusion"], badge: "3 动作" },
+    { label: "§11 读数", ids: ["sec-falsify"], badge: "6 读数" },
     { label: "尾声", ids: ["sec-coda"], badge: "语录" },
     { label: "附录", ids: ["sec-extra", "sec-appendix", "sec-credits"], badge: "A–C" }
   ];
@@ -1237,15 +1246,9 @@
         else if (visible) scene.start();
         else scene.stop();
       });
-      const hint = $(".scroll-hint");
-      if (hint) hint.classList.toggle("off", !!visible ? false : hint.classList.contains("off"));
     }, { threshold: 0.08 });
     if (cover) coverIO.observe(cover);
   }
-  window.addEventListener("scroll", () => {
-    const y = window.pageYOffset || document.documentElement.scrollTop || 0;
-    if (y > 80) { const hint = $(".scroll-hint"); if (hint) hint.classList.add("off"); }
-  }, { passive: true });
   $$("[data-goto]").forEach(chip => chip.addEventListener("click", () => scrollToId(chip.dataset.goto)));
 
   /* ---------------- reveal ---------------- */
@@ -1306,32 +1309,18 @@
     root.style.scrollBehavior = prev;
   }
 
-  function bindCoverDetails() {
-    $$("#cover [data-detail]").forEach(el => {
-      el.setAttribute("role", "button");
-      if (!el.hasAttribute("tabindex")) el.tabIndex = 0;
-      const open = () => openDrill(
-        el.dataset.detailTitle || "说明",
-        escapeHtml(el.dataset.detail || ""),
-        el.dataset.detailSource || ""
-      );
-      el.addEventListener("click", open);
-      el.addEventListener("keydown", e => {
-        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
-      });
-    });
-    $$("#cover [data-detail-target]").forEach(el => {
-      if (el.tagName !== "BUTTON") {
-        el.setAttribute("role", "button");
-        el.tabIndex = 0;
-      }
-      const open = () => {
-        const target = $(el.dataset.detailTarget);
-        if (target) target.click();
-      };
-      el.addEventListener("click", open);
-      el.addEventListener("keydown", e => {
-        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+  const sampleTabs = $$("[data-sample-tab]");
+  if (sampleTabs.length) {
+    const samplePanels = $$("[data-sample-panel]");
+    sampleTabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        const key = tab.dataset.sampleTab;
+        sampleTabs.forEach(t => {
+          const on = t === tab;
+          t.classList.toggle("on", on);
+          t.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        samplePanels.forEach(panel => { panel.hidden = panel.dataset.samplePanel !== key; });
       });
     });
   }
@@ -1339,13 +1328,12 @@
   function boot() {
     initLeafScenes();
     resetDash(); startDash();
-    renderRail("sec-summary");
+    renderRail("sec-abstract");
     renderEventChart();
     renderBatchSizeChart();
     renderNetworkChart("raw");
     renderSupport();
     initModules();
-    bindCoverDetails();
     jumpToHash();
     if (reduced) {
       if (eraRail) eraRail.classList.add("on");

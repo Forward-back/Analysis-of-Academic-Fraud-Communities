@@ -751,14 +751,15 @@ Object.assign(window.DASH_STATES.coda, {
 });
 
 window.SECTION_TO_DASH = {
+  "sec-abstract": "summary",
   "sec-summary": "summary",
   "sec-data": "data",
-  "sec-methods": "methods",
   "sec-event": "event",
   "sec-batch": "batch",
   "sec-within": "within",
   "sec-network": "network",
   "sec-paper": "paper",
+  "sec-falsify": "limits",
   "sec-coda": "coda",
   "sec-extra": "extra",
   "sec-judgment": "limits",

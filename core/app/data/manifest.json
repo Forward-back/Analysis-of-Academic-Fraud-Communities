@@ -1,0 +1,60 @@
+{
+  "contract_version": "1.0",
+  "artifact": "application data",
+  "source_root": "data/outputs/app",
+  "destination_root": "app/data",
+  "generated_at": "2026-12-03 20:02:51 CST",
+  "file_count": 10,
+  "files": [
+    {
+      "path": "tables/audit_clusters.csv",
+      "bytes": 8062,
+      "sha256": "28dc039c92f12d0fccfd458c4a34a699c82fce6b42e260dc1155ce81fbe9f4d0"
+    },
+    {
+      "path": "tables/coverage.csv",
+      "bytes": 487,
+      "sha256": "a3a5633df3a5b64ad76ddad0eca3861567d745f1c49aa4e28052f9fabdf44abc"
+    },
+    {
+      "path": "tables/event_2023_monthly.csv",
+      "bytes": 378,
+      "sha256": "a79058c8677962220e472cbd60832d365166b44eb3ac45a255ea3e1d65dec5f8"
+    },
+    {
+      "path": "tables/event_2023_publisher.csv",
+      "bytes": 7270,
+      "sha256": "77f3bcff74442f30e469ad6365b2a1520d97c548f01ee3c61053eba380bc7ebd"
+    },
+    {
+      "path": "tables/event_2023_summary.csv",
+      "bytes": 359,
+      "sha256": "7849d9faa35b18d9958fa456b00aad3a671427672724819cb7f2efd8985fdf55"
+    },
+    {
+      "path": "tables/funding_group_coverage.csv",
+      "bytes": 1148,
+      "sha256": "b07d467e175094acc3d35c3f11fce421eed4427df42619e0753ea772c1cba3f2"
+    },
+    {
+      "path": "tables/funding_identity_summary.csv",
+      "bytes": 642,
+      "sha256": "6a6b249b47842e6cc2996daa2d3b25d70873a5c36d7a7cd95d373e5676fee4c2"
+    },
+    {
+      "path": "tables/match_entry_status.csv",
+      "bytes": 209,
+      "sha256": "619da22a96ea52498ce2d34f13bc4d2d6529348ccf959b8a609856b2e644f269"
+    },
+    {
+      "path": "tables/network_family.csv",
+      "bytes": 1289,
+      "sha256": "2dcffeff7e9397375cba5c73f111d33df7a9307bc324eb96e590230fe495e244"
+    },
+    {
+      "path": "tables/primary_effects.csv",
+      "bytes": 6565,
+      "sha256": "8b6173132ca8d00aaef84a9d9b688bb91281538b210907a38ef0cb03b7bd11c1"
+    }
+  ]
+}
